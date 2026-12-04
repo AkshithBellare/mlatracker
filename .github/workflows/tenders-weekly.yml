@@ -1,0 +1,42 @@
+name: tenders-weekly
+on:
+  schedule:
+    - cron: '0 3 * * 3'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Inspect without writing or publishing
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: mla-data-writer
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Collect updates
+        run: pnpm fetch:tenders
+      - name: Monthly manual tender reminder
+        if: env.DRY_RUN == '0'
+        run: |
+          title="Puttur tender review $(date -u +%Y-%m)"
+          if [ "$(gh issue list --state all --search "$title in:title" --json title --jq 'length')" = 0 ]; then
+            pnpm --silent fetch:tenders > "$RUNNER_TEMP/checklist"
+            gh issue create --title "$title" --body-file "$RUNNER_TEMP/checklist"
+          fi

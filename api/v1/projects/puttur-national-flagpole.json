@@ -1,0 +1,59 @@
+{
+  "slug": "puttur-national-flagpole",
+  "title": {
+    "en": "80-metre national flagpole at Nellikatte, Puttur",
+    "kn": "ನೆಲ್ಲಿಕಟ್ಟೆಯಲ್ಲಿ 80 ಮೀಟರ್ ಎತ್ತರದ ರಾಷ್ಟ್ರಧ್ವಜ ಸ್ತಂಭ"
+  },
+  "summary": {
+    "en": "An 80-metre flagpole costing Rs 1 crore was erected near the private bus stand at Nellikatte on 1 February 2026, with the MLA present; he described it as the state's third tallest national flagpole at taluk level."
+  },
+  "category": "culture",
+  "location": {
+    "name": "Nellikatte, Puttur",
+    "place_id": "nellikatte",
+    "lat": 12.7637559,
+    "lng": 75.2058539
+  },
+  "status": "completed",
+  "budget_inr": 10000000,
+  "budget_basis": "news_report",
+  "funding": "unknown",
+  "mla_role": "other",
+  "milestones": [
+    {
+      "stage": "completed",
+      "date": "2026-02-01",
+      "note": "Flagpole erected and the flag hoisted on a trial basis; MLA present.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1305337",
+          "publisher": "Daijiworld",
+          "title": "Karnataka's third tallest national flagpole installed at Puttur",
+          "published": "2026-02-02T10:41:54+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20261204130330/https://daijiworld.com/news/newsDisplay?newsID=1305337",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://daijiworld.com/news/newsDisplay?newsID=1305337",
+      "publisher": "Daijiworld",
+      "title": "Karnataka's third tallest national flagpole installed at Puttur",
+      "published": "2026-02-02T10:41:54+05:30",
+      "accessed": "2026-12-04",
+      "archived_url": "https://web.archive.org/web/20261204130330/https://daijiworld.com/news/newsDisplay?newsID=1305337",
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-04"
+    }
+  ],
+  "updated": "2026-12-04",
+  "verified_by": "unreviewed",
+  "related_news_items": []
+}

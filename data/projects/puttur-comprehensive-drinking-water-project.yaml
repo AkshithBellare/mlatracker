@@ -1,0 +1,52 @@
+slug: puttur-comprehensive-drinking-water-project
+title:
+  en: Comprehensive drinking water project for Puttur constituency
+  kn: ಪುತ್ತೂರು ಕ್ಷೇತ್ರದ ಸಮಗ್ರ ಕುಡಿಯುವ ನೀರಿನ ಯೋಜನೆ
+summary:
+  en: >-
+    The MLA said in October 2024 that Rs 1,010 crore was sanctioned for a drinking water project covering the Puttur constituency and 28 villages in Sullia constituency, with Rs 400 crore released and work under way. No official record of the sanction has been found yet.
+category: water
+location:
+  name: "Puttur Assembly constituency, and 28 villages in Sullia constituency"
+  place_id: puttur-town
+status: in_progress
+budget_inr: 10100000000
+budget_basis: mla_statement
+funding: unknown
+mla_role: announced
+milestones:
+  - stage: sanctioned
+    date: "2024-10-27"
+    note: MLA said Rs 1,010 crore sanctioned and Rs 400 crore released; work under way.
+    basis: mla_statement
+    sources:
+      - url: https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+        publisher: Deccan Herald
+        title: "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai"
+        published: "2024-10-27T15:00:23+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+        link_status: ok
+        link_checked: 2026-12-04
+      - url: https://newskarnataka.com/mangaluru/rs-1010-crore-sanctioned-for-puttur-water-project/29102024/
+        publisher: News Karnataka
+        title: Rs 1,010 Crore Sanctioned for Puttur Water Project
+        published: "2024-10-29T10:24:20+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20261204130538/https://newskarnataka.com/mangaluru/rs-1010-crore-sanctioned-for-puttur-water-project/29102024/
+        link_status: ok
+        link_checked: 2026-12-04
+sources:
+  - url: https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+    publisher: Deccan Herald
+    title: "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai"
+    published: "2024-10-27T15:00:23+05:30"
+    accessed: "2026-12-04"
+    kind: news
+    archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+    link_status: ok
+    link_checked: 2026-12-04
+updated: "2026-12-04"
+verified_by: unreviewed

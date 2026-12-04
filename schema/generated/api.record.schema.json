@@ -1,0 +1,861 @@
+{
+  "$ref": "#/definitions/Record",
+  "definitions": {
+    "Record": {
+      "type": "object",
+      "properties": {
+        "attendance": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "updated": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "verified_by": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "session_name": {
+                    "type": "string"
+                  },
+                  "from": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "to": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "days_present": {
+                    "type": "integer"
+                  },
+                  "days_sitting": {
+                    "type": "integer"
+                  },
+                  "attendance_pct": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "state_average_pct": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https:\\/\\/"
+                        },
+                        "publisher": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "published": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                            }
+                          ]
+                        },
+                        "accessed": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "archived_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "news",
+                            "govt",
+                            "affidavit",
+                            "assembly",
+                            "official_social",
+                            "tender",
+                            "rti",
+                            "other"
+                          ]
+                        },
+                        "link_status": {
+                          "type": "string",
+                          "enum": [
+                            "ok",
+                            "dead"
+                          ]
+                        },
+                        "link_checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        }
+                      },
+                      "required": [
+                        "url",
+                        "publisher",
+                        "accessed",
+                        "kind"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "updated",
+                  "verified_by",
+                  "session_name",
+                  "from",
+                  "to",
+                  "sources"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "questions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "updated": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "verified_by": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "session": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "starred",
+                      "unstarred",
+                      "unknown"
+                    ]
+                  },
+                  "subject": {
+                    "type": "object",
+                    "properties": {
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "kn": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "en"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "department": {
+                    "type": "string"
+                  },
+                  "topic": {
+                    "type": "string"
+                  },
+                  "answer_url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https:\\/\\/"
+                        },
+                        "publisher": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "published": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                            }
+                          ]
+                        },
+                        "accessed": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "archived_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "news",
+                            "govt",
+                            "affidavit",
+                            "assembly",
+                            "official_social",
+                            "tender",
+                            "rti",
+                            "other"
+                          ]
+                        },
+                        "link_status": {
+                          "type": "string",
+                          "enum": [
+                            "ok",
+                            "dead"
+                          ]
+                        },
+                        "link_checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        }
+                      },
+                      "required": [
+                        "url",
+                        "publisher",
+                        "accessed",
+                        "kind"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "updated",
+                  "verified_by",
+                  "date",
+                  "session",
+                  "type",
+                  "subject",
+                  "topic",
+                  "sources"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "debates": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "updated": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "verified_by": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "session": {
+                    "type": "string"
+                  },
+                  "subject": {
+                    "type": "object",
+                    "properties": {
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "kn": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "en"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "topic": {
+                    "type": "string"
+                  },
+                  "summary": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "en": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "kn": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "en"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "video_url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "excerpt": {
+                    "type": "object",
+                    "properties": {
+                      "original_kn": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "translation_en": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "source_url": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "unedited": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "original_kn",
+                      "source_url"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https:\\/\\/"
+                        },
+                        "publisher": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "published": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                            }
+                          ]
+                        },
+                        "accessed": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "archived_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "news",
+                            "govt",
+                            "affidavit",
+                            "assembly",
+                            "official_social",
+                            "tender",
+                            "rti",
+                            "other"
+                          ]
+                        },
+                        "link_status": {
+                          "type": "string",
+                          "enum": [
+                            "ok",
+                            "dead"
+                          ]
+                        },
+                        "link_checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        }
+                      },
+                      "required": [
+                        "url",
+                        "publisher",
+                        "accessed",
+                        "kind"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "updated",
+                  "verified_by",
+                  "date",
+                  "session",
+                  "subject",
+                  "topic",
+                  "sources"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lad_fund": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "updated": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "verified_by": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "fy": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}$"
+                  },
+                  "allocated_inr": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "sanctioned_inr": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "released_inr": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "spent_inr": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "works_count": {
+                    "type": "integer"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https:\\/\\/"
+                        },
+                        "publisher": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "published": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                            }
+                          ]
+                        },
+                        "accessed": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "archived_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "news",
+                            "govt",
+                            "affidavit",
+                            "assembly",
+                            "official_social",
+                            "tender",
+                            "rti",
+                            "other"
+                          ]
+                        },
+                        "link_status": {
+                          "type": "string",
+                          "enum": [
+                            "ok",
+                            "dead"
+                          ]
+                        },
+                        "link_checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        }
+                      },
+                      "required": [
+                        "url",
+                        "publisher",
+                        "accessed",
+                        "kind"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "updated",
+                  "verified_by",
+                  "fy",
+                  "sources"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "committees": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "updated": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "verified_by": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "object",
+                    "properties": {
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "kn": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "en"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "role": {
+                    "type": "string"
+                  },
+                  "from": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "to": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https:\\/\\/"
+                        },
+                        "publisher": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "published": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                            }
+                          ]
+                        },
+                        "accessed": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        "archived_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "news",
+                            "govt",
+                            "affidavit",
+                            "assembly",
+                            "official_social",
+                            "tender",
+                            "rti",
+                            "other"
+                          ]
+                        },
+                        "link_status": {
+                          "type": "string",
+                          "enum": [
+                            "ok",
+                            "dead"
+                          ]
+                        },
+                        "link_checked": {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        }
+                      },
+                      "required": [
+                        "url",
+                        "publisher",
+                        "accessed",
+                        "kind"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "updated",
+                  "verified_by",
+                  "name",
+                  "role",
+                  "sources"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state_averages": {
+          "type": "object",
+          "properties": {
+            "attendance_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https:\\/\\/"
+                  },
+                  "publisher": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "published": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                      }
+                    ]
+                  },
+                  "accessed": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "archived_url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "news",
+                      "govt",
+                      "affidavit",
+                      "assembly",
+                      "official_social",
+                      "tender",
+                      "rti",
+                      "other"
+                    ]
+                  },
+                  "link_status": {
+                    "type": "string",
+                    "enum": [
+                      "ok",
+                      "dead"
+                    ]
+                  },
+                  "link_checked": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  }
+                },
+                "required": [
+                  "url",
+                  "publisher",
+                  "accessed",
+                  "kind"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "attendance_pct",
+            "sources"
+          ],
+          "additionalProperties": false
+        },
+        "question_topic_counts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "topic": {
+                "type": "string"
+              },
+              "count": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "topic",
+              "count"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "pending_rti": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "attendance",
+        "questions",
+        "debates",
+        "lad_fund",
+        "committees",
+        "state_averages",
+        "question_topic_counts",
+        "pending_rti",
+        "notes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

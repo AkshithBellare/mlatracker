@@ -1,0 +1,69 @@
+name: news-daily
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Inspect without writing or publishing
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: mla-data-writer
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Collect updates
+        run: pnpm fetch:news
+      - run: pnpm extract:candidates
+        env:
+          EXTRACTION_MODEL: ${{ vars.EXTRACTION_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: pnpm validate
+      - name: Record validated news
+        if: env.DRY_RUN == '0'
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/news
+          if ! git diff --cached --quiet; then
+            git commit -m "Update sourced MLA news"
+            git push origin HEAD:main
+            gh workflow run build-publish.yml -f dry_run=false
+          fi
+      - run: pnpm archive:sources
+      - run: pnpm validate
+      - name: Prepare review
+        id: review
+        if: env.DRY_RUN == '0'
+        run: |
+          pnpm --silent review:summary > "$RUNNER_TEMP/review.md"
+          echo "branch=review/$(date -u +%F)-${{ github.workflow }}" >> "$GITHUB_OUTPUT"
+      - uses: peter-evans/create-pull-request@v7
+        if: env.DRY_RUN == '0'
+        with:
+          branch: ${{ steps.review.outputs.branch }}
+          delete-branch: true
+          title: Review ${{ github.workflow }} updates
+          body-path: ${{ runner.temp }}/review.md
+          add-paths: |
+            review
+            data

@@ -1,0 +1,58 @@
+{
+  "slug": "puttur-womens-police-station-building",
+  "title": {
+    "en": "New building for the women's police station, Puttur",
+    "kn": "ಪುತ್ತೂರು ಮಹಿಳಾ ಪೊಲೀಸ್ ಠಾಣೆಗೆ ಹೊಸ ಕಟ್ಟಡ"
+  },
+  "summary": {
+    "en": "Home Minister G Parameshwara announced Rs 1 crore for a new women's police station building in Puttur on 30 November 2024, noting that the MLA had informed him that nine cents of land had been identified."
+  },
+  "category": "governance",
+  "location": {
+    "name": "Puttur town",
+    "place_id": "puttur-town"
+  },
+  "status": "announced",
+  "budget_inr": 10000000,
+  "budget_basis": "news_report",
+  "funding": "state",
+  "department": "Home Department",
+  "mla_role": "other",
+  "milestones": [
+    {
+      "stage": "announced",
+      "date": "2024-11-30",
+      "note": "Home Minister announced Rs 1 crore; the MLA had identified nine cents of land.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://www.deccanherald.com/india/karnataka/karnataka-home-minister-parameshwara-announces-1-crore-funds-for-new-womens-police-station-building-in-puttur-3298436",
+          "publisher": "Deccan Herald",
+          "title": "Karnataka Home Minister Parameshwara announces Rs 1 crore funds for new women's police station building in Puttur",
+          "published": "2024-11-30T17:46:44+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20250527164004/https://www.deccanherald.com/india/karnataka/karnataka-home-minister-parameshwara-announces-1-crore-funds-for-new-womens-police-station-building-in-puttur-3298436",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.deccanherald.com/india/karnataka/karnataka-home-minister-parameshwara-announces-1-crore-funds-for-new-womens-police-station-building-in-puttur-3298436",
+      "publisher": "Deccan Herald",
+      "title": "Karnataka Home Minister Parameshwara announces Rs 1 crore funds for new women's police station building in Puttur",
+      "published": "2024-11-30T17:46:44+05:30",
+      "accessed": "2026-12-04",
+      "archived_url": "https://web.archive.org/web/20250527164004/https://www.deccanherald.com/india/karnataka/karnataka-home-minister-parameshwara-announces-1-crore-funds-for-new-womens-police-station-building-in-puttur-3298436",
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-04"
+    }
+  ],
+  "updated": "2026-12-04",
+  "verified_by": "unreviewed",
+  "related_news_items": []
+}

@@ -1,0 +1,60 @@
+name: Build and publish API
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Inspect without writing or publishing
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: mla-data-writer
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.dry_run && github.ref || 'refs/heads/main' }}
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm validate && pnpm build:api && pnpm export:schema
+      - name: Keep generated files in the repository
+        if: ${{ !inputs.dry_run && github.ref == 'refs/heads/main' }}
+        run: |
+          git add api/v1 schema/generated
+          if ! git diff --cached --quiet; then
+            git config user.name github-actions[bot]
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Rebuild static MLA API"
+            git push origin HEAD:main
+          fi
+      - if: ${{ !inputs.dry_run }}
+        run: mkdir -p _site/api && cp -R api/v1 _site/api/
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !inputs.dry_run }}
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        if: ${{ !inputs.dry_run }}
+      - name: Notify frontend after deployment
+        if: ${{ !inputs.dry_run }}
+        env:
+          FRONTEND_REPO: ${{ secrets.FRONTEND_REPO }}
+          GH_TOKEN: ${{ secrets.FRONTEND_DISPATCH_TOKEN }}
+        run: |
+          if [ -n "$FRONTEND_REPO" ] && [ -n "$GH_TOKEN" ]; then
+            gh api "repos/$FRONTEND_REPO/dispatches" -f event_type=mla-data-updated
+          fi

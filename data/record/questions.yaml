@@ -1,0 +1,56 @@
+available: true
+note: Selected questions from Assembly question lists, proceedings and contemporaneous reporting.
+items:
+  - date: "2026-01-28"
+    session: 16th Assembly, January 2026 sitting, Bengaluru
+    type: unknown
+    subject:
+      en: Official language status for Tulu
+      kn: ತುಳು ಭಾಷೆಗೆ ಅಧಿಕೃತ ಭಾಷೆ ಸ್ಥಾನಮಾನ
+    department: Kannada and Culture
+    topic: culture
+    updated: "2026-12-04"
+    verified_by: unreviewed
+    sources:
+      - url: https://www.deccanherald.com/india/karnataka/official-language-status-for-tulu-meeting-with-chief-minister-soon-says-shivaraj-tangadagi-3877273
+        publisher: Deccan Herald
+        title: "Official language status for Tulu: meeting with Chief Minister soon, says Shivaraj Tangadagi"
+        published: "2026-01-28T14:52:22+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20260209110424/https://www.deccanherald.com/india/karnataka/official-language-status-for-tulu-meeting-with-chief-minister-soon-says-shivaraj-tangadagi-3877273
+        link_status: ok
+        link_checked: 2026-12-04
+  - date: "2024-12-11"
+    session: 16th Assembly, winter session, Belagavi
+    type: starred
+    subject:
+      en: Delay and timeline for granting Tulu official-language status
+      kn: ತುಳುವಿಗೆ ಅಧಿಕೃತ ಭಾಷೆಯ ಸ್ಥಾನಮಾನ ನೀಡುವಲ್ಲಿ ವಿಳಂಬ ಮತ್ತು ಕಾಲಮಿತಿ
+    topic: culture
+    updated: "2026-12-04"
+    verified_by: unreviewed
+    sources:
+      - url: https://kla.kar.nic.in/assembly/questions/lasq11122024.pdf#page=16
+        publisher: Karnataka Legislative Assembly
+        title: Starred question 36 (819), listed for 11 December 2024
+        accessed: "2026-12-04"
+        kind: assembly
+  - date: "2024-02-20"
+    session: 16th Assembly, February 2024 sitting
+    type: starred
+    subject:
+      en: Proposal to move the Dakshina Kannada district Superintendent of Police office from Mangaluru
+    department: Home
+    topic: governance
+    answer_url: https://kla.kar.nic.in/assembly/debates/debates20022024.pdf#page=129
+    updated: "2026-12-04"
+    verified_by: unreviewed
+    sources:
+      - url: https://kla.kar.nic.in/assembly/debates/debates20022024.pdf#page=128
+        publisher: Karnataka Legislative Assembly
+        title: "20 February 2024 proceedings (uncorrected copy), starred question 61 (503)"
+        published: "2024-02-20"
+        accessed: "2026-12-04"
+        kind: assembly
+        archived_url: https://web.archive.org/web/20261204131440/https://kla.kar.nic.in/assembly/debates/debates20022024.pdf#page=128

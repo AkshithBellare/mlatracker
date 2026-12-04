@@ -1,0 +1,415 @@
+{
+  "$ref": "#/definitions/Meta",
+  "definitions": {
+    "Meta": {
+      "type": "object",
+      "properties": {
+        "next_public_appearance": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "title": {
+                  "type": "object",
+                  "properties": {
+                    "en": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "kn": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "en"
+                  ],
+                  "additionalProperties": false
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "janata_darshan",
+                    "inauguration",
+                    "foundation_stone",
+                    "assembly_session",
+                    "public_meeting",
+                    "review_meeting",
+                    "cultural_religious",
+                    "other"
+                  ]
+                },
+                "start": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                    }
+                  ]
+                },
+                "end": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                    }
+                  ]
+                },
+                "all_day": {
+                  "type": "boolean"
+                },
+                "sitting_days": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  }
+                },
+                "venue": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "address": {
+                      "type": "string"
+                    },
+                    "place_id": {
+                      "type": "string"
+                    },
+                    "lat": {
+                      "type": "number"
+                    },
+                    "lng": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "name"
+                  ],
+                  "additionalProperties": false
+                },
+                "is_public": {
+                  "type": "boolean",
+                  "const": true
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "scheduled",
+                    "happened",
+                    "cancelled",
+                    "postponed"
+                  ]
+                },
+                "outcome": {
+                  "type": "object",
+                  "properties": {
+                    "en": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "kn": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "en"
+                  ],
+                  "additionalProperties": false
+                },
+                "related_projects": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  }
+                },
+                "sources": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https:\\/\\/"
+                      },
+                      "publisher": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "published": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                          }
+                        ]
+                      },
+                      "accessed": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      },
+                      "archived_url": {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "news",
+                          "govt",
+                          "affidavit",
+                          "assembly",
+                          "official_social",
+                          "tender",
+                          "rti",
+                          "other"
+                        ]
+                      },
+                      "link_status": {
+                        "type": "string",
+                        "enum": [
+                          "ok",
+                          "dead"
+                        ]
+                      },
+                      "link_checked": {
+                        "type": "string",
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                      }
+                    },
+                    "required": [
+                      "url",
+                      "publisher",
+                      "accessed",
+                      "kind"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "minItems": 1
+                },
+                "updated": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                "verified_by": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "slug",
+                "title",
+                "type",
+                "start",
+                "venue",
+                "is_public",
+                "status",
+                "sources",
+                "updated",
+                "verified_by"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "schema_version": {
+          "type": "number",
+          "const": 1
+        },
+        "version": {
+          "type": "string"
+        },
+        "generated_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+        },
+        "last_updated": {
+          "type": "object",
+          "properties": {
+            "news": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "projects": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "events": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "promises": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "record": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "profile": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "news",
+            "projects",
+            "events",
+            "promises",
+            "record",
+            "profile"
+          ],
+          "additionalProperties": false
+        },
+        "counts": {
+          "type": "object",
+          "properties": {
+            "projects_total": {
+              "type": "integer"
+            },
+            "projects_by_status": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer"
+              }
+            },
+            "projects_new_30d": {
+              "type": "integer"
+            },
+            "promises_total": {
+              "type": "integer"
+            },
+            "promises_by_status": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer"
+              }
+            },
+            "sources_total": {
+              "type": "integer"
+            },
+            "days_in_office": {
+              "type": "integer"
+            },
+            "days_left_in_term": {
+              "type": "integer"
+            },
+            "funds_sanctioned_inr": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "funds_sanctioned_basis": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "funds_categories": {
+              "type": "integer"
+            },
+            "news_total": {
+              "type": "integer"
+            },
+            "news_new_today": {
+              "type": "integer"
+            },
+            "attendance_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "state_attendance_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "attendance_period": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "projects_total",
+            "projects_by_status",
+            "projects_new_30d",
+            "promises_total",
+            "promises_by_status",
+            "sources_total",
+            "days_in_office",
+            "days_left_in_term",
+            "funds_sanctioned_inr",
+            "funds_sanctioned_basis",
+            "funds_categories",
+            "news_total",
+            "news_new_today",
+            "attendance_pct",
+            "state_attendance_pct",
+            "attendance_period"
+          ],
+          "additionalProperties": false
+        },
+        "endpoints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "next_public_appearance",
+        "schema_version",
+        "version",
+        "generated_at",
+        "last_updated",
+        "counts",
+        "endpoints"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

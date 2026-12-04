@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "project:1794e87b4b36db1562a1c9ce52c87a5387776228",
+      "kind": "project",
+      "found": "2026-12-04T18:36:41+05:30",
+      "found_by": "source review",
+      "headline": "Puttur MLA requested five additional Karnataka Public Schools",
+      "why": "Compare the request with the ministerial order before recording any sanction or individual school.",
+      "source": {
+        "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
+        "publisher": "The Times of India",
+        "accessed": "2026-12-04",
+        "published": "2025-05-18",
+        "kind": "news"
+      },
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
+          "publisher": "The Times of India",
+          "accessed": "2026-12-04",
+          "published": "2025-05-18",
+          "kind": "news"
+        }
+      ],
+      "status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "$ref": "#/definitions/Profile",
+  "definitions": {
+    "Profile": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "object",
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kn": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "en"
+          ],
+          "additionalProperties": false
+        },
+        "name_as_in_affidavit": {
+          "type": "string"
+        },
+        "party": {
+          "type": "string"
+        },
+        "party_short": {
+          "type": "string"
+        },
+        "constituency": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "object",
+              "properties": {
+                "en": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "kn": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "en"
+              ],
+              "additionalProperties": false
+            },
+            "number": {
+              "type": "integer"
+            },
+            "district": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name",
+            "district",
+            "state"
+          ],
+          "additionalProperties": false
+        },
+        "assembly": {
+          "type": "string"
+        },
+        "term_start": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "term_end_expected": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "photo": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string"
+            },
+            "width": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "height": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "license": {
+              "type": "string"
+            },
+            "credit": {
+              "type": "string"
+            },
+            "source_url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "og_url": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "url",
+            "width",
+            "height",
+            "license",
+            "credit",
+            "source_url"
+          ],
+          "additionalProperties": false
+        },
+        "education": {
+          "type": "string"
+        },
+        "profession": {
+          "type": "string"
+        },
+        "born": {
+          "type": "string"
+        },
+        "official_links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "facebook",
+                  "x",
+                  "instagram",
+                  "youtube",
+                  "website",
+                  "assembly",
+                  "other"
+                ]
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "verified_how": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "kind",
+              "url",
+              "verified_how"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https:\\/\\/"
+              },
+              "publisher": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string"
+              },
+              "published": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                  }
+                ]
+              },
+              "accessed": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "archived_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "news",
+                  "govt",
+                  "affidavit",
+                  "assembly",
+                  "official_social",
+                  "tender",
+                  "rti",
+                  "other"
+                ]
+              },
+              "link_status": {
+                "type": "string",
+                "enum": [
+                  "ok",
+                  "dead"
+                ]
+              },
+              "link_checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            },
+            "required": [
+              "url",
+              "publisher",
+              "accessed",
+              "kind"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "verified_by": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "name",
+        "party",
+        "constituency",
+        "term_start",
+        "term_end_expected",
+        "official_links",
+        "sources",
+        "updated",
+        "verified_by"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

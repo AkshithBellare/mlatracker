@@ -1,0 +1,125 @@
+import { collectFacebookPosts } from '../scripts/fetch-facebook.ts';
+import { NewsQueries, SourcesConfig, TopicsConfig } from '../schema/index.ts';
+import { expect, test } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { extractPdfLinks } from '../scripts/fetch-assembly.ts';
+import { parseCsv, tenderCandidates } from '../scripts/fetch-tenders.ts';
+import { parseRss, parseWordPressPosts, routeItems } from '../scripts/fetch-news.ts';
+import { parseClaims } from '../scripts/extract-candidates.ts';
+import { snapshot } from '../scripts/lib/archive.ts';
+import { buildApi } from '../scripts/build-api.ts';
+import { runValidation } from '../scripts/validate.ts';
+const fixture = (name: string) => readFileSync(new URL('./fixtures/' + name, import.meta.url), 'utf8');
+test('assembly index resolves and deduplicates document links', () => {
+  expect(extractPdfLinks(fixture('assembly.html'), 'https://example.org/')).toEqual([{url:'https://example.org/questions/agenda.pdf',label:'Agenda'}]);
+});
+test('manual tender import keeps quoted fields and queues a draft', () => {
+  const [draft] = tenderCandidates(parseCsv(fixture('tenders.csv')), '2026-12-04');
+  expect(draft.headline).toBe('Puttur, test road');
+  expect(draft.status).toBe('unverified');
+});
+test('RSS reader preserves publisher URL', () => {
+  expect(parseRss(fixture('feed.xml'), 'publisher_rss', 'en')[0].link).toBe('https://example.org/fixture');
+});
+test('rejects unsupported extraction and mismatched archive target', () => {
+  expect(() => parseClaims('[{"kind":"event","claim":"test","quote":"missing"}]', 'public meeting')).toThrow();
+  expect(snapshot('/web/20260101000000/https://example.org/a','https://example.org/b')).toBeNull();
+});
+test('all compiled record endpoints satisfy schemas and frontend envelopes', () => {
+  expect(runValidation({base:null})).toEqual([]);
+  const {files} = buildApi(undefined, {dryRun:true});
+  expect(files['meta.json']).toMatchObject({schema_version:1});
+  expect(files['projects.json']).toHaveProperty('projects');
+});
+import { verdict } from '../scripts/check-links.ts';
+import { Ajv } from 'ajv';
+import { readJson, readYaml, API, listFiles } from '../scripts/lib/io.ts';
+import { join, relative } from 'node:path';
+test('a failed connection preserves the previous known link state', () => {
+  for (const row of JSON.parse(fixture('links.json'))) expect(verdict(row.status)).toBe(row.expected);
+});
+test('exported draft-07 schemas validate the on-disk payloads', () => {
+  const ajv = new Ajv({strict:false,validateFormats:false});
+  for (const file of listFiles(API, /\.json$/)) {
+    const name = relative(API,file).replace(/\.json$/, '');
+    if (name.startsWith('schema/')) continue;
+    const schema = name.startsWith('projects/') ? 'project-detail' : name.startsWith('news/') ? 'news-year' : name;
+    const check = ajv.getSchema(schema) ?? ajv.addSchema(readJson<object>(join(API, 'schema', schema+'.schema.json')), schema).getSchema(schema)!;
+    expect(check(readJson(file)), name + ' ' + JSON.stringify(check.errors)).toBe(true);
+  }
+});
+import { execFileSync } from 'node:child_process';
+import YAML from 'yaml';
+test.each([
+  ['fetch-news', '--fixture=tests/fixtures/feed.xml'],
+  ['add-news', '--file=tests/fixtures/manual-news.json'],
+  ['fetch-assembly', '--fixture=tests/fixtures/assembly.html'],
+  ['fetch-tenders', '--import=tests/fixtures/tenders.csv'],
+  ['extract-candidates'], ['review-summary'], ['archive-sources', '--limit=0'],
+  ['export-schema'], ['validate'], ['build-api'],
+])('offline CLI preview for %s', (script, ...args) => {
+  const output = execFileSync(process.execPath, ['--import','tsx','scripts/'+script+'.ts','--dry-run',...args], {encoding:'utf8'});
+  expect(JSON.parse(output.trim().split('\n').at(-1)!)).toHaveProperty('script',script);
+});
+test('every scheduled job supports manual preview and the declared cadence', () => {
+  for (const [name,cron] of Object.entries({'news-daily':'30 0 * * *','assembly-weekly':'0 2 * * 1','tenders-weekly':'0 3 * * 3','links-weekly':'0 4 * * 0','validate-pr':null,'build-publish':null})) {
+    const workflow = YAML.parse(readFileSync('.github/workflows/'+name+'.yml','utf8'));
+    expect(workflow.on.workflow_dispatch.inputs.dry_run.default).toBe(true);
+    if (cron) expect(workflow.on.schedule).toContainEqual({cron});
+  }
+});
+
+test('Suddi articles retain Kannada headlines and deduplicate across RSS and WordPress', () => {
+  const url = 'https://puttur.suddinews.com/archives/123';
+  const headline = 'ಟೋಲ್ ಗೇಟ್ ಸಮಸ್ಯೆ &#8211; ಪುತ್ತೂರು ಶಾಸಕ ಅಶೋಕ್ ರೈ';
+  const rss = `<rss><channel><item><title><![CDATA[${headline}]]></title><link>${url}</link><pubDate>Fri, 04 Dec 2026 11:18:13 GMT</pubDate></item></channel></rss>`;
+  const posts = parseWordPressPosts(JSON.stringify([
+    { link: url, date_gmt: '2026-12-04T11:18:13', title: { rendered: headline }, excerpt: { rendered: '' } },
+    { link: url + '4', date_gmt: '2026-12-04T11:18:13', title: { rendered: 'ಪುತ್ತೂರು ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮ' }, excerpt: { rendered: 'ಅಶೋಕ್ ಪಿ. ಸ್ವಾಗತಿಸಿದರು.' } },
+  ]), 'kn');
+  const config = {
+    q: NewsQueries.parse(readYaml('data/config/news-queries.yaml')),
+    s: SourcesConfig.parse(readYaml('data/config/sources.yaml')),
+    t: TopicsConfig.parse(readYaml('data/config/topics.yaml')),
+  };
+  const routed = routeItems([...posts, ...parseRss(rss, 'publisher_rss', 'kn')], [], config, '2026-12-04T18:00:00+05:30');
+  expect(routed.published).toHaveLength(1);
+  expect(routed.published[0]).toMatchObject({
+    publisher: 'Suddi News Puttur', via: 'publisher_api', lang: 'kn',
+    published: '2026-12-04T16:48:13+05:30', title: headline.replace('&#8211;', '–'),
+  });
+  expect(routed.duplicates).toBe(1);
+  expect(routed.dropped).toBe(1);
+});
+
+test('Facebook refresh keeps the ten newest public posts and reels in publication order', async () => {
+  const older = Array.from({ length: 11 }, (_, index) => ({
+    id: String(index + 10),
+    created_time: `2026-12-01T${String(index).padStart(2, '0')}:00:00+0000`,
+    permalink_url: `https://www.facebook.com/1528166434074762/posts/${index + 10}`,
+  }));
+  const request = (async (input, init) => {
+    const url = new URL(String(input));
+    expect(init?.headers).toEqual({ Authorization: 'Bearer test-token' });
+    expect(url.hostname).toBe('graph.facebook.com');
+    return Response.json({ data: url.pathname.endsWith('/video_reels')
+      ? [{ id: '100', created_time: '2026-12-04T12:00:00+0000' }]
+      : [
+          { ...older[0], is_hidden: true, created_time: '2026-12-05T12:00:00+0000' },
+          { ...older[0], privacy: { value: 'CUSTOM' }, created_time: '2026-12-05T13:00:00+0000' },
+          ...older,
+        ] });
+  }) as typeof fetch;
+  const posts = await collectFacebookPosts('test-token', request);
+  expect(posts).toHaveLength(10);
+  expect(posts[0]).toEqual({ url: 'https://www.facebook.com/reel/100', published: '2026-12-04T17:30:00+05:30' });
+  expect(posts[1].url).toMatch(/posts\/20$/);
+  expect(posts.at(-1)?.url).toMatch(/posts\/12$/);
+});
+
+test('Facebook refresh rejects partial lists when either API edge fails', async () => {
+  const request = (async input => String(input).includes('video_reels')
+    ? new Response(null, { status: 403 })
+    : Response.json({ data: [] })) as typeof fetch;
+  await expect(collectFacebookPosts('test-token', request)).rejects.toThrow('video_reels returned HTTP 403');
+});

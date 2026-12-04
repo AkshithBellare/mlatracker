@@ -1,0 +1,15 @@
+# Kannada names are transliterations to be checked against LGD. Places used to geocode projects/events. Coordinates from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL),
+# accessed 2026-12-04. Leave lat/lng empty when uncertain. TODO (manual): complete the GP/hobli list from the
+# LGD directory (lgdirectory.gov.in) for Puttur and Kadaba taluks; see docs/MANUAL_UPDATES.md.
+places:
+  - { id: puttur-town, name: { en: Puttur, kn: ಪುತ್ತೂರು }, kind: town, taluk: Puttur, lat: 12.7632858, lng: 75.2018421, source: OSM Nominatim }
+  - { id: uppinangady, name: { en: Uppinangady, kn: ಉಪ್ಪಿನಂಗಡಿ }, kind: town, taluk: Puttur, lat: 12.83834, lng: 75.2485277, aliases: [uppinangadi], source: OSM Nominatim }
+  - { id: nellikatte, name: { en: Nellikatte, kn: ನೆಲ್ಲಿಕಟ್ಟೆ }, kind: other, taluk: Puttur, lat: 12.7637559, lng: 75.2058539, source: OSM Nominatim }
+  - { id: kadaba, name: { en: Kadaba, kn: ಕಡಬ }, kind: town, taluk: Kadaba, lat: 12.7424865, lng: 75.4643661, source: OSM Nominatim }
+  - { id: mani, name: { en: Mani, kn: ಮಾಣಿ }, kind: village, taluk: Bantwal, lat: 12.8353366, lng: 75.1220796, source: OSM Nominatim }
+  - { id: munduru, name: { en: Munduru, kn: ಮುಂಡೂರು }, kind: village, taluk: Puttur }
+  - { id: bannur, name: { en: Bannur, kn: ಬನ್ನೂರು }, kind: other, taluk: Puttur }
+  - { id: sediyapu, name: { en: Sediyapu, kn: ಸೇಡಿಯಾಪು }, kind: village, taluk: Puttur, aliases: [sediapu] }
+  - { id: kabaka, name: { en: Kabaka, kn: ಕಬಕ }, kind: village, taluk: Puttur }
+  - { id: bolwar, name: { en: Bolwar, kn: ಬೊಳುವಾರು }, kind: other, taluk: Puttur }
+  - { id: kodimbady, name: { en: Kodimbady, kn: ಕೊಡಿಂಬಾಡಿ }, kind: village, taluk: Puttur }

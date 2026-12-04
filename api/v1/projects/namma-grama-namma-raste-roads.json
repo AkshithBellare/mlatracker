@@ -1,0 +1,56 @@
+{
+  "slug": "namma-grama-namma-raste-roads",
+  "title": {
+    "en": "68 km of rural roads under Namma Grama Namma Raste",
+    "kn": "ನಮ್ಮ ಗ್ರಾಮ ನಮ್ಮ ರಸ್ತೆ ಯೋಜನೆಯಡಿ 68 ಕಿ.ಮೀ ಗ್ರಾಮೀಣ ರಸ್ತೆ"
+  },
+  "summary": {
+    "en": "The MLA said in October 2024 that the constituency was expected to receive grants for 68 km of roads under the Namma Grama Namma Raste scheme. Individual roads and amounts are not yet listed."
+  },
+  "category": "roads",
+  "location": {
+    "name": "Puttur Assembly constituency",
+    "place_id": "puttur-town"
+  },
+  "status": "announced",
+  "funding": "state",
+  "scheme": "Namma Grama Namma Raste",
+  "mla_role": "announced",
+  "milestones": [
+    {
+      "stage": "announced",
+      "date": "2024-10-27",
+      "note": "MLA said grants for 68 km of roads were expected.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "publisher": "Deccan Herald",
+          "title": "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai",
+          "published": "2024-10-27T15:00:23+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+      "publisher": "Deccan Herald",
+      "title": "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai",
+      "published": "2024-10-27T15:00:23+05:30",
+      "accessed": "2026-12-04",
+      "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-04"
+    }
+  ],
+  "updated": "2026-12-04",
+  "verified_by": "unreviewed",
+  "related_news_items": []
+}

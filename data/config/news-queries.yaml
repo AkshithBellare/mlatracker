@@ -1,0 +1,61 @@
+# Name disambiguation for fetch-news.ts. "Ashok Rai" / "Ashok Kumar Rai" are common names.
+# An item must mention a name marker. Positive markers raise confidence; any negative marker drops the item.
+name_markers:
+  - ashok kumar rai
+  - ashok rai
+  - ಅಶೋಕ್ ಕುಮಾರ್ ರೈ
+  - ಅಶೋಕ್ ರೈ
+  - ಅಶೋಕ್‌ ಕುಮಾರ್‌ ರೈ
+  - ಅಶೋಕ್ ಕುಮಾರ್ ರೈ
+positive_markers:
+  - puttur
+  - putturu
+  - ಪುತ್ತೂರು
+  - mla
+  - legislator
+  - ಶಾಸಕ
+  - dakshina kannada
+  - ದಕ್ಷಿಣ ಕನ್ನಡ
+  - uppinangady
+  - uppinangadi
+  - ಉಪ್ಪಿನಂಗಡಿ
+  - kabaka
+  - kadaba
+  - ಕಡಬ
+  - bettampady
+  - nellikatte
+  - darbe
+  - bolwar
+  - kodimbady
+  - mangaluru
+  - mangalore
+  - ಮಂಗಳೂರು
+negative_markers:
+  # namesakes seen in Google News results (Dec 2026)
+  - bihar
+  - patna
+  - muzaffarpur
+  - begusarai
+  - nepal
+  - ashok kumar rai (bihar)
+  - बिहार
+  - पटना
+  - मुजफ्फरपुर
+# Google News RSS search (/rss/search) is DISALLOWED by https://news.google.com/robots.txt for all
+# user agents (checked 2026-12-04). The fetcher always obeys robots.txt, so this stays false and the
+# queries below are kept only for if that changes. News comes from publisher RSS + news sitemaps instead.
+google_news_rss: false
+max_age_days: 7
+queries:
+  - { q: '"Ashok Kumar Rai" Puttur', langs: [en, kn] }
+  - { q: '"Ashok Rai" Puttur MLA', langs: [en] }
+  - { q: '"Puttur MLA"', langs: [en] }
+  - { q: 'ಅಶೋಕ್ ಕುಮಾರ್ ರೈ', langs: [kn] }
+  - { q: 'ಶಾಸಕ ಅಶೋಕ್ ರೈ', langs: [kn] }
+  - { q: 'ಪುತ್ತೂರು ಶಾಸಕ', langs: [kn] }
+  - { q: 'ಅಶೋಕ್ ರೈ ಶಂಕುಸ್ಥಾಪನೆ', langs: [kn] }
+  - { q: 'ಅಶೋಕ್ ರೈ ಉದ್ಘಾಟನೆ', langs: [kn] }
+  - { q: 'ಅಶೋಕ್ ರೈ ಅನುದಾನ', langs: [kn] }
+thresholds:
+  publish: 0.7
+  review: 0.4

@@ -1,0 +1,62 @@
+# Research draft awaiting human review. Every field must trace to a source below.
+name:
+  en: Ashok Kumar Rai
+  kn: ಅಶೋಕ್‌ ಕುಮಾರ್‌ ರೈ # spelling as on the Karnataka Legislative Assembly member list
+name_as_in_affidavit: ASHOK KUMAR RAI # as shown by ECI results and MyNeta (ADR) from the 2023 affidavit
+party: Indian National Congress
+party_short: INC
+constituency:
+  name: { en: Puttur, kn: ಪುತ್ತೂರು }
+  number: 206
+  district: Dakshina Kannada
+  state: Karnataka
+assembly: 16th Karnataka Legislative Assembly
+term_start: "2023-05-20" # PRS MLA Track "Start of term: 20-May-23"
+term_end_expected: "2028-05-19" # five-year term from first sitting; to be confirmed against the KLA notification
+education: Post Graduate (MA Politics, 2009), as declared in the 2023 affidavit
+profession: Farming and Industry, as declared in the 2023 affidavit
+photo:
+  url: media/ashok-kumar-rai.png
+  width: 393
+  height: 508
+  license: ""
+  credit: ""
+  source_url: https://putturcity.com/mla/media/ashok-kumar-rai.png
+official_links:
+  - kind: facebook
+    url: https://www.facebook.com/ashokkumarrai.kodimbady/
+    verified_how: Page URL supplied by the tracker owner. The New Indian Express credits the Facebook page under the matching name Ashok Kumar Rai Kodimbady.
+  - kind: instagram
+    url: https://www.instagram.com/ashokkumarrai.kodimbady/
+    verified_how: Account URL supplied by the tracker owner. The Instagram handle matches the linked Facebook Page handle.
+sources:
+  - url: https://www.newindianexpress.com/states/karnataka/2026/Sep/01/puttur-mla-flags-alleged-corruption-by-kridl-officials-seeks-departmental-probe
+    publisher: The New Indian Express
+    title: Report crediting the Facebook page of Ashok Kumar Rai Kodimbady
+    published: "2026-09-01"
+    accessed: "2026-12-04"
+    kind: news
+  - url: https://kla.kar.nic.in/assembly/member/16assemblymemberslist.htm
+    publisher: Karnataka Legislative Assembly
+    title: Members of the 16th Legislative Assembly
+    accessed: "2026-12-04"
+    kind: assembly
+    archived_url: https://web.archive.org/web/20250508074044/https://kla.kar.nic.in/assembly/member/16assemblymemberslist.htm
+  - url: https://prsindia.org/mlatrack/ashok-kumar-rai
+    publisher: PRS Legislative Research
+    title: MLA Track, Ashok Kumar Rai
+    accessed: "2026-12-04"
+    kind: other
+    archived_url: https://web.archive.org/web/20261204131016/https://prsindia.org/mlatrack/ashok-kumar-rai
+    link_status: ok
+    link_checked: 2026-12-04
+  - url: https://myneta.info/Karnataka2023/candidate.php?candidate_id=8226
+    publisher: MyNeta (Association for Democratic Reforms)
+    title: "ASHOK KUMAR RAI (Winner), PUTTUR (DAKSHINA KANNADA), Karnataka 2023"
+    accessed: "2026-12-04"
+    kind: affidavit
+    archived_url: https://web.archive.org/web/20260506130252/https://myneta.info/Karnataka2023/candidate.php?candidate_id=8226
+    link_status: ok
+    link_checked: 2026-12-04
+updated: "2026-12-04"
+verified_by: unreviewed

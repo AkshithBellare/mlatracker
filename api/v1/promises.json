@@ -1,0 +1,79 @@
+{
+  "promises": [
+    {
+      "id": "puttur-uppinangady-model-road",
+      "text": {
+        "en": "Develop the Puttur–Uppinangady road as a model stretch, including four-laning of the Bolwar–Harady, Sediapu–Kodimbady and Nekkiladi sections.",
+        "kn": "ಪುತ್ತೂರು–ಉಪ್ಪಿನಂಗಡಿ ರಸ್ತೆಯನ್ನು ಮಾದರಿ ರಸ್ತೆಯಾಗಿ ಅಭಿವೃದ್ಧಿಪಡಿಸುವುದು."
+      },
+      "made_on": "2024-10-27",
+      "made_where": "speech",
+      "category": "roads",
+      "status": "unclear",
+      "evidence": [],
+      "last_reviewed": "2026-12-04",
+      "related_projects": [
+        "puttur-uppinangady-road-development"
+      ],
+      "sources": [
+        {
+          "url": "https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "publisher": "Deccan Herald",
+          "title": "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai",
+          "published": "2024-10-27T15:00:23+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        },
+        {
+          "url": "https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
+          "publisher": "Vartha Bharati",
+          "title": "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public",
+          "published": "2024-10-27T10:52:00+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    },
+    {
+      "id": "taluk-hospital-womens-specialty",
+      "text": {
+        "en": "Upgrade Puttur Taluk Hospital into a women's specialty hospital once the Bannur medical college hospital is built.",
+        "kn": "ಬನ್ನೂರು ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಆಸ್ಪತ್ರೆ ನಿರ್ಮಾಣದ ನಂತರ ಪುತ್ತೂರು ತಾಲ್ಲೂಕು ಆಸ್ಪತ್ರೆಯನ್ನು ಮಹಿಳಾ ವಿಶೇಷ ಆಸ್ಪತ್ರೆಯಾಗಿ ಮೇಲ್ದರ್ಜೆಗೇರಿಸುವುದು."
+      },
+      "made_on": "2025-12-01",
+      "made_where": "speech",
+      "category": "health",
+      "status": "unclear",
+      "evidence": [],
+      "last_reviewed": "2026-12-04",
+      "related_projects": [
+        "puttur-government-medical-college"
+      ],
+      "sources": [
+        {
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1299805",
+          "publisher": "Daijiworld",
+          "title": "Puttur Medical College gets official nod, MLA Ashok Rai offers prayers",
+          "published": "2025-12-03T21:29:40+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20261204130513/https://daijiworld.com/news/newsDisplay?newsID=1299805",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    }
+  ],
+  "counts": {
+    "unclear": 2
+  },
+  "total": 2
+}

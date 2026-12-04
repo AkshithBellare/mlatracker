@@ -1,0 +1,52 @@
+slug: puttur-uppinangady-road-development
+title:
+  en: Puttur–Uppinangady road development as a "model road"
+  kn: ಪುತ್ತೂರು–ಉಪ್ಪಿನಂಗಡಿ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ
+summary:
+  en: >-
+    During an October 2024 inspection with PWD and forest officials, the MLA said Rs 20 crore was sanctioned to develop the road as a model project, with four-lane work on the Bolwar–Harady, Sediapu–Kodimbady and Nekkiladi sections to begin, and a further Rs 5 crore requested for divider street lights.
+category: roads
+location: { name: Puttur → Uppinangady, place_id: uppinangady, lat: 12.83834, lng: 75.2485277 }
+status: in_progress
+budget_inr: 200000000
+budget_basis: mla_statement
+funding: state
+department: Public Works Department
+mla_role: announced
+milestones:
+  - stage: progress_update
+    date: "2024-10-26"
+    note: MLA inspected the road project with PWD, Forest and Social Forestry officials; said Rs 20 crore sanctioned and Rs 5 crore more sought for street lights.
+    basis: mla_statement
+    sources:
+      - url: https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+        publisher: Vartha Bharati
+        title: "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public"
+        published: "2024-10-27T10:52:00+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+  - stage: progress_update
+    date: "2024-10-27"
+    note: MLA said the PWD road realignment had started and issues at Perne and Biliyoor were resolved.
+    basis: mla_statement
+    sources:
+      - url: https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+        publisher: Deccan Herald
+        title: "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai"
+        published: "2024-10-27T15:00:23+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+        link_status: ok
+        link_checked: 2026-12-04
+sources:
+  - url: https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+    publisher: Vartha Bharati
+    title: "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public"
+    published: "2024-10-27T10:52:00+05:30"
+    accessed: "2026-12-04"
+    kind: news
+    archived_url: https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+updated: "2026-12-04"
+verified_by: unreviewed

@@ -1,0 +1,31 @@
+# Whitelisted publishers. fetch-news reads each publisher's RSS and Google-News-format sitemap (robots.txt permitting).
+# Whitelisted publishers. "local" publishers add a confidence boost.
+# Publishers whose robots/AI policy disallows automated access are listed with notes; we store only
+# headline + link from Google News for them and never fetch their pages.
+publishers:
+  - { name: Udayavani, domains: [udayavani.com, english.udayavani.com], lang: mixed, local: true, logo_abbr: U, color: "#C0392B" }
+  - { name: Vijaya Karnataka, domains: [vijaykarnataka.com], lang: kn, local: false, sitemaps: ["https://vijaykarnataka.com/staticsitemap/vk/news/sitemap-48hours.xml"], logo_abbr: VK, color: "#D35400" }
+  - { name: Prajavani, domains: [prajavani.net], lang: kn, local: false, sitemaps: ["https://www.prajavani.net/news_sitemap.xml"], logo_abbr: PV, color: "#7D3C98" }
+  - { name: Daijiworld, domains: [daijiworld.com], lang: en, local: true, logo_abbr: DW, color: "#1F4E79" }
+  - { name: Mangalorean.com, domains: [mangalorean.com], lang: mixed, local: true, rss: ["https://www.mangalorean.com/feed/"], logo_abbr: MG, color: "#117A65" }
+  - { name: Mangalore Today, domains: [mangaloretoday.com], lang: en, local: true, logo_abbr: MT, color: "#5D6D7E" }
+  - { name: News Karnataka, domains: [newskarnataka.com], lang: en, local: true, sitemaps: ["https://newskarnataka.com/sitemap-posts/1"], logo_abbr: NK, color: "#2E4053" }
+  - { name: Vartha Bharati, domains: [varthabharati.in, english.varthabharati.in], lang: mixed, local: true, logo_abbr: VB, color: "#1E8449" }
+  - { name: coastaldigest.com, domains: [coastaldigest.com], lang: en, local: true, rss: ["https://coastaldigest.com/feed/"], logo_abbr: CD, color: "#2874A6" }
+  - { name: Deccan Herald, domains: [deccanherald.com], lang: en, local: false, sitemaps: ["https://www.deccanherald.com/news_sitemap.xml"], logo_abbr: DH, color: "#2C3E50" }
+  - { name: The Hindu, domains: [thehindu.com], lang: en, local: false, logo_abbr: TH, color: "#1B2430", notes: Blocks automated crawlers; headline + link only via Google News. }
+  - { name: The Times of India, domains: [timesofindia.indiatimes.com], lang: en, local: false, logo_abbr: TOI, color: "#8E2F1D", notes: Blocks automated crawlers; headline + link only via Google News. }
+  - { name: The New Indian Express, domains: [newindianexpress.com], lang: en, local: false, logo_abbr: NIE, color: "#34495E" }
+  - { name: The Hans India, domains: [thehansindia.com], lang: en, local: false, logo_abbr: HI, color: "#6C3483" }
+  - { name: Star of Mysore, domains: [starofmysore.com], lang: en, local: false, logo_abbr: SoM, color: "#9A7D0A" }
+  - name: Suddi News Puttur
+    domains: [suddinews.com, puttur.suddinews.com]
+    lang: kn
+    local: true
+    logo_abbr: SN
+    color: "#A04000"
+    rss: ["https://puttur.suddinews.com/feed"]
+    # Puttur City's events collector uses category 54 (announcements) and 89 (programmes).
+    wordpress_posts:
+      - "https://puttur.suddinews.com/wp-json/wp/v2/posts?categories=54&per_page=25&_fields=date_gmt,link,title,excerpt"
+      - "https://puttur.suddinews.com/wp-json/wp/v2/posts?categories=89&per_page=25&_fields=date_gmt,link,title,excerpt"

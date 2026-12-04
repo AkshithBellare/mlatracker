@@ -1,0 +1,123 @@
+{
+  "$ref": "#/definitions/Correction",
+  "definitions": {
+    "Correction": {
+      "type": "object",
+      "properties": {
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "verified_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https:\\/\\/"
+              },
+              "publisher": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string"
+              },
+              "published": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                  }
+                ]
+              },
+              "accessed": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "archived_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "news",
+                  "govt",
+                  "affidavit",
+                  "assembly",
+                  "official_social",
+                  "tender",
+                  "rti",
+                  "other"
+                ]
+              },
+              "link_status": {
+                "type": "string",
+                "enum": [
+                  "ok",
+                  "dead"
+                ]
+              },
+              "link_checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            },
+            "required": [
+              "url",
+              "publisher",
+              "accessed",
+              "kind"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "item_ref": {
+          "type": "string"
+        },
+        "what_changed": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "reported_by": {
+          "type": "string",
+          "enum": [
+            "citizen",
+            "mla_office",
+            "editor"
+          ]
+        }
+      },
+      "required": [
+        "updated",
+        "verified_by",
+        "sources",
+        "date",
+        "item_ref",
+        "what_changed",
+        "reason",
+        "reported_by"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

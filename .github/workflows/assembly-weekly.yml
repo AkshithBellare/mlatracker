@@ -1,0 +1,70 @@
+name: assembly-weekly
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+    - cron: '0 2 * * 0,2-6'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Inspect without writing or publishing
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: mla-data-writer
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Check session-month schedule
+        id: calendar
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; import YAML from 'yaml'; const c=YAML.parse(fs.readFileSync('data/config/assembly.yaml','utf8')); console.log('active='+(c.daily_during_session && c.session_months.includes(new Date().getUTCMonth()+1)))" >> "$GITHUB_OUTPUT"
+      - name: Collect updates
+        if: github.event.schedule != '0 2 * * 0,2-6' || steps.calendar.outputs.active == 'true'
+        run: pnpm fetch:assembly
+      - name: Notify editors
+        if: env.DRY_RUN == '0' && (github.event.schedule != '0 2 * * 0,2-6' || steps.calendar.outputs.active == 'true')
+        run: |
+          if [ -s review/assembly-manual.md ]; then
+            cp review/assembly-manual.md "$RUNNER_TEMP/assembly"
+          elif ! git diff --quiet -- review/questions-candidates.json; then
+            pnpm --silent review:summary > "$RUNNER_TEMP/assembly"
+          fi
+          if [ -s "$RUNNER_TEMP/assembly" ]; then
+            title="assembly-weekly manual check $(date -u +%F)"
+            if [ "$(gh issue list --state all --search "$title in:title" --json title --jq 'length')" = 0 ]; then gh issue create --title "$title" --body-file "$RUNNER_TEMP/assembly"; fi
+          fi
+      - run: pnpm validate
+      - name: Prepare review
+        id: review
+        if: env.DRY_RUN == '0'
+        run: |
+          pnpm --silent review:summary > "$RUNNER_TEMP/review.md"
+          echo "branch=review/$(date -u +%F)-${{ github.workflow }}" >> "$GITHUB_OUTPUT"
+      - uses: peter-evans/create-pull-request@v7
+        if: env.DRY_RUN == '0'
+        with:
+          branch: ${{ steps.review.outputs.branch }}
+          delete-branch: true
+          title: Review ${{ github.workflow }} updates
+          body-path: ${{ runner.temp }}/review.md
+          add-paths: |
+            review
+            data

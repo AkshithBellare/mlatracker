@@ -1,0 +1,3 @@
+# fetch-assembly runs weekly; during these months the workflow also runs it daily.
+session_months: [2, 3, 7, 12]
+daily_during_session: true

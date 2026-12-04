@@ -1,0 +1,49 @@
+{
+  "name": "mlatracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data backend for \"What's My MLA Doing?\" (putturcity.com/mla): sourced public record of the Puttur MLA, compiled to a static JSON API.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "scripts": {
+    "validate": "node --import tsx scripts/validate.ts",
+    "build:api": "node --import tsx scripts/build-api.ts",
+    "export:schema": "node --import tsx scripts/export-schema.ts",
+    "fetch:facebook": "node --import tsx scripts/fetch-facebook.ts",
+    "fetch:news": "node --import tsx scripts/fetch-news.ts",
+    "fetch:assembly": "node --import tsx scripts/fetch-assembly.ts",
+    "fetch:tenders": "node --import tsx scripts/fetch-tenders.ts",
+    "extract:candidates": "node --import tsx scripts/extract-candidates.ts",
+    "archive:sources": "node --import tsx scripts/archive-sources.ts",
+    "check:links": "node --import tsx scripts/check-links.ts",
+    "review:summary": "node --import tsx scripts/review-summary.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "add:news": "node --import tsx scripts/add-news.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "cheerio": "^1.2.0",
+    "date-fns": "^4.4.0",
+    "date-fns-tz": "^3.2.0",
+    "fast-xml-parser": "^5.12.1",
+    "feed": "^6.0.0",
+    "ics": "^3.12.1",
+    "p-limit": "^7.3.3",
+    "undici": "^8.14.0",
+    "yaml": "^2.9.1",
+    "zod": "^3.25.76",
+    "zod-to-json-schema": "^3.25.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "ajv": "^8.20.0",
+    "json-schema-to-typescript": "^16.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,30 @@
+id: puttur-uppinangady-model-road
+text:
+  en: Develop the Puttur–Uppinangady road as a model stretch, including four-laning of the Bolwar–Harady, Sediapu–Kodimbady and Nekkiladi sections.
+  kn: ಪುತ್ತೂರು–ಉಪ್ಪಿನಂಗಡಿ ರಸ್ತೆಯನ್ನು ಮಾದರಿ ರಸ್ತೆಯಾಗಿ ಅಭಿವೃದ್ಧಿಪಡಿಸುವುದು.
+made_on: "2024-10-27"
+made_where: speech
+category: roads
+status: unclear
+evidence: []
+last_reviewed: "2026-12-04"
+related_projects: [ puttur-uppinangady-road-development ]
+sources:
+  - url: https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+    publisher: Deccan Herald
+    title: "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai"
+    published: "2024-10-27T15:00:23+05:30"
+    accessed: "2026-12-04"
+    kind: news
+    archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
+    link_status: ok
+    link_checked: 2026-12-04
+  - url: https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+    publisher: Vartha Bharati
+    title: "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public"
+    published: "2024-10-27T10:52:00+05:30"
+    accessed: "2026-12-04"
+    kind: news
+    archived_url: https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+updated: "2026-12-04"
+verified_by: unreviewed

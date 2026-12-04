@@ -1,0 +1,83 @@
+slug: puttur-government-medical-college
+title:
+  en: Government Medical College and 300-bed hospital, Puttur
+  kn: ಪುತ್ತೂರು ಸರ್ಕಾರಿ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಮತ್ತು 300 ಹಾಸಿಗೆಯ ಆಸ್ಪತ್ರೆ
+summary:
+  en: >-
+    Announced in the Karnataka Budget 2025-26. The MLA said the Finance Department approved a 300-bed hospital for the college on 27 November 2025, at an estimated Rs 1,000 crore. In November 2026 an RGUHS expert team inspected interim arrangements for a first batch of 50 students in the 2027 academic year.
+category: health
+location:
+  name: "Bannur, Puttur (proposed campus); interim facilities at Puttur taluk hospital"
+  place_id: puttur-town
+  lat: 12.7632858
+  lng: 75.2018421
+status: sanctioned
+budget_inr: 10000000000
+budget_basis: mla_statement
+funding: state
+department: Medical Education Department, Government of Karnataka
+mla_role: announced
+milestones:
+  - stage: announced
+    date: "2025-03-07"
+    note: Chief Minister announced a government medical college for Puttur in the 2025-26 Budget, and the upgrade of the 100-bed taluk hospital.
+    basis: news_report
+    sources:
+      - url: https://www.deccanherald.com/india/karnataka/karnataka-budget-long-pending-demand-of-govt-medical-college-in-dakshina-kannada-realised-by-cm-3436784
+        publisher: Deccan Herald
+        title: "Karnataka Budget | Long pending demand of govt medical college in Dakshina Kannada realised by CM"
+        published: "2025-03-07T15:54:33+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20250307115513/https://www.deccanherald.com/india/karnataka/karnataka-budget-long-pending-demand-of-govt-medical-college-in-dakshina-kannada-realised-by-cm-3436784
+        link_status: ok
+        link_checked: 2026-12-04
+  - stage: sanctioned
+    date: "2025-11-27"
+    note: The MLA said the Finance Department approved construction of a 300-bed hospital through the Medical Education Department; DPR expected within 45 days.
+    basis: mla_statement
+    sources:
+      - url: https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188
+        publisher: Deccan Herald
+        title: Finance department approves 300-bed govt hospital in Puttur, says local MLA Ashok Kumar Rai
+        published: "2025-12-01T19:55:46+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20260517172714/https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188
+        link_status: ok
+        link_checked: 2026-12-04
+      - url: https://daijiworld.com/news/newsDisplay?newsID=1299805
+        publisher: Daijiworld
+        title: Puttur Medical College gets official nod, MLA Ashok Rai offers prayers
+        published: "2025-12-03T21:29:40+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20261204130513/https://daijiworld.com/news/newsDisplay?newsID=1299805
+        link_status: ok
+        link_checked: 2026-12-04
+  - stage: progress_update
+    date: "2026-11-21"
+    note: A three-member RGUHS expert committee inspected works and documents for admitting 50 students in the 2027 academic year; the MLA was present.
+    basis: news_report
+    sources:
+      - url: https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1336002
+        publisher: Daijiworld
+        title: "Puttur: RGUHS expert team inspects medical college works, documents"
+        published: "2026-11-22T16:00:35+05:30"
+        accessed: "2026-12-04"
+        kind: news
+        archived_url: https://web.archive.org/web/20261204130337/https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1336002
+        link_status: ok
+        link_checked: 2026-12-04
+sources:
+  - url: https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188
+    publisher: Deccan Herald
+    title: Finance department approves 300-bed govt hospital in Puttur, says local MLA Ashok Kumar Rai
+    published: "2025-12-01T19:55:46+05:30"
+    accessed: "2026-12-04"
+    kind: news
+    archived_url: https://web.archive.org/web/20260517172714/https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188
+    link_status: ok
+    link_checked: 2026-12-04
+updated: "2026-12-04"
+verified_by: unreviewed

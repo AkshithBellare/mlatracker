@@ -1,0 +1,61 @@
+{
+  "year": 2023,
+  "items": [
+    {
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://english.varthabharati.in/karavali/congress-mla-ashok-rai-raises-concerns-over-yellow-disease-in-arecanut-crops-in-dk-district",
+          "publisher": "Vartha Bharati",
+          "title": "Congress MLA Ashok Rai raises concerns over yellow disease in arecanut crops in DK district",
+          "published": "2023-12-08T18:59:00+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20261204130406/https://english.varthabharati.in/karavali/congress-mla-ashok-rai-raises-concerns-over-yellow-disease-in-arecanut-crops-in-dk-district",
+          "kind": "news"
+        }
+      ],
+      "id": "ce12643c603f1c30fecedd60863338c7cb60d6ed",
+      "title": "Congress MLA Ashok Rai raises concerns over yellow disease in arecanut crops in DK district",
+      "url": "https://english.varthabharati.in/karavali/congress-mla-ashok-rai-raises-concerns-over-yellow-disease-in-arecanut-crops-in-dk-district",
+      "canonical_url": "https://english.varthabharati.in/karavali/congress-mla-ashok-rai-raises-concerns-over-yellow-disease-in-arecanut-crops-in-dk-district",
+      "publisher": "Vartha Bharati",
+      "lang": "en",
+      "published": "2023-12-08T18:59:00+05:30",
+      "fetched": "2026-12-04T18:22:39+05:30",
+      "topics": [
+        "agriculture"
+      ],
+      "confidence": 1,
+      "via": "manual"
+    },
+    {
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://thesouthfirst.com/karnataka/ground-report-bjp-faces-rebel-trouble-as-it-takes-on-hindutva-and-congress-in-puttur/",
+          "publisher": "The South First",
+          "title": "Ground Report: BJP faces rebel trouble as it takes on Hindutva and Congress in Puttur",
+          "published": "2023-05-06T08:00:54+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20240617101845/https://thesouthfirst.com/karnataka/ground-report-bjp-faces-rebel-trouble-as-it-takes-on-hindutva-and-congress-in-puttur/",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ],
+      "id": "950a003b18728e8625ed0ec961a090165f9864b5",
+      "title": "Ground Report: BJP faces rebel trouble as it takes on Hindutva and Congress in Puttur",
+      "url": "https://thesouthfirst.com/karnataka/ground-report-bjp-faces-rebel-trouble-as-it-takes-on-hindutva-and-congress-in-puttur/",
+      "canonical_url": "https://thesouthfirst.com/karnataka/ground-report-bjp-faces-rebel-trouble-as-it-takes-on-hindutva-and-congress-in-puttur",
+      "publisher": "The South First",
+      "lang": "en",
+      "published": "2023-05-06T08:00:54+05:30",
+      "fetched": "2026-12-04T18:22:39+05:30",
+      "topics": [],
+      "confidence": 1,
+      "via": "manual"
+    }
+  ]
+}

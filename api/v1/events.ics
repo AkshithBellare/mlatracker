@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//putturcity.com//Whats My MLA Doing//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:What's My MLA Doing? Puttur MLA public events
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:2025-10-20-ashoka-jana-mana@putturcity.com
+DTSTAMP:20261204T133245Z
+DTSTART;VALUE=DATE:20251020
+DTEND;VALUE=DATE:20251021
+SUMMARY:'Ashoka Jana Mana 2025' programme\, with the Chief Minister
+LOCATION:Puttur
+DESCRIPTION:Programme organised by the Rai Estate Educational and Charita
+ ble Trust and chaired by the MLA\; Chief Minister Siddaramaiah attended.
+  13 attendees received first aid for fatigue and were discharged.\nSourc
+ e: https://www.deccanherald.com/india/karnataka/mangaluru/13-fall-ill-du
+ e-to-fatigue-during-cm-siddaramaiahs-puttur-event-3770325
+URL:https://putturcity.com/mla/events/2025-10-20-ashoka-jana-mana
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-02-01-national-flagpole-installation@putturcity.com
+DTSTAMP:20261204T133245Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:Installation of the 80-metre national flagpole\, Nellikatte
+LOCATION:Near the private bus stand\, Nellikatte\, Puttur
+DESCRIPTION:The flagpole was erected and the flag hoisted briefly on a tr
+ ial basis\; the MLA was present.\nSource: https://daijiworld.com/news/ne
+ wsDisplay?newsID=1305337
+URL:https://putturcity.com/mla/events/2026-02-01-national-flagpole-installation
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-21-rguhs-inspection-medical-college@putturcity.com
+DTSTAMP:20261204T133245Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:RGUHS expert team inspects Puttur medical college arrangements
+LOCATION:Puttur taluk government hospital
+DESCRIPTION:A three-member committee reviewed works and documents for adm
+ itting 50 students in 2027\; the MLA was present and spoke about equipme
+ nt\, recruitment and a Rs 7 crore hostel.\nSource: https://www.daijiworl
+ d.com/index.php/news/newsDisplay?newsID=1336002
+URL:https://putturcity.com/mla/events/2026-11-21-rguhs-inspection-medical-college
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-ariyadka-utsava@putturcity.com
+DTSTAMP:20261204T133245Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Ariyadka Utsava 2026
+LOCATION:S.M. Complex grounds\, Kaudichar
+DESCRIPTION:Suddi listed Ashok Kumar Rai as a special guest. His attendan
+ ce has not been confirmed.\nSource: https://puttur.suddinews.com/archive
+ s/1014670
+URL:https://putturcity.com/mla/events/2026-11-29-ariyadka-utsava
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-beeramale-hill-annual-meeting@putturcity.com
+DTSTAMP:20261204T133245Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Beeramale Hill development project annual meeting and statue unve
+ iling
+LOCATION:Beeramale Gandhi Mantapa\, Puttur
+DESCRIPTION:Suddi announced that Ashok Kumar Rai would unveil the statue 
+ of Kochanna Rai. His attendance has not been confirmed.\nSource: https:/
+ /puttur.suddinews.com/archives/1014703
+URL:https://putturcity.com/mla/events/2026-11-29-beeramale-hill-annual-meeting
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-kla-winter-session-belagavi@putturcity.com
+DTSTAMP:20261204T133245Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+RDATE;VALUE=DATE:20261203,20261204,20261205,20261207,20261208,20261209,20
+ 261210,20261211
+SUMMARY:Karnataka Legislative Assembly session\, Belagavi
+LOCATION:Suvarna Vidhana Soudha\, Belagavi\, Suvarna Vidhana Soudha\, Bel
+ agavi\, Karnataka
+DESCRIPTION:Source: https://kla.kar.nic.in/assembly/lob/bulletin_dec2026.
+ pdf
+URL:https://putturcity.com/mla/events/2026-12-02-kla-winter-session-belagavi
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

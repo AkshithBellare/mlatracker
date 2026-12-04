@@ -1,0 +1,23 @@
+slug: 2026-12-02-kla-winter-session-belagavi
+title:
+  en: Karnataka Legislative Assembly session, Belagavi
+  kn: ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆ ಅಧಿವೇಶನ, ಬೆಳಗಾವಿ
+type: assembly_session
+start: "2026-12-02T11:00+05:30"
+end: "2026-12-11"
+sitting_days: [ "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11" ]
+venue:
+  name: Suvarna Vidhana Soudha, Belagavi
+  address: Suvarna Vidhana Soudha, Belagavi, Karnataka
+is_public: true
+status: scheduled
+sources:
+  - url: https://kla.kar.nic.in/assembly/lob/bulletin_dec2026.pdf
+    publisher: Karnataka Legislative Assembly
+    title: "Bulletin Part-2 No. 21167 (6 November 2026): summons and sitting days of the session"
+    published: "2026-11-06"
+    accessed: "2026-12-04"
+    kind: assembly
+    archived_url: https://web.archive.org/web/20261204130354/https://kla.kar.nic.in/assembly/lob/bulletin_dec2026.pdf
+updated: "2026-12-04"
+verified_by: unreviewed

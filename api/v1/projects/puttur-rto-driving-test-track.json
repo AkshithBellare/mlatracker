@@ -1,0 +1,56 @@
+{
+  "slug": "puttur-rto-driving-test-track",
+  "title": {
+    "en": "Sensor-based RTO driving test track, Munduru",
+    "kn": "ಮುಂಡೂರು ಸೆನ್ಸಾರ್ ಆಧಾರಿತ ಆರ್‌ಟಿಒ ಚಾಲನಾ ಪರೀಕ್ಷಾ ಪಥ"
+  },
+  "summary": {
+    "en": "An automated driving test track and training centre on 5.4 acres at Munduru, Puttur, with Rs 8 crore sanctioned, as confirmed by the MLA in March 2025. The project was moved from Alevoor (Udupi) because of land constraints; the MLA finalised the Munduru site."
+  },
+  "category": "transport",
+  "location": {
+    "name": "Munduru, Puttur taluk",
+    "place_id": "munduru"
+  },
+  "status": "sanctioned",
+  "budget_inr": 80000000,
+  "budget_basis": "mla_statement",
+  "funding": "unknown",
+  "department": "Transport Department (RTO)",
+  "mla_role": "sanctioned_via_mla",
+  "milestones": [
+    {
+      "stage": "sanctioned",
+      "date": "2025-03-07",
+      "note": "Rs 8 crore sanctioned; site at Munduru finalised after the MLA assessed it.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025",
+          "publisher": "News Karnataka",
+          "title": "Puttur to Get Second Sensor-Based RTO Driving Test Track",
+          "published": "2025-03-07T11:38:26+05:30",
+          "accessed": "2026-12-04",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025",
+      "publisher": "News Karnataka",
+      "title": "Puttur to Get Second Sensor-Based RTO Driving Test Track",
+      "published": "2025-03-07T11:38:26+05:30",
+      "accessed": "2026-12-04",
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-04"
+    }
+  ],
+  "updated": "2026-12-04",
+  "verified_by": "unreviewed",
+  "related_news_items": []
+}

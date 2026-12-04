@@ -1,0 +1,86 @@
+{
+  "elections": [
+    {
+      "year": 2023,
+      "level": "assembly",
+      "constituency": "Puttur (206)",
+      "party": "Indian National Congress",
+      "votes": 66607,
+      "margin": 4149,
+      "result": "won",
+      "runner_up": {
+        "name": "ARUN KUMAR PUTHILA",
+        "party": "Independent",
+        "votes": 62458
+      },
+      "total_votes_polled": 172762,
+      "sources": [
+        {
+          "url": "https://adrindia.org/sites/default/files/Analysis_of_Vote_Share_and_Margin_of_Victory_of_Winners_Karnataka_Assembly_2023_Finalver_English.pdf#page=28",
+          "publisher": "Association for Democratic Reforms",
+          "title": "Karnataka Assembly 2023 vote share and victory margins, Puttur row",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20260905151031/https://adrindia.org/sites/default/files/Analysis_of_Vote_Share_and_Margin_of_Victory_of_Winners_Karnataka_Assembly_2023_Finalver_English.pdf",
+          "kind": "other",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        },
+        {
+          "url": "https://results.eci.gov.in/ResultAcGenMay2023/ConstituencywiseS10206.htm",
+          "publisher": "Election Commission of India",
+          "title": "Karnataka-Puttur-206, General Election to Vidhan Sabha Trends & Result May-2023",
+          "published": "2023-05-13",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20230513131422/https://results.eci.gov.in/ResultAcGenMay2023/ConstituencywiseS10206.htm",
+          "kind": "govt",
+          "link_status": "dead",
+          "link_checked": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    }
+  ],
+  "affidavits": [
+    {
+      "year": 2023,
+      "election": "Karnataka Legislative Assembly 2023, Puttur (206)",
+      "total_assets_inr": 706938294,
+      "total_liabilities_inr": 591422301.98,
+      "declared_cases": 1,
+      "cases_detail": [
+        {
+          "status": "pending",
+          "sections": [
+            "IPC 341",
+            "IPC 354",
+            "IPC 427",
+            "IPC 109",
+            "IPC 34"
+          ],
+          "court": "2nd Additional JMFC Court Mangalore",
+          "fir": "02/2023, Surathkal Police Station",
+          "charges_framed": false
+        }
+      ],
+      "education_declared": "Post Graduate: MA Politics from Karnataka State and University Mysore In 2009 (as transcribed by MyNeta)",
+      "profession_declared": "Farming and Industry",
+      "age_declared": 53,
+      "source_pdf_note": "The ECI affidavit portal (affidavit.eci.gov.in) requires an interactive search; the PDF link must be added by hand (see docs/MANUAL_UPDATES.md).",
+      "sources": [
+        {
+          "url": "https://myneta.info/Karnataka2023/candidate.php?candidate_id=8226",
+          "publisher": "MyNeta (Association for Democratic Reforms)",
+          "title": "ASHOK KUMAR RAI (Winner), PUTTUR (DAKSHINA KANNADA): Criminal & Asset Declaration",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20260506130252/https://myneta.info/Karnataka2023/candidate.php?candidate_id=8226",
+          "kind": "affidavit",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    }
+  ]
+}

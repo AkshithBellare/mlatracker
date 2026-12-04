@@ -1,0 +1,58 @@
+{
+  "slug": "mani-puttur-four-lane-proposal",
+  "title": {
+    "en": "Proposed four-lane road between Mani and Puttur",
+    "kn": "ಮಾಣಿ–ಪುತ್ತೂರು ಚತುಷ್ಪಥ ರಸ್ತೆ ಪ್ರಸ್ತಾವನೆ"
+  },
+  "summary": {
+    "en": "The MLA has proposed to NHAI a four-lane corridor branching off at Budoli, beyond Mani, and rejoining near Kabaka, so heavy vehicles can avoid the turn beneath the Mani flyover on NH-75. It is a proposal only."
+  },
+  "category": "roads",
+  "location": {
+    "name": "Mani (Budoli) → Kabaka",
+    "place_id": "mani",
+    "lat": 12.8353366,
+    "lng": 75.1220796
+  },
+  "status": "proposed",
+  "funding": "unknown",
+  "department": "National Highways Authority of India",
+  "mla_role": "proposed",
+  "milestones": [
+    {
+      "stage": "proposed",
+      "date": "2026-11-18",
+      "note": "Proposal submitted to NHAI, as reported.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/puttur-mla-proposes-four-lane-highway-between-mani-and-puttur/100487",
+          "publisher": "Construction World",
+          "title": "Puttur MLA Proposes Four-Lane Highway Between Mani and Puttur",
+          "published": "2026-11-18",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20261204130641/https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/puttur-mla-proposes-four-lane-highway-between-mani-and-puttur/100487",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/puttur-mla-proposes-four-lane-highway-between-mani-and-puttur/100487",
+      "publisher": "Construction World",
+      "title": "Puttur MLA Proposes Four-Lane Highway Between Mani and Puttur",
+      "published": "2026-11-18",
+      "accessed": "2026-12-04",
+      "archived_url": "https://web.archive.org/web/20261204130641/https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/puttur-mla-proposes-four-lane-highway-between-mani-and-puttur/100487",
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-04"
+    }
+  ],
+  "updated": "2026-12-04",
+  "verified_by": "unreviewed",
+  "related_news_items": []
+}

@@ -1,0 +1,161 @@
+{
+  "$ref": "#/definitions/Election",
+  "definitions": {
+    "Election": {
+      "type": "object",
+      "properties": {
+        "year": {
+          "type": "integer"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "assembly",
+            "lok_sabha",
+            "local_body",
+            "other"
+          ]
+        },
+        "constituency": {
+          "type": "string"
+        },
+        "party": {
+          "type": "string"
+        },
+        "votes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "vote_share_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "margin": {
+          "type": "integer"
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "won",
+            "lost"
+          ]
+        },
+        "runner_up": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "party": {
+              "type": "string"
+            },
+            "votes": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "name",
+            "party"
+          ],
+          "additionalProperties": false
+        },
+        "total_votes_polled": {
+          "type": "integer"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https:\\/\\/"
+              },
+              "publisher": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string"
+              },
+              "published": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?\\+05:30$"
+                  }
+                ]
+              },
+              "accessed": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "archived_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "news",
+                  "govt",
+                  "affidavit",
+                  "assembly",
+                  "official_social",
+                  "tender",
+                  "rti",
+                  "other"
+                ]
+              },
+              "link_status": {
+                "type": "string",
+                "enum": [
+                  "ok",
+                  "dead"
+                ]
+              },
+              "link_checked": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            },
+            "required": [
+              "url",
+              "publisher",
+              "accessed",
+              "kind"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "verified_by": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "year",
+        "level",
+        "constituency",
+        "party",
+        "result",
+        "sources",
+        "updated",
+        "verified_by"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

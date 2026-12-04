@@ -1,0 +1,20 @@
+available: true
+note: KLA does not publish member-wise attendance on its website. The only figure found is PRS Legislative Research's aggregate for 20 May 2023 to 19 December 2024. Session-wise figures can be requested by RTI (docs/RTI_DRAFTS.md).
+pending_rti: false
+items:
+  - session_name: 16th Assembly, sessions from 20 May 2023 to 19 December 2024 (aggregate)
+    from: "2023-05-20"
+    to: "2024-12-19"
+    attendance_pct: 93
+    state_average_pct: 79.3
+    updated: "2026-12-04"
+    verified_by: unreviewed
+    sources:
+      - url: https://prsindia.org/mlatrack/ashok-kumar-rai
+        publisher: PRS Legislative Research
+        title: MLA Track, Ashok Kumar Rai (data 20-05-2023 to 19-12-2024)
+        accessed: "2026-12-04"
+        kind: other
+        archived_url: https://web.archive.org/web/20261204131016/https://prsindia.org/mlatrack/ashok-kumar-rai
+        link_status: ok
+        link_checked: 2026-12-04

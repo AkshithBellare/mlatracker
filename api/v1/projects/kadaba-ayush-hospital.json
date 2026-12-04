@@ -1,0 +1,58 @@
+{
+  "slug": "kadaba-ayush-hospital",
+  "title": {
+    "en": "Ayush hospital at Kadaba (requested by the MLA)",
+    "kn": "ಕಡಬದಲ್ಲಿ ಆಯುಷ್ ಆಸ್ಪತ್ರೆ (ಶಾಸಕರ ಮನವಿ)"
+  },
+  "summary": {
+    "en": "In December 2024 the MLA met the Principal Secretary, Health and Family Welfare, and asked the government to sanction an Ayush hospital, saying 1.27 acres of government land had been identified at Kadaba. No sanction has been reported."
+  },
+  "category": "health",
+  "location": {
+    "name": "Kadaba",
+    "place_id": "kadaba",
+    "lat": 12.7424865,
+    "lng": 75.4643661
+  },
+  "status": "proposed",
+  "funding": "unknown",
+  "department": "Health and Family Welfare Department",
+  "mla_role": "proposed",
+  "milestones": [
+    {
+      "stage": "proposed",
+      "date": "2024-12-03",
+      "note": "MLA submitted a letter to the Principal Secretary, Health and Family Welfare, in Bengaluru.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
+          "publisher": "Mangalore Today",
+          "title": "Puttur MLA sought government sanction of Ayush hospital for Puttur",
+          "published": "2024-12-06",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20250904203648/https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
+      "publisher": "Mangalore Today",
+      "title": "Puttur MLA sought government sanction of Ayush hospital for Puttur",
+      "published": "2024-12-06",
+      "accessed": "2026-12-04",
+      "archived_url": "https://web.archive.org/web/20250904203648/https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-04"
+    }
+  ],
+  "updated": "2026-12-04",
+  "verified_by": "unreviewed",
+  "related_news_items": []
+}

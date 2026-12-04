@@ -1,0 +1,12 @@
+topics:
+  - { id: roads, label: { en: Roads, kn: ರಸ್ತೆ }, en: [road, highway, flyover, bridge, four-lane, asphalt, pothole, nhai, pwd], kn: [ರಸ್ತೆ, ಹೆದ್ದಾರಿ, ಸೇತುವೆ, ಮೇಲ್ಸೇತುವೆ, ಡಾಮರು] }
+  - { id: water, label: { en: Water, kn: ನೀರು }, en: [water, drinking water, jal jeevan, pipeline, dam, river, irrigation], kn: [ನೀರು, ಕುಡಿಯುವ ನೀರು, ಜಲಜೀವನ್, ಅಣೆಕಟ್ಟು, ನದಿ] }
+  - { id: health, label: { en: Health, kn: ಆರೋಗ್ಯ }, en: [hospital, medical college, health, doctor, ayush, clinic], kn: [ಆಸ್ಪತ್ರೆ, ವೈದ್ಯಕೀಯ, ಆರೋಗ್ಯ, ವೈದ್ಯ] }
+  - { id: education, label: { en: Education, kn: ಶಿಕ್ಷಣ }, en: [school, college, students, education, teacher, hostel], kn: [ಶಾಲೆ, ಕಾಲೇಜು, ವಿದ್ಯಾರ್ಥಿ, ಶಿಕ್ಷಣ, ಶಿಕ್ಷಕ] }
+  - { id: agriculture, label: { en: Agriculture, kn: ಕೃಷಿ }, en: [arecanut, farmer, agriculture, crop, campco, yellow leaf, rubber], kn: [ಅಡಿಕೆ, ರೈತ, ಕೃಷಿ, ಬೆಳೆ, ಹಳದಿ ಎಲೆ] }
+  - { id: assembly, label: { en: Assembly, kn: ವಿಧಾನಸಭೆ }, en: [assembly, session, belagavi, question hour, legislature, vidhana soudha], kn: [ವಿಧಾನಸಭೆ, ಅಧಿವೇಶನ, ಬೆಳಗಾವಿ, ಪ್ರಶ್ನೋತ್ತರ] }
+  - { id: transport, label: { en: Transport, kn: ಸಾರಿಗೆ }, en: [ksrtc, bus, rto, driving test, railway], kn: [ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ, ಬಸ್, ಆರ್‌ಟಿಒ, ರೈಲು] }
+  - { id: culture, label: { en: Culture, kn: ಸಂಸ್ಕೃತಿ }, en: [temple, kambala, yakshagana, tulu, festival, jatre, dasara], kn: [ದೇವಸ್ಥಾನ, ದೇವಳ, ಕಂಬಳ, ಯಕ್ಷಗಾನ, ತುಳು, ಜಾತ್ರೆ, ದಸರಾ] }
+  - { id: power, label: { en: Power, kn: ವಿದ್ಯುತ್ }, en: [electricity, power, mescom, streetlight, substation], kn: [ವಿದ್ಯುತ್, ಮೆಸ್ಕಾಂ, ಬೀದಿದೀಪ] }
+  - { id: governance, label: { en: Governance, kn: ಆಡಳಿತ }, en: [police, court, office, grievance, janata darshan, janaspandana, corruption, probe], kn: [ಪೊಲೀಸ್, ನ್ಯಾಯಾಲಯ, ಜನತಾ ದರ್ಶನ, ಜನಸ್ಪಂದನ, ಕುಂದುಕೊರತೆ] }
+  - { id: funds, label: { en: Funds, kn: ಅನುದಾನ }, en: [crore, lakh, sanctioned, grant, funds, budget], kn: [ಕೋಟಿ, ಲಕ್ಷ, ಮಂಜೂರು, ಅನುದಾನ, ಬಜೆಟ್] }

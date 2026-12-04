@@ -1,0 +1,221 @@
+{
+  "upcoming": [
+    {
+      "slug": "2026-12-02-kla-winter-session-belagavi",
+      "title": {
+        "en": "Karnataka Legislative Assembly session, Belagavi",
+        "kn": "ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆ ಅಧಿವೇಶನ, ಬೆಳಗಾವಿ"
+      },
+      "type": "assembly_session",
+      "start": "2026-12-02T11:00+05:30",
+      "end": "2026-12-11",
+      "sitting_days": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "venue": {
+        "name": "Suvarna Vidhana Soudha, Belagavi",
+        "address": "Suvarna Vidhana Soudha, Belagavi, Karnataka"
+      },
+      "is_public": true,
+      "status": "scheduled",
+      "sources": [
+        {
+          "url": "https://kla.kar.nic.in/assembly/lob/bulletin_dec2026.pdf",
+          "publisher": "Karnataka Legislative Assembly",
+          "title": "Bulletin Part-2 No. 21167 (6 November 2026): summons and sitting days of the session",
+          "published": "2026-11-06",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20261204130354/https://kla.kar.nic.in/assembly/lob/bulletin_dec2026.pdf",
+          "kind": "assembly"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    }
+  ],
+  "past": [
+    {
+      "slug": "2026-11-29-beeramale-hill-annual-meeting",
+      "title": {
+        "en": "Beeramale Hill development project annual meeting and statue unveiling",
+        "kn": "ಬೀರಮಲೆ ಬೆಟ್ಟ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆಯ ವಾರ್ಷಿಕ ಮಹಾಸಭೆ ಮತ್ತು ಪ್ರತಿಮೆ ಅನಾವರಣ"
+      },
+      "type": "cultural_religious",
+      "start": "2026-11-29",
+      "venue": {
+        "name": "Beeramale Gandhi Mantapa, Puttur"
+      },
+      "is_public": true,
+      "status": "scheduled",
+      "outcome": {
+        "en": "Suddi announced that Ashok Kumar Rai would unveil the statue of Kochanna Rai. His attendance has not been confirmed.",
+        "kn": "ಅಶೋಕ್ ಕುಮಾರ್ ರೈ ಅವರು ಕೋಚಣ್ಣ ರೈ ಅವರ ಪ್ರತಿಮೆಯನ್ನು ಅನಾವರಣಗೊಳಿಸಲಿದ್ದಾರೆ ಎಂದು ಸುದ್ದಿ ಪ್ರಕಟಿಸಿತ್ತು. ಅವರ ಹಾಜರಾತಿ ದೃಢಪಟ್ಟಿಲ್ಲ."
+      },
+      "sources": [
+        {
+          "url": "https://puttur.suddinews.com/archives/1014703",
+          "publisher": "Suddi News Puttur",
+          "title": "ನ.29: ಬೀರಮಲೆ ಬೆಟ್ಟ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆಯ ವಾರ್ಷಿಕ ಮಹಾಸಭೆ",
+          "published": "2026-11-27T15:32:11+05:30",
+          "accessed": "2026-12-04",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    },
+    {
+      "slug": "2026-11-29-ariyadka-utsava",
+      "title": {
+        "en": "Ariyadka Utsava 2026",
+        "kn": "ಅರಿಯಡ್ಕ ಉತ್ಸವ 2026"
+      },
+      "type": "cultural_religious",
+      "start": "2026-11-29",
+      "venue": {
+        "name": "S.M. Complex grounds, Kaudichar"
+      },
+      "is_public": true,
+      "status": "scheduled",
+      "outcome": {
+        "en": "Suddi listed Ashok Kumar Rai as a special guest. His attendance has not been confirmed.",
+        "kn": "ಅಶೋಕ್ ಕುಮಾರ್ ರೈ ಅವರು ವಿಶೇಷ ಅತಿಥಿಯಾಗಿ ಭಾಗವಹಿಸಲಿದ್ದಾರೆ ಎಂದು ಸುದ್ದಿ ಪ್ರಕಟಿಸಿತ್ತು. ಅವರ ಹಾಜರಾತಿ ದೃಢಪಟ್ಟಿಲ್ಲ."
+      },
+      "sources": [
+        {
+          "url": "https://puttur.suddinews.com/archives/1014670",
+          "publisher": "Suddi News Puttur",
+          "title": "ನ.29 ಕೌಡಿಚ್ಚಾರ್‌ನಲ್ಲಿ ಅರಿಯಡ್ಕ ಉತ್ಸವ – ಶಾಸಕರ ಅಭಿವೃದ್ಧಿ ಸಾಧನೆಗಳ ಸಂಭ್ರಮ",
+          "published": "2026-11-27T14:39:43+05:30",
+          "accessed": "2026-12-04",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    },
+    {
+      "slug": "2026-11-21-rguhs-inspection-medical-college",
+      "title": {
+        "en": "RGUHS expert team inspects Puttur medical college arrangements",
+        "kn": "ಪುತ್ತೂರು ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಸಿದ್ಧತೆ: ಆರ್‌ಜಿಯುಎಚ್‌ಎಸ್ ತಜ್ಞರ ತಂಡದ ಪರಿಶೀಲನೆ"
+      },
+      "type": "review_meeting",
+      "start": "2026-11-21",
+      "all_day": true,
+      "venue": {
+        "name": "Puttur taluk government hospital"
+      },
+      "is_public": true,
+      "status": "happened",
+      "outcome": {
+        "en": "A three-member committee reviewed works and documents for admitting 50 students in 2027; the MLA was present and spoke about equipment, recruitment and a Rs 7 crore hostel."
+      },
+      "related_projects": [
+        "puttur-government-medical-college"
+      ],
+      "sources": [
+        {
+          "url": "https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1336002",
+          "publisher": "Daijiworld",
+          "title": "Puttur: RGUHS expert team inspects medical college works, documents",
+          "published": "2026-11-22T16:00:35+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20261204130337/https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1336002",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    },
+    {
+      "slug": "2026-02-01-national-flagpole-installation",
+      "title": {
+        "en": "Installation of the 80-metre national flagpole, Nellikatte",
+        "kn": "ನೆಲ್ಲಿಕಟ್ಟೆಯಲ್ಲಿ 80 ಮೀ ರಾಷ್ಟ್ರಧ್ವಜ ಸ್ತಂಭ ಸ್ಥಾಪನೆ"
+      },
+      "type": "other",
+      "start": "2026-02-01",
+      "all_day": true,
+      "venue": {
+        "name": "Near the private bus stand, Nellikatte, Puttur",
+        "lat": 12.7637559,
+        "lng": 75.2058539
+      },
+      "is_public": true,
+      "status": "happened",
+      "outcome": {
+        "en": "The flagpole was erected and the flag hoisted briefly on a trial basis; the MLA was present."
+      },
+      "related_projects": [
+        "puttur-national-flagpole"
+      ],
+      "sources": [
+        {
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1305337",
+          "publisher": "Daijiworld",
+          "title": "Karnataka's third tallest national flagpole installed at Puttur",
+          "published": "2026-02-02T10:41:54+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20261204130330/https://daijiworld.com/news/newsDisplay?newsID=1305337",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-04",
+      "verified_by": "unreviewed"
+    }
+  ],
+  "next_public_appearance": null,
+  "in_session_now": {
+    "slug": "2026-12-02-kla-winter-session-belagavi",
+    "title": {
+      "en": "Karnataka Legislative Assembly session, Belagavi",
+      "kn": "ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆ ಅಧಿವೇಶನ, ಬೆಳಗಾವಿ"
+    },
+    "type": "assembly_session",
+    "start": "2026-12-02T11:00+05:30",
+    "end": "2026-12-11",
+    "sitting_days": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+    ],
+    "venue": {
+      "name": "Suvarna Vidhana Soudha, Belagavi",
+      "address": "Suvarna Vidhana Soudha, Belagavi, Karnataka"
+    },
+    "is_public": true,
+    "status": "scheduled",
+    "sources": [
+      {
+        "url": "https://kla.kar.nic.in/assembly/lob/bulletin_dec2026.pdf",
+        "publisher": "Karnataka Legislative Assembly",
+        "title": "Bulletin Part-2 No. 21167 (6 November 2026): summons and sitting days of the session",
+        "published": "2026-11-06",
+        "accessed": "2026-12-04",
+        "archived_url": "https://web.archive.org/web/20261204130354/https://kla.kar.nic.in/assembly/lob/bulletin_dec2026.pdf",
+        "kind": "assembly"
+      }
+    ],
+    "updated": "2026-12-04",
+    "verified_by": "unreviewed"
+  }
+}

@@ -1,0 +1,47 @@
+name: Refresh MLA Facebook posts
+on:
+  schedule:
+    - cron: '45 0 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Validate the Facebook response without writing or publishing
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: mla-data-writer
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.dry_run && github.ref || 'refs/heads/main' }}
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Fetch public post links
+        run: pnpm fetch:facebook
+        env:
+          MLA_FACEBOOK_PAGE_TOKEN: ${{ secrets.MLA_FACEBOOK_PAGE_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+      - name: Publish changed post links
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/facebook-posts.json
+          if git diff --cached --quiet; then exit 0; fi
+          pnpm build:api --dry-run
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update MLA Facebook posts"
+          git push origin HEAD:main
+          gh workflow run build-publish.yml --ref main -f dry_run=false

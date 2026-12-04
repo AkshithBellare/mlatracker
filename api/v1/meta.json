@@ -1,0 +1,59 @@
+{
+  "next_public_appearance": null,
+  "schema_version": 1,
+  "version": "1.0.0",
+  "generated_at": "2026-12-04T19:29:05+05:30",
+  "last_updated": {
+    "news": "2026-12-04T18:58:33+05:30",
+    "projects": "2026-12-04",
+    "events": "2026-12-04",
+    "promises": "2026-12-04",
+    "record": "2026-12-04",
+    "profile": "2026-12-04"
+  },
+  "counts": {
+    "projects_total": 9,
+    "projects_by_status": {
+      "proposed": 2,
+      "announced": 2,
+      "in_progress": 2,
+      "sanctioned": 2,
+      "completed": 1
+    },
+    "projects_new_30d": 1,
+    "promises_total": 2,
+    "promises_by_status": {
+      "unclear": 2
+    },
+    "sources_total": 47,
+    "days_in_office": 1294,
+    "days_left_in_term": 532,
+    "funds_sanctioned_inr": null,
+    "funds_sanctioned_basis": null,
+    "funds_categories": 0,
+    "news_total": 25,
+    "news_new_today": 25,
+    "attendance_pct": 93,
+    "state_attendance_pct": 79.3,
+    "attendance_period": "2023-05-20 to 2024-12-19"
+  },
+  "endpoints": [
+    "meta.json",
+    "profile.json",
+    "elections.json",
+    "projects.json",
+    "projects/<slug>.json",
+    "promises.json",
+    "events.json",
+    "events.ics",
+    "news.json",
+    "news/<yyyy>.json",
+    "record.json",
+    "corrections.json",
+    "sources.json",
+    "feed.xml",
+    "types.d.ts",
+    "schema/*.schema.json",
+    "media/*"
+  ]
+}
