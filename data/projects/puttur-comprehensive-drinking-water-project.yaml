@@ -28,7 +28,7 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: 2026-12-06
       - url: https://newskarnataka.com/mangaluru/rs-1010-crore-sanctioned-for-puttur-water-project/29102024/
         publisher: News Karnataka
         title: Rs 1,010 Crore Sanctioned for Puttur Water Project
@@ -37,7 +37,7 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20261204130538/https://newskarnataka.com/mangaluru/rs-1010-crore-sanctioned-for-puttur-water-project/29102024/
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: 2026-12-06
 sources:
   - url: https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
     publisher: Deccan Herald
@@ -47,6 +47,6 @@ sources:
     kind: news
     archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
     link_status: ok
-    link_checked: 2026-12-04
+    link_checked: 2026-12-06
 updated: "2026-12-04"
 verified_by: unreviewed

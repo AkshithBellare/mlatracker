@@ -30,7 +30,7 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20261204130330/https://daijiworld.com/news/newsDisplay?newsID=1305337
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: 2026-12-06
 sources:
   - url: https://daijiworld.com/news/newsDisplay?newsID=1305337
     publisher: Daijiworld
@@ -40,6 +40,6 @@ sources:
     kind: news
     archived_url: https://web.archive.org/web/20261204130330/https://daijiworld.com/news/newsDisplay?newsID=1305337
     link_status: ok
-    link_checked: 2026-12-04
+    link_checked: 2026-12-06
 updated: "2026-12-04"
 verified_by: unreviewed

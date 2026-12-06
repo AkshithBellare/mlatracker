@@ -18,5 +18,7 @@ sources:
     published: "2026-11-27T14:39:43+05:30"
     accessed: "2026-12-04"
     kind: news
+    link_status: ok
+    link_checked: 2026-12-06
 updated: "2026-12-04"
 verified_by: unreviewed
