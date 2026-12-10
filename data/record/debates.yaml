@@ -19,12 +19,14 @@ items:
         published: "2026-01-28"
         accessed: "2026-12-04"
         kind: news
+        archived_url: https://web.archive.org/web/20260129115630/https://vijaykarnataka.com/news/karnataka/tulu-as-the-second-official-language-request-of-mlas-to-the-speaker-in-tulu-language/articleshow/127696094.cms
       - url: https://theprint.in/india/karnataka-open-to-making-tulu-second-additional-official-language-minister/2839034/
         publisher: Press Trust of India
         title: Karnataka open to making Tulu second additional official language
         published: "2026-01-28"
         accessed: "2026-12-04"
         kind: news
+        archived_url: https://web.archive.org/web/20261206080016/https://theprint.in/india/karnataka-open-to-making-tulu-second-additional-official-language-minister/2839034/
   - date: "2025-03-13"
     session: 16th Assembly, budget session
     subject:
@@ -47,6 +49,7 @@ items:
         title: Assembly proceedings, 13 March 2025, PDF p. 237
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261207084633/https://kla.kar.nic.in/assembly/debates/debates13032025.pdf#page=237
   - date: "2024-07-23"
     session: 16th Assembly, July session
     subject:
@@ -66,11 +69,13 @@ items:
         published: "2024-07-23"
         accessed: "2026-12-04"
         kind: news
+        archived_url: https://web.archive.org/web/20240806101137/https://tv9kannada.com/videos/tulu-language-is-loud-in-the-assembly-session-is-this-mangaluru-session-r-ashok-said-karnataka-news-in-kannada-ggs-871114.html
       - url: https://kla.kar.nic.in/assembly/legislation/legibuss_1604.pdf#page=60
         publisher: Karnataka Legislative Assembly
         title: Fourth session business summary, 23 July 2024, calling-attention item 16
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261206080153/https://kla.kar.nic.in/assembly/legislation/legibuss_1604.pdf#page=60
   - date: "2023-07-18"
     session: 16th Assembly, July session
     subject:
@@ -90,11 +95,13 @@ items:
         published: "2023-07-18"
         accessed: "2026-12-04"
         kind: news
+        archived_url: https://web.archive.org/web/20261207084707/https://www.youtube.com/watch?v=9kI3MXaQ0ao
       - url: https://kla.kar.nic.in/assembly/debates/debates18072023.pdf#page=354
         publisher: Karnataka Legislative Assembly
         title: Assembly proceedings, 18 July 2023, PDF pp. 354–356
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261207084721/https://kla.kar.nic.in/assembly/debates/debates18072023.pdf#page=354
   - date: "2023-07-18"
     session: 16th Assembly, July session
     subject:
@@ -117,6 +124,7 @@ items:
         title: Assembly proceedings, 18 July 2023, PDF p. 29
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261207084721/https://kla.kar.nic.in/assembly/debates/debates18072023.pdf#page=29
   - date: "2023-12-08"
     session: 16th Assembly, winter session, Belagavi
     subject:
@@ -139,6 +147,7 @@ items:
         title: Assembly proceedings, 8 December 2023, p. 106
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261209115145/https://kla.kar.nic.in/assembly/debates/debates08122023.pdf#page=106
       - url: https://english.varthabharati.in/karavali/congress-mla-ashok-rai-raises-concerns-over-yellow-disease-in-arecanut-crops-in-dk-district
         publisher: Vartha Bharati
         title: Congress MLA Ashok Rai raises concerns over yellow disease in arecanut crops in DK district
@@ -169,6 +178,7 @@ items:
         title: Assembly proceedings, 29 February 2024, p. 196
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261205081850/https://kla.kar.nic.in/assembly/debates/debates29022024.pdf#page=196
   - date: "2023-07-10"
     session: 16th Assembly, July session
     subject:
@@ -191,3 +201,4 @@ items:
         title: Assembly proceedings, 10 July 2023, p. 134
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261208110934/https://kla.kar.nic.in/assembly/debates/debates10072023.pdf#page=134
