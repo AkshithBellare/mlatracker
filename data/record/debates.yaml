@@ -47,6 +47,7 @@ items:
         title: Assembly proceedings, 13 March 2025, PDF p. 237
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261207084633/https://kla.kar.nic.in/assembly/debates/debates13032025.pdf#page=237
   - date: "2024-07-23"
     session: 16th Assembly, July session
     subject:
@@ -117,6 +118,7 @@ items:
         title: Assembly proceedings, 18 July 2023, PDF p. 29
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261207084721/https://kla.kar.nic.in/assembly/debates/debates18072023.pdf#page=29
   - date: "2023-12-08"
     session: 16th Assembly, winter session, Belagavi
     subject:
@@ -139,6 +141,7 @@ items:
         title: Assembly proceedings, 8 December 2023, p. 106
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261209115145/https://kla.kar.nic.in/assembly/debates/debates08122023.pdf#page=106
       - url: https://english.varthabharati.in/karavali/congress-mla-ashok-rai-raises-concerns-over-yellow-disease-in-arecanut-crops-in-dk-district
         publisher: Vartha Bharati
         title: Congress MLA Ashok Rai raises concerns over yellow disease in arecanut crops in DK district
@@ -191,3 +194,4 @@ items:
         title: Assembly proceedings, 10 July 2023, p. 134
         accessed: "2026-12-04"
         kind: assembly
+        archived_url: https://web.archive.org/web/20261208110934/https://kla.kar.nic.in/assembly/debates/debates10072023.pdf#page=134
