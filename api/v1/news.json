@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "updated": "2026-12-18",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://www.prajavani.net/district/dakshina-kannada/ravi-moolya-death-in-jail-puttur-mla-ashok-rai-demands-investigation-4471262",
+          "publisher": "Prajavani",
+          "title": "ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಆಗ್ರಹ",
+          "published": "2026-12-18T06:30:00+05:30",
+          "accessed": "2026-12-18",
+          "kind": "news"
+        }
+      ],
+      "id": "ecfd848f5033fbae015e6ef88a3bc600c4f1e47b",
+      "title": "ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಆಗ್ರಹ",
+      "url": "https://www.prajavani.net/district/dakshina-kannada/ravi-moolya-death-in-jail-puttur-mla-ashok-rai-demands-investigation-4471262",
+      "canonical_url": "https://prajavani.net/district/dakshina-kannada/ravi-moolya-death-in-jail-puttur-mla-ashok-rai-demands-investigation-4471262",
+      "publisher": "Prajavani",
+      "lang": "kn",
+      "published": "2026-12-18T06:30:00+05:30",
+      "fetched": "2026-12-18T11:14:55+05:30",
+      "excerpt": "puttur jail case: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥಗೊಂಡು ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಮೃತಪಟ್ಟ ರವಿ ಮೂಲ್ಯ ಅವರ ಸಾವಿನ ಬಗ್ಗೆ ನಿಷ್ಪಕ್ಷಪಾತ ತನಿಖೆ ನಡೆಸುವಂತೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಪೊಲೀಸ್ ಇಲಾಖೆಗೆ ಒತ್ತಾಯಿಸಿದ್ದಾರೆ.",
+      "topics": [],
+      "confidence": 0.8,
+      "via": "publisher_sitemap"
+    },
+    {
       "updated": "2026-12-04",
       "verified_by": "unreviewed",
       "sources": [
@@ -747,14 +773,6 @@
   ],
   "weekly_counts": [
     {
-      "week_start": "2026-09-14",
-      "count": 0
-    },
-    {
-      "week_start": "2026-09-21",
-      "count": 1
-    },
-    {
       "week_start": "2026-09-28",
       "count": 0
     },
@@ -793,6 +811,14 @@
     {
       "week_start": "2026-11-30",
       "count": 1
+    },
+    {
+      "week_start": "2026-12-07",
+      "count": 0
+    },
+    {
+      "week_start": "2026-12-14",
+      "count": 1
     }
   ],
   "top_sources": [
@@ -825,6 +851,12 @@
       "count": 3,
       "logo_abbr": "VB",
       "color": "#1E8449"
+    },
+    {
+      "publisher": "Prajavani",
+      "count": 1,
+      "logo_abbr": "PV",
+      "color": "#7D3C98"
     },
     {
       "publisher": "Construction World",
@@ -889,5 +921,5 @@
       "count": 1
     }
   ],
-  "total": 25
+  "total": 26
 }
