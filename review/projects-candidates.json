@@ -1,4 +1,5 @@
 {
+  "generated": "2026-12-18T11:14:57+05:30",
   "items": [
     {
       "id": "project:1794e87b4b36db1562a1c9ce52c87a5387776228",
@@ -7,22 +8,51 @@
       "found_by": "source review",
       "headline": "Puttur MLA requested five additional Karnataka Public Schools",
       "why": "Compare the request with the ministerial order before recording any sanction or individual school.",
-      "source": {
-        "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
-        "publisher": "The Times of India",
-        "accessed": "2026-12-04",
-        "published": "2025-05-18",
-        "kind": "news"
-      },
       "sources": [
         {
           "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
           "publisher": "The Times of India",
-          "accessed": "2026-12-04",
           "published": "2025-05-18",
+          "accessed": "2026-12-04",
           "kind": "news"
         }
       ],
+      "source": {
+        "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
+        "publisher": "The Times of India",
+        "published": "2025-05-18",
+        "accessed": "2026-12-04",
+        "kind": "news"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "project:ecfd848f5033fbae015e6ef88a3bc600c4f1e47b",
+      "kind": "project",
+      "found": "2026-12-18T11:14:57+05:30",
+      "found_by": "fetch-news",
+      "headline": "ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಆಗ್ರಹ",
+      "why": "stage \"proposed\", no matching project",
+      "sources": [
+        {
+          "url": "https://prajavani.net/district/dakshina-kannada/ravi-moolya-death-in-jail-puttur-mla-ashok-rai-demands-investigation-4471262",
+          "publisher": "Prajavani",
+          "title": "ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಆಗ್ರಹ",
+          "published": "2026-12-18T06:30:00+05:30",
+          "accessed": "2026-12-18",
+          "kind": "news"
+        }
+      ],
+      "source": {
+        "url": "https://prajavani.net/district/dakshina-kannada/ravi-moolya-death-in-jail-puttur-mla-ashok-rai-demands-investigation-4471262",
+        "publisher": "Prajavani",
+        "title": "ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಆಗ್ರಹ",
+        "published": "2026-12-18T06:30:00+05:30",
+        "accessed": "2026-12-18",
+        "kind": "news"
+      },
+      "suggested_yaml": "slug: project-253b09cd\ntitle:\n  en: \"CHECK: English title needed\"\n  kn: \"ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ\n    ಆಗ್ರಹ\"\ncategory: health\nlocation:\n  name: \"CHECK: location\"\nstatus: proposed\nfunding: unknown\nmla_role: proposed\nmilestones:\n  - stage: proposed\n    date: 2026-12-18\n    note: 'CHECK: summarise what the article says. Detected from headline:\n      \"ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ\n      ಆಗ್ರಹ\"'\n    basis: news_report\n    sources:\n      - &a1\n        url: https://prajavani.net/district/dakshina-kannada/ravi-moolya-death-in-jail-puttur-mla-ashok-rai-demands-investigation-4471262\n        publisher: Prajavani\n        title: \"ಪುತ್ತೂರು: ಜೈಲಿನಲ್ಲಿ ಅಸ್ವಸ್ಥರಾಗಿದ್ದ ರವಿ ಮೂಲ್ಯ ಸಾವು, ತನಿಖೆಗೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ\n          ಆಗ್ರಹ\"\n        published: 2026-12-18T06:30:00+05:30\n        accessed: 2026-12-18\n        kind: news\nsources:\n  - *a1\nupdated: 2026-12-18\nverified_by: unreviewed\n",
+      "suggested_path": "data/projects/project-253b09cd.yaml",
       "status": "unverified"
     }
   ]
