@@ -1,4 +1,4 @@
-## Dead source links (2026-12-04)
+## Dead source links (2026-12-20)
 
 - https://results.eci.gov.in/ResultAcGenMay2023/ConstituencywiseS10206.htm
   - in `data/elections.yaml`
