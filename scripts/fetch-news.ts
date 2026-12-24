@@ -188,7 +188,8 @@ async function fetchAll(q: ReturnType<typeof NewsQueries.parse>, s: ReturnType<t
   }
   for (const [u, via, lang, pubName] of urls) {
     try {
-      const r = await politeFetch(u, { minIntervalMs: 1200 });
+      const accept = via === 'publisher_api' ? 'application/json' : 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8';
+      const r = await politeFetch(u, { minIntervalMs: 1200, headers: { Accept: accept } });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const body = await r.text();
       if (via === 'publisher_sitemap') raw.push(...parseSitemap(body, pubName!, lang, q.max_age_days));
