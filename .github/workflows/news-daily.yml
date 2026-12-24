@@ -10,8 +10,8 @@ on:
         default: true
 permissions:
   contents: write
-  pull-requests: write
   actions: write
+  issues: write
 concurrency:
   group: mla-data-writer
   cancel-in-progress: false
@@ -24,6 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ inputs.dry_run && github.ref || 'refs/heads/main' }}
           fetch-depth: 0
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
@@ -34,36 +35,25 @@ jobs:
       - name: Collect updates
         run: pnpm fetch:news
       - run: pnpm extract:candidates
+        continue-on-error: true
         env:
           EXTRACTION_MODEL: ${{ vars.EXTRACTION_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - run: pnpm validate
-      - name: Record validated news
+      - run: pnpm validate && pnpm guard:automated && pnpm build:api --dry-run
+      - name: List new unverified candidates
+        run: pnpm --silent review:summary --new --out="$RUNNER_TEMP/candidates.md"
+      - name: Publish validated news
+        if: env.DRY_RUN == '0'
+        run: scripts/push-data.sh "Update sourced MLA news" data/news review
+      - name: Report unverified candidates
         if: env.DRY_RUN == '0'
         run: |
-          git config user.name github-actions[bot]
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/news
-          if ! git diff --cached --quiet; then
-            git commit -m "Update sourced MLA news"
-            git push origin HEAD:main
-            gh workflow run build-publish.yml -f dry_run=false
+          if [ -s "$RUNNER_TEMP/candidates.md" ]; then
+            gh issue create --title "Unverified news candidates $(date -u +%F)" --body-file "$RUNNER_TEMP/candidates.md"
           fi
       - run: pnpm archive:sources
-      - run: pnpm validate
-      - name: Prepare review
-        id: review
+        continue-on-error: true
+      - run: pnpm validate && pnpm guard:automated
+      - name: Publish archive links
         if: env.DRY_RUN == '0'
-        run: |
-          pnpm --silent review:summary > "$RUNNER_TEMP/review.md"
-          echo "branch=review/$(date -u +%F)-${{ github.workflow }}" >> "$GITHUB_OUTPUT"
-      - uses: peter-evans/create-pull-request@v7
-        if: env.DRY_RUN == '0'
-        with:
-          branch: ${{ steps.review.outputs.branch }}
-          delete-branch: true
-          title: Review ${{ github.workflow }} updates
-          body-path: ${{ runner.temp }}/review.md
-          add-paths: |
-            review
-            data
+        run: scripts/push-data.sh "Add archived copies of cited sources" data

@@ -13,7 +13,9 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: mla-data-writer
+  # Separate from mla-data-writer: GitHub keeps one pending run per group, so a queued
+  # collector would otherwise cancel a waiting deployment.
+  group: mla-publish
   cancel-in-progress: false
 jobs:
   publish:
@@ -39,7 +41,12 @@ jobs:
             git config user.name github-actions[bot]
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m "Rebuild static MLA API"
-            git push origin HEAD:main
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin HEAD:main; then exit 0; fi
+              sleep $((attempt * 3))
+            done
+            exit 1
           fi
       - if: ${{ !inputs.dry_run }}
         run: mkdir -p _site/api && cp -R api/v1 _site/api/

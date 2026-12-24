@@ -56,7 +56,7 @@ test.each([
   ['fetch-assembly', '--fixture=tests/fixtures/assembly.html'],
   ['fetch-tenders', '--import=tests/fixtures/tenders.csv'],
   ['extract-candidates'], ['review-summary'], ['archive-sources', '--limit=0'],
-  ['export-schema'], ['validate'], ['build-api'],
+  ['export-schema'], ['validate'], ['build-api'], ['review-summary', '--new'],
 ])('offline CLI preview for %s', (script, ...args) => {
   const output = execFileSync(process.execPath, ['--import','tsx','scripts/'+script+'.ts','--dry-run',...args], {encoding:'utf8'});
   expect(JSON.parse(output.trim().split('\n').at(-1)!)).toHaveProperty('script',script);
@@ -122,4 +122,32 @@ test('Facebook refresh rejects partial lists when either API edge fails', async 
     ? new Response(null, { status: 403 })
     : Response.json({ data: [] })) as typeof fetch;
   await expect(collectFacebookPosts('test-token', request)).rejects.toThrow('video_reels returned HTTP 403');
+});
+
+import { automatedChangeErrors } from '../scripts/guard-automated.ts';
+test('unattended commits may add confident news and source metadata only', () => {
+  const check = (file: string, before: unknown, after: unknown) => automatedChangeErrors(file, before, after, 0.7).length;
+  const news = 'data/news/2026/2026-12.json';
+  const item = { id: 'a', title: 'Puttur MLA opens road', confidence: 0.8, sources: [{ url: 'https://example.org/a' }] };
+  expect(check(news, null, [item])).toBe(0);
+  expect(check(news, [item], [{ ...item, sources: [{ ...item.sources[0], archived_url: 'https://web.archive.org/x', link_status: 'ok' }] }])).toBe(0);
+  expect(check(news, [], [{ ...item, confidence: 0.45 }])).toBe(1);
+  expect(check(news, [], [{ ...item, title: 'Puttur MLA accused of fraud' }])).toBe(1);
+  expect(check(news, [], [{ ...item, excerpt: 'ಭ್ರಷ್ಟಾಚಾರ ಆರೋಪ' }])).toBe(1);
+  expect(check(news, [item], [{ ...item, title: 'Rewritten' }])).toBe(1);
+  expect(check(news, [item], [])).toBe(1);
+  const project = { slug: 'road', status: 'proposed', sources: [{ url: 'https://example.org/a' }] };
+  expect(check('data/projects/road.yaml', project, { ...project, sources: [{ ...project.sources[0], archived_url: 'https://web.archive.org/x' }] })).toBe(0);
+  expect(check('data/projects/road.yaml', project, { ...project, status: 'completed' })).toBe(1);
+  expect(check('data/projects/new.yaml', null, project)).toBe(1);
+  expect(check('data/projects/road.yaml', project, null)).toBe(1);
+  expect(check('data/state/assembly-seen.json', null, ['https://example.org/a.pdf'])).toBe(0);
+});
+test('scheduled jobs publish straight to main behind the automated gate', () => {
+  for (const name of ['news-daily', 'assembly-weekly', 'links-weekly']) {
+    const text = readFileSync('.github/workflows/' + name + '.yml', 'utf8');
+    expect(text).not.toMatch(/pull-request/);
+    expect(text.indexOf('guard:automated')).toBeGreaterThan(0);
+    expect(text.indexOf('guard:automated')).toBeLessThan(text.indexOf('push-data.sh'));
+  }
 });

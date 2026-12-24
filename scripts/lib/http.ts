@@ -2,7 +2,7 @@
  * Polite HTTP: descriptive User-Agent, ≤ 1 request/sec per host, robots.txt respected, retries on 5xx.
  * Never used to get past logins, CAPTCHAs or paywalls.
  */
-export const USER_AGENT = 'WhatsMyMLADoingBot/1.0 (+https://putturcity.com/mla/about)';
+export const USER_AGENT = 'Mozilla/5.0 (compatible; WhatsMyMLADoingFetcher/1.0; +https://putturcity.com/mla/about)';
 
 const lastHit = new Map<string, number>();
 const robotsCache = new Map<string, string[]>();
@@ -29,7 +29,7 @@ export function parseRobots(txt: string): string[] {
     if (!m) continue;
     const [, k, v] = m;
     if (k.toLowerCase() === 'user-agent') {
-      applies = (!sawRule && applies) || v === '*' || /whatsmymladoingbot/i.test(v);
+      applies = (!sawRule && applies) || v === '*' || /whatsmymladoing/i.test(v);
       sawRule = false;
     } else {
       sawRule = true;

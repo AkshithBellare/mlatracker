@@ -29,6 +29,9 @@ import { NewsQueries, SourcesConfig, TopicsConfig, NewsItem, type ReviewCandidat
 
 type NewsItemT = ReturnType<typeof NewsItem.parse>;
 
+/** Items matching this are never published automatically (see scripts/guard-automated.ts). */
+export const ALLEGATION = /alleg|accus|corrupt|extort|scam|ಆರೋಪ|ಭ್ರಷ್ಟಾಚಾರ/i;
+
 export interface RawItem { title: string; link: string; pubDate?: string; source?: string; sourceUrl?: string; description?: string; via: 'google_news' | 'publisher_rss' | 'publisher_sitemap' | 'publisher_api'; lang: 'en' | 'kn' }
 
 const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_', textNodeName: '#text' });
@@ -124,7 +127,7 @@ export function routeItems(raw: RawItem[], existing: Dedupable[], cfgs: { q: Ret
     if (isDuplicate(candidate, seen)) { out.duplicates++; continue; }
     const description = excerptFrom(r.description);
     // A publisher feed description can contain article text. Use it only for classification.
-    const requiresReview = /alleg|accus|corrupt|extort|scam|ಆರೋಪ|ಭ್ರಷ್ಟಾಚಾರ/i.test(title + ' ' + (description ?? ''));
+    const requiresReview = ALLEGATION.test(title + ' ' + (description ?? ''));
     const s = scoreItem(`${title} ${description ?? ''}`, cfgs.q, { localPublisher: pub?.local });
     if (s.drop || s.confidence < cfgs.q.thresholds.review) { out.dropped++; continue; }
     if (!r.pubDate || !Number.isFinite(Date.parse(r.pubDate))) { out.dropped++; continue; }
@@ -223,7 +226,7 @@ export async function main() {
       if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) continue;
       const $ = loadHtml(await response.text());
       const excerpt = excerptFrom($('meta[name="description"]').first().attr('content'));
-      if (excerpt) item.excerpt = excerpt;
+      if (excerpt && !ALLEGATION.test(excerpt)) item.excerpt = excerpt;
     } catch (error) { info(`Metadata unavailable for ${item.url}: ${String(error)}`); }
   }
   // append-only monthly files

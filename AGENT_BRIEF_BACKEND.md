@@ -397,6 +397,8 @@ have at least one unit test with saved fixtures (no live network in tests).
   `meta.json` with counts and `last_updated` timestamps per section.
 
 ### 6.8 Review flow (GitHub Actions)
+> Changed 2026-12-24 at the owner's request: scheduled jobs no longer open pull requests. See README, "What the scheduled jobs publish".
+
 - The fetch jobs commit `data/news/**` directly when it passes validation, and put
   everything in `review/**` on a branch `review/<date>`, opening a **pull request**
   with a human-readable summary: each candidate, its source link, and the

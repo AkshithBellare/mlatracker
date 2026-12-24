@@ -20,6 +20,7 @@
     "archive:sources": "node --import tsx scripts/archive-sources.ts",
     "check:links": "node --import tsx scripts/check-links.ts",
     "review:summary": "node --import tsx scripts/review-summary.ts",
+    "guard:automated": "node --import tsx scripts/guard-automated.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "add:news": "node --import tsx scripts/add-news.ts"
