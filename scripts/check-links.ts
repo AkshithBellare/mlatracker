@@ -20,8 +20,8 @@ export function verdict(status: number | 'error'): 'ok' | 'dead' | 'unknown' {
 
 async function check(url: string): Promise<number | 'error'> {
   try {
-    let r = await politeFetch(url, { method: 'HEAD', retries: 1 });
-    if ([403, 404, 405, 410].includes(r.status)) r = await politeFetch(url, { retries: 1 });
+    let r = await politeFetch(url, { method: 'HEAD', retries: 1, skipRobots: true });
+    if ([403, 404, 405, 410].includes(r.status)) r = await politeFetch(url, { retries: 1, skipRobots: true });
     return r.status;
   } catch { return 'error'; }
 }

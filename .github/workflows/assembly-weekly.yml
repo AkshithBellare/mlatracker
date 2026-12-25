@@ -39,7 +39,10 @@ jobs:
           node --input-type=module -e "import fs from 'node:fs'; import YAML from 'yaml'; const c=YAML.parse(fs.readFileSync('data/config/assembly.yaml','utf8')); console.log('active='+(c.daily_during_session && c.session_months.includes(new Date().getUTCMonth()+1)))" >> "$GITHUB_OUTPUT"
       - name: Collect updates
         if: github.event.schedule != '0 2 * * 0,2-6' || steps.calendar.outputs.active == 'true'
-        run: pnpm fetch:assembly
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: pnpm fetch:assembly ${{ inputs.dry_run && '--dry-run' || '' }}
       - run: pnpm validate && pnpm guard:automated
       - name: List new documents
         run: pnpm --silent review:summary --new --out="$RUNNER_TEMP/documents.md"
