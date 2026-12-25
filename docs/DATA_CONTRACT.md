@@ -45,7 +45,7 @@ A main-branch update builds and deploys the Pages artifact. Daily news collectio
 
 ## Facebook updates
 
-The backend includes up to ten public Facebook post and Reel permalinks in `profile.json` under `facebook_posts`, newest first. Each API-fetched row has an IST publication timestamp. The initial four manually captured rows have permalinks only. The overview shows the newest available post. MLA News loads up to ten embeds as they approach the viewport and keeps a direct link for each post.
+The backend includes up to ten public Facebook post and Reel permalinks in `profile.json` under `facebook_posts`, newest first. Each API-fetched row has an IST publication timestamp. The initial four manually captured rows have permalinks only. The overview shows the three newest available posts. The dedicated MLA Posts page (`/mla/posts`) loads up to ten embeds as they approach the viewport, separate from MLA News, and keeps a direct link for each post.
 
 The `Refresh MLA Facebook posts` workflow is scheduled daily at 06:15 IST and supports a manual dry run. It uses the published-posts and video-reels Graph API endpoints for Page `1528166434074762`. Changed snapshots flow through the existing API publication and frontend sync. API failures leave the last saved list in place and fail the Facebook job independently of the daily news collection.
 
