@@ -1,0 +1,52 @@
+{
+  "slug": "mundur-govt-school-auditorium-kitchen",
+  "title": {
+    "en": "Auditorium hall and midday-meal kitchen building, Govt School Mundur",
+    "kn": "ಮುಂಡೂರು ಸರ್ಕಾರಿ ಶಾಲೆಯಲ್ಲಿ ಸಭಾಂಗಣ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಬಿಸಿಯೂಟದ ಅಡುಗೆ ಕೋಣೆ ಕಟ್ಟಡ"
+  },
+  "summary": {
+    "en": "A Rs 75.3 lakh government-funded auditorium hall and modern midday-meal kitchen building at Government Upgraded Higher Primary School, Mundur. MLA Ashok Kumar Rai laid the foundation stone on 24 December 2026 alongside inaugurating a Rs 20 lakh donor-funded school building."
+  },
+  "category": "education",
+  "location": {
+    "name": "Mundur, Puttur taluk",
+    "place_id": "munduru"
+  },
+  "status": "in_progress",
+  "budget_inr": 7530000,
+  "budget_basis": "news_report",
+  "funding": "mixed",
+  "department": "Department of School Education and Literacy",
+  "mla_role": "laid_foundation",
+  "milestones": [
+    {
+      "stage": "work_started",
+      "date": "2026-12-24",
+      "note": "MLA laid the foundation stone for the Rs 75.3 lakh auditorium hall and midday-meal kitchen building and inaugurated a Rs 20 lakh donor-funded school building at Mundur.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+      "published": "2026-12-24T19:39:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

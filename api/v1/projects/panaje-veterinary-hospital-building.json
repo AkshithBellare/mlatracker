@@ -1,0 +1,52 @@
+{
+  "slug": "panaje-veterinary-hospital-building",
+  "title": {
+    "en": "New veterinary hospital building at Panaje",
+    "kn": "ಪಾಣಾಜೆಯಲ್ಲಿ ಹೊಸ ಪಶು ಆಸ್ಪತ್ರೆ ಕಟ್ಟಡ"
+  },
+  "summary": {
+    "en": "A Rs 50 lakh new building for the government veterinary hospital at Panaje in Puttur taluk. MLA Ashok Kumar Rai laid the foundation stone on 24 December 2026."
+  },
+  "category": "agriculture",
+  "location": {
+    "name": "Panaje, Puttur taluk",
+    "place_id": "panaje"
+  },
+  "status": "in_progress",
+  "budget_inr": 5000000,
+  "budget_basis": "news_report",
+  "funding": "state",
+  "department": "Department of Animal Husbandry and Veterinary Services, Government of Karnataka",
+  "mla_role": "laid_foundation",
+  "milestones": [
+    {
+      "stage": "work_started",
+      "date": "2026-12-24",
+      "note": "MLA laid the foundation stone for a Rs 50 lakh veterinary hospital building in Panaje.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+      "published": "2026-12-24T19:39:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

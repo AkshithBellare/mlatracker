@@ -1,0 +1,107 @@
+{
+  "slug": "kuriya-construction-workers-residential-school",
+  "title": {
+    "en": "Shramik residential school for children of construction workers, Kuriya",
+    "kn": "ಕುರಿಯದಲ್ಲಿ ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳ ಶ್ರಮಿಕ ವಸತಿ ಶಾಲೆ"
+  },
+  "summary": {
+    "en": "A 1,000-student residential school (Classes 6-12) for children of registered construction workers at Kuriya village, Puttur taluk. Approved under a 22 July 2025 Karnataka Labour Department Government Order at Rs 37.65 crore (Rs 33 crore buildings/hostels, Rs 90 lakh compound wall, Rs 3 crore furniture, Rs 75 lakh lab equipment), with KBOCWWB subsequently floating PMC tenders under Package B-1 Mysuru Division Cluster."
+  },
+  "category": "education",
+  "location": {
+    "name": "Kuriya village, Puttur taluk",
+    "place_id": "kuriya"
+  },
+  "status": "tendered",
+  "budget_inr": 376500000,
+  "budget_basis": "news_report",
+  "funding": "state",
+  "scheme": "Shramik Residential Schools",
+  "department": "Karnataka Building and Other Construction Workers' Welfare Board (Labour Department)",
+  "mla_role": "sanctioned_via_mla",
+  "milestones": [
+    {
+      "stage": "sanctioned",
+      "date": "2025-07-22",
+      "note": "Labour Department issued Government Order approving 31 district Shramik residential schools statewide, selecting Kuriya in Puttur taluk for Dakshina Kannada at Rs 37.65 crore.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece",
+          "publisher": "The Hindu",
+          "title": "Puttur taluk gets residential school for construction workers",
+          "published": "2025-07-25",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
+          "publisher": "The Hindu",
+          "title": "Karnataka government approves setting up residential schools for children of construction workers in 31 districts",
+          "published": "2025-07-25",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "stage": "tendered",
+      "date": "2025-12-01",
+      "note": "KBOCWWB floated Project Management Consultant (PMC) tender for Package B-1 Mysuru Division Cluster covering construction of the Shramik residential school at Kuriya village, Puttur taluk.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://tenderkart.in/authority/karnataka-building-and-other-construction-workers-welfare-board/result",
+          "publisher": "TenderKart (KBOCWWB Tender Listing)",
+          "title": "Package (B-1) Mysuru Division Cluster - Construction of Shramik Residential Schools including Kuriya Village, Puttur Taluk",
+          "accessed": "2026-12-25",
+          "kind": "tender"
+        }
+      ]
+    },
+    {
+      "stage": "progress_update",
+      "date": "2026-01-12",
+      "note": "MLA highlighted the Kuriya Shramik residential school grant during his constituency development press conference.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+          "publisher": "Vijayavani",
+          "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+          "published": "2026-01-12T14:06:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece",
+      "publisher": "The Hindu",
+      "title": "Puttur taluk gets residential school for construction workers",
+      "published": "2025-07-25",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
+      "publisher": "The Hindu",
+      "title": "Karnataka government approves setting up residential schools for children of construction workers in 31 districts",
+      "published": "2025-07-25",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://tenderkart.in/authority/karnataka-building-and-other-construction-workers-welfare-board/result",
+      "publisher": "TenderKart (KBOCWWB Tender Listing)",
+      "title": "Package (B-1) Mysuru Division Cluster - Construction of Shramik Residential Schools including Kuriya Village, Puttur Taluk",
+      "accessed": "2026-12-25",
+      "kind": "tender"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "puttur-court-complex-anemajalu",
+  "title": {
+    "en": "New Puttur court complex at Anemajalu (12 court halls)",
+    "kn": "ಆನೆಮಜಲಿನಲ್ಲಿ ಹೊಸ ಪುತ್ತೂರು ನ್ಯಾಯಾಲಯ ಸಂಕೀರ್ಣ (12 ನ್ಯಾಯಾಲಯ ಸಭಾಂಗಣಗಳು)"
+  },
+  "summary": {
+    "en": "A Rs 51.90 crore, 12-courtroom judicial complex built on 4.8 acres at Anemajalu, Puttur (described as the largest taluk-headquarters court complex in Karnataka). A multi-term state/judicial project initiated in November 2018, completed and inaugurated on 31 January 2026 in the presence of AP Governor Justice S. Abdul Nazeer, Karnataka High Court Chief Justice Vibhu Bakhru, Minister Dinesh Gundu Rao, MP Capt. Brijesh Chowta, and MLA Ashok Kumar Rai."
+  },
+  "category": "governance",
+  "location": {
+    "name": "Anemajalu, Puttur (4.8 acres)",
+    "place_id": "anemajalu"
+  },
+  "status": "completed",
+  "budget_inr": 519000000,
+  "budget_basis": "news_report",
+  "funding": "state",
+  "department": "Public Works Department and Karnataka Judiciary",
+  "contractor": "Abdul Asif",
+  "mla_role": "other",
+  "milestones": [
+    {
+      "stage": "work_started",
+      "date": "2018-11-11",
+      "note": "Foundation stone laid by then Supreme Court Judge Justice S. Abdul Nazeer (prior assembly term).",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece",
+          "publisher": "The Hindu",
+          "title": "Planned infrastructure for judiciary helps rendering effective justice, says Abdul Nazeer",
+          "published": "2026-01-31",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "stage": "completed",
+      "date": "2026-01-18",
+      "note": "New 12-courtroom Anemajalu complex reported ready for shifting from old court buildings.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991",
+          "publisher": "Daijiworld",
+          "title": "Puttur court complex ready; long-awaited shift from old buildings soon",
+          "published": "2026-01-18",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "stage": "inaugurated",
+      "date": "2026-01-31",
+      "note": "Formally inaugurated by AP Governor Justice S. Abdul Nazeer and Karnataka High Court Chief Justice Vibhu Bakhru, with Minister Dinesh Gundu Rao, MP Capt. Brijesh Chowta, and MLA Ashok Kumar Rai participating.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece",
+          "publisher": "The Hindu",
+          "title": "Planned infrastructure for judiciary helps rendering effective justice, says Abdul Nazeer",
+          "published": "2026-01-31",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms",
+          "publisher": "The Times of India",
+          "title": "Giving justice to common people courts' duty: AP guv",
+          "published": "2026-01-31",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.mangaloretoday.com/main/Delivering-Justice-to-Common-People-Is-Courts-Duty-Justice-Abdul-Nazeer-at-Puttur-Court-Complex-Inauguration.html",
+          "publisher": "Mangalore Today",
+          "title": "Delivering Justice to Common People Is Courts' Duty: Justice Abdul Nazeer at Puttur Court Complex Inauguration",
+          "published": "2026-02-01",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece",
+      "publisher": "The Hindu",
+      "title": "Planned infrastructure for judiciary helps rendering effective justice, says Abdul Nazeer",
+      "published": "2026-01-31",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms",
+      "publisher": "The Times of India",
+      "title": "Giving justice to common people courts' duty: AP guv",
+      "published": "2026-01-31",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991",
+      "publisher": "Daijiworld",
+      "title": "Puttur court complex ready; long-awaited shift from old buildings soon",
+      "published": "2026-01-18",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "mundoor-ksrtc-ev-charging-station",
+  "title": {
+    "en": "Proposed KSRTC electric bus charging station at Mundoor",
+    "kn": "ಮುಂಡೂರಿನಲ್ಲಿ ಪ್ರಸ್ತಾವಿತ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ವಿದ್ಯುತ್ ಬಸ್ ಚಾರ್ಜಿಂಗ್ ಕೇಂದ್ರ"
+  },
+  "summary": {
+    "en": "Proposed KSRTC electric bus charging facility on 5 acres of land identified at Mundoor, Puttur taluk, intended to support 150-200 e-buses as announced by MLA Ashok Kumar Rai in July 2026. No formal sanction or budget has been announced yet."
+  },
+  "category": "transport",
+  "location": {
+    "name": "Mundoor, Puttur taluk (5 acres identified)",
+    "place_id": "munduru"
+  },
+  "status": "proposed",
+  "funding": "state",
+  "department": "Karnataka State Road Transport Corporation (KSRTC), Transport Department",
+  "mla_role": "announced",
+  "milestones": [
+    {
+      "stage": "proposed",
+      "date": "2026-07-12",
+      "note": "MLA announced 5 acres of land identified at Mundoor for a KSRTC electric bus charging station expected to serve 150-200 e-buses.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur set for automated driving test track within a year",
+          "published": "2026-07-12T16:43:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur set for automated driving test track within a year",
+      "published": "2026-07-12T16:43:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

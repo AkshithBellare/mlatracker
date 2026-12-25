@@ -1,0 +1,50 @@
+{
+  "slug": "bajathur-ambedkar-residential-school",
+  "title": {
+    "en": "Dr. B. R. Ambedkar residential school complex at Bidiradi, Bajathur",
+    "kn": "ಬಜತ್ತೂರಿನ ಬಿದಿರಾಡಿಯಲ್ಲಿ ಡಾ. ಬಿ. ಆರ್. ಅಂಬೇಡ್ಕರ್ ವಸತಿ ಶಾಲಾ ಸಂಕೀರ್ಣ"
+  },
+  "summary": {
+    "en": "SC/ST and backward-class residential school complex planned on 6.2 acres at Bidiradi in Bajathur village, Puttur taluk. In May 2026 the State government granted clearance under Section 8(3) of the Karnataka Preservation of Trees Act to fell 821 trees on the site following representations by MLA Ashok Kumar Rai."
+  },
+  "category": "education",
+  "location": {
+    "name": "Bidiradi, Bajathur village, Puttur taluk",
+    "place_id": "bajathur"
+  },
+  "status": "sanctioned",
+  "funding": "state",
+  "department": "Social Welfare Department, Government of Karnataka",
+  "mla_role": "other",
+  "milestones": [
+    {
+      "stage": "sanctioned",
+      "date": "2026-05-10",
+      "note": "State government granted Tree Preservation Act clearance to fell 821 trees on 6.2 acres at Bidiradi, Bajathur, clearing forest/land hurdles for constructing the residential school.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms",
+          "publisher": "The Times of India",
+          "title": "RTO track, Ambedkar school in Puttur taluk get govt nod: MLA Ashok Kumar Rai",
+          "published": "2026-05-10T23:19:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms",
+      "publisher": "The Times of India",
+      "title": "RTO track, Ambedkar school in Puttur taluk get govt nod: MLA Ashok Kumar Rai",
+      "published": "2026-05-10T23:19:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

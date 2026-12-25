@@ -1,0 +1,54 @@
+{
+  "slug": "puttur-underground-power-cables",
+  "title": {
+    "en": "Proposed underground power cable network for Puttur town",
+    "kn": "ಪುತ್ತೂರು ನಗರಕ್ಕೆ ಭೂಗತ ವಿದ್ಯುತ್ ಕೇಬಲ್ ಜಾಲ (ಪ್ರಸ್ತಾವಿತ)"
+  },
+  "summary": {
+    "en": "Proposal submitted to the State government seeking around Rs 80 crore to replace overhead lines and remove roadside electricity poles along Puttur town's main roads with underground power cables in phases, as announced by MLA Ashok Kumar Rai on 30 November 2026. No formal sanction yet."
+  },
+  "category": "power",
+  "location": {
+    "name": "Puttur town main roads",
+    "place_id": "puttur-town",
+    "lat": 12.7632858,
+    "lng": 75.2018421
+  },
+  "status": "proposed",
+  "budget_inr": 800000000,
+  "budget_basis": "mla_statement",
+  "funding": "state",
+  "department": "Mangalore Electricity Supply Company (MESCOM) / Energy Department",
+  "mla_role": "proposed",
+  "milestones": [
+    {
+      "stage": "proposed",
+      "date": "2026-11-30",
+      "note": "MLA announced an Rs 80 crore proposal has been submitted to the State government to lay underground power cables and remove roadside poles along Puttur's main roads in phases.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur: Foundation laid for Rs 3.5 crore Mescom city sub-division office complex; Rs 80 crore plan for underground power cables submitted to govt",
+          "published": "2026-11-30T22:50:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur: Foundation laid for Rs 3.5 crore Mescom city sub-division office complex; Rs 80 crore plan for underground power cables submitted to govt",
+      "published": "2026-11-30T22:50:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

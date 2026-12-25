@@ -1,0 +1,92 @@
+{
+  "slug": "puttur-underground-drainage-stp-bedrala",
+  "title": {
+    "en": "Puttur underground drainage (UGD) system and sewage treatment plant at Bedrala",
+    "kn": "ಪುತ್ತೂರು ಒಳಚರಂಡಿ (ಯುಜಿಡಿ) ಯೋಜನೆ ಮತ್ತು ಬೆದ್ರಾಳದಲ್ಲಿ ತ್ಯಾಜ್ಯ ನೀರು ಶುದ್ಧೀಕರಣ ಘಟಕ"
+  },
+  "summary": {
+    "en": "Proposed town-wide underground drainage network across Puttur City Municipal Council's 31 wards with a sewage treatment plant on 5 acres at Bedrala. Puttur CMC earmarked Rs 90 lakh in October 2023 for a drone base survey following a meeting chaired by the MLA, and the MLA reiterated the Bedrala STP site in October 2026. Full project sanction is pending."
+  },
+  "category": "water",
+  "location": {
+    "name": "Puttur CMC (31 wards) and Bedrala STP site",
+    "place_id": "bedrala"
+  },
+  "status": "proposed",
+  "budget_inr": 9000000,
+  "budget_basis": "news_report",
+  "funding": "state",
+  "department": "Puttur City Municipal Council / Urban Development Department",
+  "mla_role": "proposed",
+  "milestones": [
+    {
+      "stage": "proposed",
+      "date": "2023-10-11",
+      "note": "Following a meeting chaired by the MLA, Puttur CMC initiated a 25-year UGD and STP action plan and earmarked Rs 90 lakh for a drone-based base-map survey across all 31 wards.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur CMC mulls base survey, plans underground drainage system",
+          "published": "2023-10-11T08:46:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "stage": "progress_update",
+      "date": "2024-10-26",
+      "note": "MLA reiterated efforts to bring an underground drainage system to Puttur town.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/comprehensive-development-of-puttur-constituency-by-strengthening-infrastructure-is-priority-says-ashok-kumar-rai/article68803192.ece",
+          "publisher": "The Hindu",
+          "title": "Comprehensive development of Puttur constituency by strengthening infrastructure is priority, says Ashok Kumar Rai",
+          "published": "2024-10-27",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "stage": "progress_update",
+      "date": "2026-10-22",
+      "note": "MLA stated an UGD project with an STP planned on 5 acres of land at Bedrala is in the pipeline.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece",
+          "publisher": "The Hindu",
+          "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
+          "published": "2026-10-22",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur CMC mulls base survey, plans underground drainage system",
+      "published": "2023-10-11T08:46:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece",
+      "publisher": "The Hindu",
+      "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
+      "published": "2026-10-22",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

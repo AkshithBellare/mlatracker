@@ -1,28 +1,270 @@
 {
   "projects": [
     {
+      "slug": "keyyur-derla-vented-dam",
+      "title": {
+        "en": "Derla vented dam at Keyyur village",
+        "kn": "ಕೆಯ್ಯೂರು ಗ್ರಾಮದ ದೇರ್ಲ ಕಿಂಡಿ ಅಣೆಕಟ್ಟು (ವೆಂಟೆಡ್ ಡ್ಯಾಮ್)"
+      },
+      "summary": {
+        "en": "A Rs 1.3 crore vented dam at Derla in Keyyur village, Puttur taluk. MLA Ashok Kumar Rai laid the foundation stone for the construction work on 24 December 2026."
+      },
+      "category": "water",
+      "location": {
+        "name": "Derla, Keyyur village, Puttur taluk",
+        "place_id": "keyyur"
+      },
+      "status": "in_progress",
+      "budget_inr": 13000000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Minor Irrigation Department, Government of Karnataka",
+      "mla_role": "laid_foundation",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "work_started",
+        "date": "2026-12-24",
+        "note": "MLA laid the foundation stone for the Rs 1.3 crore Derla vented dam construction work in Keyyur village.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "mundur-govt-school-auditorium-kitchen",
+      "title": {
+        "en": "Auditorium hall and midday-meal kitchen building, Govt School Mundur",
+        "kn": "ಮುಂಡೂರು ಸರ್ಕಾರಿ ಶಾಲೆಯಲ್ಲಿ ಸಭಾಂಗಣ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಬಿಸಿಯೂಟದ ಅಡುಗೆ ಕೋಣೆ ಕಟ್ಟಡ"
+      },
+      "summary": {
+        "en": "A Rs 75.3 lakh government-funded auditorium hall and modern midday-meal kitchen building at Government Upgraded Higher Primary School, Mundur. MLA Ashok Kumar Rai laid the foundation stone on 24 December 2026 alongside inaugurating a Rs 20 lakh donor-funded school building."
+      },
+      "category": "education",
+      "location": {
+        "name": "Mundur, Puttur taluk",
+        "place_id": "munduru"
+      },
+      "status": "in_progress",
+      "budget_inr": 7530000,
+      "budget_basis": "news_report",
+      "funding": "mixed",
+      "department": "Department of School Education and Literacy",
+      "mla_role": "laid_foundation",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "work_started",
+        "date": "2026-12-24",
+        "note": "MLA laid the foundation stone for the Rs 75.3 lakh auditorium hall and midday-meal kitchen building and inaugurated a Rs 20 lakh donor-funded school building at Mundur.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "munnooru-mundur-school-road",
+      "title": {
+        "en": "Munnooru to Mundur Government School road development",
+        "kn": "ಮುನ್ನೂರು-ಮುಂಡೂರು ಸರ್ಕಾರಿ ಶಾಲಾ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
+      },
+      "summary": {
+        "en": "Speaking at Mundur Government Upgraded Higher Primary School on 24 December 2026, MLA Ashok Kumar Rai stated that Rs 5 crore has been earmarked for developing the road from Munnooru to the school."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Munnooru to Mundur, Puttur taluk",
+        "place_id": "munduru"
+      },
+      "status": "announced",
+      "budget_inr": 50000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Public Works Department / Rural Roads",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "announced",
+        "date": "2026-12-24",
+        "note": "MLA announced Rs 5 crore earmarked for developing the road from Munnooru to Mundur Government School.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "panaje-veterinary-hospital-building",
+      "title": {
+        "en": "New veterinary hospital building at Panaje",
+        "kn": "ಪಾಣಾಜೆಯಲ್ಲಿ ಹೊಸ ಪಶು ಆಸ್ಪತ್ರೆ ಕಟ್ಟಡ"
+      },
+      "summary": {
+        "en": "A Rs 50 lakh new building for the government veterinary hospital at Panaje in Puttur taluk. MLA Ashok Kumar Rai laid the foundation stone on 24 December 2026."
+      },
+      "category": "agriculture",
+      "location": {
+        "name": "Panaje, Puttur taluk",
+        "place_id": "panaje"
+      },
+      "status": "in_progress",
+      "budget_inr": 5000000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Department of Animal Husbandry and Veterinary Services, Government of Karnataka",
+      "mla_role": "laid_foundation",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "work_started",
+        "date": "2026-12-24",
+        "note": "MLA laid the foundation stone for a Rs 50 lakh veterinary hospital building in Panaje.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "puttur-karnataka-public-schools-upgradation",
+      "title": {
+        "en": "Upgradation of government schools into Karnataka Public Schools (KPS) in Puttur taluk",
+        "kn": "ಪುತ್ತೂರು ತಾಲೂಕಿನ ಸರ್ಕಾರಿ ಶಾಲೆಗಳನ್ನು ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ (ಕೆಪಿಎಸ್) ಆಗಿ ಮೇಲ್ದರ್ಜೆಗೇರಿಸುವುದು"
+      },
+      "summary": {
+        "en": "Following MLA Ashok Kumar Rai's request to the School Education Minister in May 2025, the Department of School Education and Literacy selected three government higher primary schools in Puttur taluk (Uppinangady, Nettanige-Mudnur, and Bajathur) in October 2025 for upgradation into Karnataka Public Schools. In December 2026 the MLA also promised to pursue KPS status for Mundur government school."
+      },
+      "category": "education",
+      "location": {
+        "name": "Uppinangady, Nettanige-Mudnur, and Bajathur (Mundur proposed)",
+        "place_id": "uppinangady",
+        "lat": 12.83834,
+        "lng": 75.2485277
+      },
+      "status": "sanctioned",
+      "funding": "state",
+      "scheme": "Karnataka Public Schools (KPS)",
+      "department": "Department of School Education and Literacy, Government of Karnataka",
+      "mla_role": "sanctioned_via_mla",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/three-more-govt-schools-in-puttur-taluk-selected-for-upgradation-into-karnataka-public-school/article70176325.ece",
+          "publisher": "The Hindu",
+          "title": "Three more govt. schools in Puttur taluk selected for upgradation into Karnataka Public School",
+          "published": "2025-10-17",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
+          "publisher": "The Times of India",
+          "title": "Sanction 5 KPS for Puttur: MLA",
+          "published": "2025-05-18T22:08:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 3,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-12-24",
+        "note": "MLA promised to pursue upgrading Government Upgraded Higher Primary School in Mundur (235 students) into a KPS as well.",
+        "basis": "mla_statement"
+      }
+    },
+    {
       "slug": "puttur-government-medical-college",
       "title": {
         "en": "Government Medical College and 300-bed hospital, Puttur",
         "kn": "ಪುತ್ತೂರು ಸರ್ಕಾರಿ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಮತ್ತು 300 ಹಾಸಿಗೆಯ ಆಸ್ಪತ್ರೆ"
       },
       "summary": {
-        "en": "Announced in the Karnataka Budget 2025-26. The MLA said the Finance Department approved a 300-bed hospital for the college on 27 November 2025, at an estimated Rs 1,000 crore. In November 2026 an RGUHS expert team inspected interim arrangements for a first batch of 50 students in the 2027 academic year."
+        "en": "Announced in the Karnataka Budget 2025-26 and approved by the State Cabinet in September 2026 at Sediyapu, Bannur (Rs 549.79 crore for the college alongside Rs 180 crore for the 300-bed teaching hospital). Bhoomi pooja for the 300-bed hospital took place on 25 September 2026, RGUHS granted in-principle affiliation for 50 MBBS seats on 11 December 2026, and tenders for college buildings were floated in December 2026."
       },
       "category": "health",
       "location": {
-        "name": "Bannur, Puttur (proposed campus); interim facilities at Puttur taluk hospital",
-        "place_id": "puttur-town",
+        "name": "Sediyapu, Bannur, Puttur (campus); interim facilities at Puttur taluk hospital",
+        "place_id": "sediyapu",
         "lat": 12.7632858,
         "lng": 75.2018421
       },
-      "status": "sanctioned",
-      "budget_inr": 10000000000,
-      "budget_basis": "mla_statement",
+      "status": "in_progress",
+      "budget_inr": 7297900000,
+      "budget_basis": "news_report",
       "funding": "state",
       "department": "Medical Education Department, Government of Karnataka",
-      "mla_role": "announced",
+      "expected_completion": "2028",
+      "mla_role": "laid_foundation",
       "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece",
+          "publisher": "The Hindu",
+          "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
+          "published": "2026-10-22",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-medical-college-mla-ashok-kumar-rai-says-cm-will-lay-foundation-stone-to-be-laid-within-25-days-300-bed-teaching-hospital-construction-on-agenda/articleshow/136684981.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur medical college: MLA Ashok Kumar Rai says CM will lay foundation stone to be laid within 25 days; 300-bed teaching hospital construction on agenda",
+          "published": "2026-12-12T21:53:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.mangaloretoday.com/main/Puttur-Medical-College-gets-RGUHS-in-principle-approval-for-50-MBBS-seats.html",
+          "publisher": "Mangalore Today",
+          "title": "Puttur Medical College gets RGUHS in-principle approval for 50 MBBS seats",
+          "published": "2026-12-16",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
         {
           "url": "https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188",
           "publisher": "Deccan Herald",
@@ -35,13 +277,97 @@
           "link_checked": "2026-12-04"
         }
       ],
-      "updated": "2026-12-04",
-      "verified_by": "unreviewed",
-      "source_count": 4,
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 9,
       "last_milestone": {
-        "stage": "progress_update",
-        "date": "2026-11-21",
-        "note": "A three-member RGUHS expert committee inspected works and documents for admitting 50 students in the 2027 academic year; the MLA was present.",
+        "stage": "tendered",
+        "date": "2026-12-12",
+        "note": "Review meeting reported Phase 1 work under way, tender floated for medical college buildings, and existing Puttur Taluk Hospital being upgraded to 220 beds for 2027 admissions.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "puttur-underground-power-cables",
+      "title": {
+        "en": "Proposed underground power cable network for Puttur town",
+        "kn": "ಪುತ್ತೂರು ನಗರಕ್ಕೆ ಭೂಗತ ವಿದ್ಯುತ್ ಕೇಬಲ್ ಜಾಲ (ಪ್ರಸ್ತಾವಿತ)"
+      },
+      "summary": {
+        "en": "Proposal submitted to the State government seeking around Rs 80 crore to replace overhead lines and remove roadside electricity poles along Puttur town's main roads with underground power cables in phases, as announced by MLA Ashok Kumar Rai on 30 November 2026. No formal sanction yet."
+      },
+      "category": "power",
+      "location": {
+        "name": "Puttur town main roads",
+        "place_id": "puttur-town",
+        "lat": 12.7632858,
+        "lng": 75.2018421
+      },
+      "status": "proposed",
+      "budget_inr": 800000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Mangalore Electricity Supply Company (MESCOM) / Energy Department",
+      "mla_role": "proposed",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur: Foundation laid for Rs 3.5 crore Mescom city sub-division office complex; Rs 80 crore plan for underground power cables submitted to govt",
+          "published": "2026-11-30T22:50:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "proposed",
+        "date": "2026-11-30",
+        "note": "MLA announced an Rs 80 crore proposal has been submitted to the State government to lay underground power cables and remove roadside poles along Puttur's main roads in phases.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "puttur-vittal-mescom-office-complexes",
+      "title": {
+        "en": "MESCOM City Sub-Division office complex (Puttur) and Vittal MESCOM office",
+        "kn": "ಪುತ್ತೂರು ಮೆಸ್ಕಾಂ ನಗರ ಉಪವಿಭಾಗ ಕಚೇರಿ ಸಂಕೀರ್ಣ ಮತ್ತು ವಿಟ್ಲ ಮೆಸ್ಕಾಂ ಕಚೇರಿ"
+      },
+      "summary": {
+        "en": "Combined Rs 7 crore MESCOM office infrastructure across Puttur and Vittal (Rs 3.5 crore each). On 30 November 2026 MLA Ashok Kumar Rai laid the foundation stone for MESCOM's Rs 3.5 crore city sub-division office complex in Puttur (housing the sub-division office, rural branch, and 24/7 customer service) and announced an additional Rs 3.5 crore MESCOM office for Vittal."
+      },
+      "category": "power",
+      "location": {
+        "name": "Puttur town and Vittal",
+        "place_id": "puttur-town",
+        "lat": 12.7632858,
+        "lng": 75.2018421
+      },
+      "status": "in_progress",
+      "budget_inr": 70000000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Mangalore Electricity Supply Company (MESCOM), Energy Department",
+      "mla_role": "laid_foundation",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur: Foundation laid for Rs 3.5 crore Mescom city sub-division office complex; Rs 80 crore plan for underground power cables submitted to govt",
+          "published": "2026-11-30T22:50:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "work_started",
+        "date": "2026-11-30",
+        "note": "MLA laid foundation stone for MESCOM's Rs 3.5 crore city sub-division office complex in Puttur and announced an additional Rs 3.5 crore MESCOM office for Vittal.",
         "basis": "news_report"
       }
     },
@@ -85,6 +411,564 @@
         "stage": "proposed",
         "date": "2026-11-18",
         "note": "Proposal submitted to NHAI, as reported.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "puttur-comprehensive-drinking-water-project",
+      "title": {
+        "en": "Comprehensive drinking water project for Puttur constituency",
+        "kn": "ಪುತ್ತೂರು ಕ್ಷೇತ್ರದ ಸಮಗ್ರ ಕುಡಿಯುವ ನೀರಿನ ಯೋಜನೆ"
+      },
+      "summary": {
+        "en": "The MLA said in October 2024 that Rs 1,010 crore was sanctioned for a multi-village drinking water project covering Puttur constituency and 28 villages in Sullia constituency, with Rs 400 crore released and work under way. At a November 2026 review meeting he reported the project was in its final stage with partial supply expected in December 2026, while pipeline and tank works on forest land and along the National Highway remained pending."
+      },
+      "category": "water",
+      "location": {
+        "name": "Puttur Assembly constituency, and 28 villages in Sullia constituency",
+        "place_id": "puttur-town"
+      },
+      "status": "in_progress",
+      "budget_inr": 10100000000,
+      "budget_basis": "mla_statement",
+      "funding": "unknown",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "publisher": "Deccan Herald",
+          "title": "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai",
+          "published": "2024-10-27T15:00:23+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/comprehensive-development-of-puttur-constituency-by-strengthening-infrastructure-is-priority-says-ashok-kumar-rai/article68803192.ece",
+          "publisher": "The Hindu",
+          "title": "Comprehensive development of Puttur constituency by strengthening infrastructure is priority, says Ashok Kumar Rai",
+          "published": "2024-10-27",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://urbanacres.in/puttur-housing-sites-get-push-with-roads-and-water-priority/",
+          "publisher": "Urban Acres",
+          "title": "Puttur Housing Sites Get Push With Roads and Water Priority",
+          "published": "2026-11-01",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 5,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-11-01",
+        "note": "At a Taluk Panchayat review meeting, MLA stated the multi-village project is in its final stage with partial supply expected in December 2026, while forest-land and National Highway pipeline clearances remain pending.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "puttur-mahalingeshwara-temple-precinct-works",
+      "title": {
+        "en": "Sri Mahalingeshwara Temple tank rejuvenation, illumination, approach road and devotee complex",
+        "kn": "ಶ್ರೀ ಮಹಾಲಿಂಗೇಶ್ವರ ದೇವಸ್ಥಾನದ ಕೆರೆ ಪುನರುಜ್ಜೀವನ, ದೀಪಾಲಂಕಾರ ಮತ್ತು ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
+      },
+      "summary": {
+        "en": "Civic and precinct improvement works around Sri Mahalingeshwara Temple in Puttur town totaling Rs 6.45 crore across announced components: Rs 3 crore assured by the PWD Minister in February 2025 for a new approach road near the temple, plus Rs 3 crore for temple tank (kere) rejuvenation, Rs 45 lakh for permanent illumination, and a planned commercial complex with devotee dormitories announced by the MLA in October 2026."
+      },
+      "category": "culture",
+      "location": {
+        "name": "Sri Mahalingeshwara Temple precinct, Puttur town",
+        "place_id": "puttur-town",
+        "lat": 12.7632858,
+        "lng": 75.2018421
+      },
+      "status": "announced",
+      "budget_inr": 64500000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Public Works Department and Religious Endowment (Muzrai) Department",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+          "publisher": "The Hindu",
+          "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+          "published": "2025-02-17",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece",
+          "publisher": "The Hindu",
+          "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
+          "published": "2026-10-22",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 2,
+      "last_milestone": {
+        "stage": "announced",
+        "date": "2026-10-22",
+        "note": "MLA announced Rs 3 crore rejuvenation of the temple kere (water body), Rs 45 lakh permanent illumination of the temple, and a nearby commercial complex with devotee dormitories.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "puttur-underground-drainage-stp-bedrala",
+      "title": {
+        "en": "Puttur underground drainage (UGD) system and sewage treatment plant at Bedrala",
+        "kn": "ಪುತ್ತೂರು ಒಳಚರಂಡಿ (ಯುಜಿಡಿ) ಯೋಜನೆ ಮತ್ತು ಬೆದ್ರಾಳದಲ್ಲಿ ತ್ಯಾಜ್ಯ ನೀರು ಶುದ್ಧೀಕರಣ ಘಟಕ"
+      },
+      "summary": {
+        "en": "Proposed town-wide underground drainage network across Puttur City Municipal Council's 31 wards with a sewage treatment plant on 5 acres at Bedrala. Puttur CMC earmarked Rs 90 lakh in October 2023 for a drone base survey following a meeting chaired by the MLA, and the MLA reiterated the Bedrala STP site in October 2026. Full project sanction is pending."
+      },
+      "category": "water",
+      "location": {
+        "name": "Puttur CMC (31 wards) and Bedrala STP site",
+        "place_id": "bedrala"
+      },
+      "status": "proposed",
+      "budget_inr": 9000000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Puttur City Municipal Council / Urban Development Department",
+      "mla_role": "proposed",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur CMC mulls base survey, plans underground drainage system",
+          "published": "2023-10-11T08:46:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece",
+          "publisher": "The Hindu",
+          "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
+          "published": "2026-10-22",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 3,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-10-22",
+        "note": "MLA stated an UGD project with an STP planned on 5 acres of land at Bedrala is in the pipeline.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "puttur-uppinangady-road-development",
+      "title": {
+        "en": "Puttur–Uppinangady road development as a \"model road\"",
+        "kn": "ಪುತ್ತೂರು–ಉಪ್ಪಿನಂಗಡಿ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
+      },
+      "summary": {
+        "en": "Ongoing four-lane upgrade and lighting work on the Puttur–Uppinangady road. After initial Rs 20 crore funding reported in October 2024, PWD Minister Satish Jarkiholi reviewed progress in February 2025, and the MLA reported additional 2026 sanctions including Rs 12 crore for four-lane concrete completion (Jan 2026), Rs 3 crore for the bridge-to-Uppinangady junction stretch (Aug 2026), and Rs 5.5 crore for street lighting and five high-mast lights (Sep 2026)."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Puttur → Uppinangady",
+        "place_id": "uppinangady",
+        "lat": 12.83834,
+        "lng": 75.2485277
+      },
+      "status": "in_progress",
+      "budget_inr": 200000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Public Works Department",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+          "publisher": "The Hindu",
+          "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+          "published": "2025-02-17",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA boasts of getting Rs 2K cr for his constituency",
+          "published": "2026-01-12T22:24:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms",
+          "publisher": "The Times of India",
+          "title": "Construct retaining wall before roadwork, Puttur MLA tells NHAI",
+          "published": "2026-08-11",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
+          "publisher": "Vartha Bharati",
+          "title": "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public",
+          "published": "2024-10-27T10:52:00+05:30",
+          "accessed": "2026-12-04",
+          "archived_url": "https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 8,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-09-20",
+        "note": "MLA outlined corridor allocations including Rs 13.5 crore for Nekkilady-Uppinangady, Rs 2.5 crore for Kodimbady Road, and Rs 5.5 crore for street lighting and five high-mast lights.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "harady-railway-bridge-overpass",
+      "title": {
+        "en": "Harady railway bridge / crossing improvement (Puttur-Uppinangady corridor)",
+        "kn": "ಹಾರಾಡಿ ರೈಲ್ವೆ ಮೇಲ್ಸೇತುವೆ / ಕ್ರಾಸಿಂಗ್ ಅಭಿವೃದ್ಧಿ"
+      },
+      "summary": {
+        "en": "Grade-separated railway crossing work at Harady along the Puttur-Uppinangady corridor. PWD Minister Satish Jarkiholi assured Rs 7 crore in February 2025 for a railway bridge at Harady, and the MLA reported Rs 8 crore allocated in January and September 2026 (described across reports as a railway bridge, overpass, or underpass)."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Harady, Puttur",
+        "place_id": "harady"
+      },
+      "status": "sanctioned",
+      "budget_inr": 80000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Public Works Department / Railways",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+          "publisher": "The Hindu",
+          "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+          "published": "2025-02-17",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+          "publisher": "Vijayavani",
+          "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+          "published": "2026-01-12T14:06:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.citizennewsputtur.com/2026/09/puttur-uppinangady-road-development-ashok-kumar-rai.html?m=1",
+          "publisher": "Citizen News Puttur",
+          "title": "Puttur-Uppinangady Road to See Major Upgrade With ₹5.5 Crore Street Lighting",
+          "published": "2026-09-20",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 3,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-09-19",
+        "note": "MLA reiterated Rs 8 crore allocation for the railway crossing/underpass on the Puttur-Uppinangady road.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "mundoor-ksrtc-ev-charging-station",
+      "title": {
+        "en": "Proposed KSRTC electric bus charging station at Mundoor",
+        "kn": "ಮುಂಡೂರಿನಲ್ಲಿ ಪ್ರಸ್ತಾವಿತ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ವಿದ್ಯುತ್ ಬಸ್ ಚಾರ್ಜಿಂಗ್ ಕೇಂದ್ರ"
+      },
+      "summary": {
+        "en": "Proposed KSRTC electric bus charging facility on 5 acres of land identified at Mundoor, Puttur taluk, intended to support 150-200 e-buses as announced by MLA Ashok Kumar Rai in July 2026. No formal sanction or budget has been announced yet."
+      },
+      "category": "transport",
+      "location": {
+        "name": "Mundoor, Puttur taluk (5 acres identified)",
+        "place_id": "munduru"
+      },
+      "status": "proposed",
+      "funding": "state",
+      "department": "Karnataka State Road Transport Corporation (KSRTC), Transport Department",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur set for automated driving test track within a year",
+          "published": "2026-07-12T16:43:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "proposed",
+        "date": "2026-07-12",
+        "note": "MLA announced 5 acres of land identified at Mundoor for a KSRTC electric bus charging station expected to serve 150-200 e-buses.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "mundoor-taluk-stadium",
+      "title": {
+        "en": "Puttur taluk stadium and sports complex at Mundoor (15 acres)",
+        "kn": "ಮುಂಡೂರಿನಲ್ಲಿ ಪುತ್ತೂರು ತಾಲೂಕು ಕ್ರೀಡಾಂಗಣ ಮತ್ತು ಕ್ರೀಡಾ ಸಂಕೀರ್ಣ"
+      },
+      "summary": {
+        "en": "A 15-acre taluk stadium and sports complex at Mundoor (bordering Narimogaru and Kemminje) planned with a main arena, swimming pool, basketball court, and walking track. Youth Empowerment and Sports Department sanctioned Rs 9.5 crore in September 2025 with Phase 1 tree clearing completed and first-phase funds released for ground levelling and boundary wall construction."
+      },
+      "category": "culture",
+      "location": {
+        "name": "Mundoor (bordering Narimogaru and Kemminje), Puttur taluk",
+        "place_id": "munduru"
+      },
+      "status": "in_progress",
+      "budget_inr": 95000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Youth Empowerment and Sports Department, Government of Karnataka",
+      "mla_role": "sanctioned_via_mla",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/govt-sanctions-rs-9-5-crore-for-a-taluk-stadium-in-puttur/articleshow/124127730.cms",
+          "publisher": "The Times of India",
+          "title": "Govt sanctions Rs 9.5 crore for a taluk stadium in Puttur",
+          "published": "2025-09-25T22:57:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur set for automated driving test track within a year",
+          "published": "2026-07-12T16:43:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 2,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-07-12",
+        "note": "Speaking at the nearby Mundoor RTO track foundation ceremony, MLA stated the formal foundation stone for the 15.5-acre sports ground would be laid shortly.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "puttur-rto-driving-test-track",
+      "title": {
+        "en": "Sensor-based RTO driving test track, Munduru",
+        "kn": "ಮುಂಡೂರು ಸೆನ್ಸಾರ್ ಆಧಾರಿತ ಆರ್‌ಟಿಒ ಚಾಲನಾ ಪರೀಕ್ಷಾ ಪಥ"
+      },
+      "summary": {
+        "en": "An automated driving test track (ADTS) and training centre on 5.4 acres at Munduru, Puttur, with Rs 7.88 crore administrative approval granted by the Transport Department in February 2025 (executing agency: KSRTC Bengaluru). Tree-felling clearance was issued in May 2026 and the MLA laid the foundation stone on 12 July 2026 with a one-year completion target."
+      },
+      "category": "transport",
+      "location": {
+        "name": "Munduru, Puttur taluk",
+        "place_id": "munduru"
+      },
+      "status": "in_progress",
+      "budget_inr": 78800000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Transport Department (RTO) / KSRTC Bengaluru",
+      "expected_completion": "2027-07",
+      "mla_role": "laid_foundation",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece",
+          "publisher": "The Hindu",
+          "title": "Government of Karnataka gives administrative approval for establishing automated driving test track in Puttur",
+          "published": "2025-03-05",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur set for automated driving test track within a year",
+          "published": "2026-07-12T16:43:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025",
+          "publisher": "News Karnataka",
+          "title": "Puttur to Get Second Sensor-Based RTO Driving Test Track",
+          "published": "2025-03-07T11:38:26+05:30",
+          "accessed": "2026-12-04",
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 5,
+      "last_milestone": {
+        "stage": "work_started",
+        "date": "2026-07-12",
+        "note": "MLA laid the foundation stone for the automated driving test track at Munduru (capacity 300-350 applicants/day; targeted for completion within one year).",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "kabaka-vitla-four-lane-concrete-road",
+      "title": {
+        "en": "Kabaka-Vitla (Kabaka to Alikemajalu) four-lane concrete road",
+        "kn": "ಕಬಕ-ವಿಟ್ಲ (ಕಬಕದಿಂದ ಅಳಿಕೆಮಜಲು) ಚತುಷ್ಪಥ ಕಾಂಕ್ರೀಟ್ ರಸ್ತೆ"
+      },
+      "summary": {
+        "en": "Four-lane concrete road upgrade along the Kabaka-Vitla corridor. In January 2026 the MLA stated the State government sanctioned Rs 10 crore for the stretch (with Rs 15 crore more planned for 7.5 km), reiterated in June 2026 as Rs 10 crore earmarked for Kabaka Junction to Alikemajalu within a Rs 25 crore PWD package."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Kabaka to Alikemajalu / Vitla",
+        "place_id": "kabaka"
+      },
+      "status": "sanctioned",
+      "budget_inr": 100000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Public Works Department, Government of Karnataka",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA boasts of getting Rs 2K cr for his constituency",
+          "published": "2026-01-12T22:24:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/",
+          "publisher": "News Karnataka",
+          "title": "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai",
+          "published": "2026-01-13T15:40:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+          "publisher": "Vijayavani",
+          "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+          "published": "2026-01-12T14:06:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 4,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-06-14",
+        "note": "Reconfirmed as Rs 10 crore earmarked for Kabaka Junction to Alikemajalu four-laning within a Rs 25 crore four-town PWD road package.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "bajathur-ambedkar-residential-school",
+      "title": {
+        "en": "Dr. B. R. Ambedkar residential school complex at Bidiradi, Bajathur",
+        "kn": "ಬಜತ್ತೂರಿನ ಬಿದಿರಾಡಿಯಲ್ಲಿ ಡಾ. ಬಿ. ಆರ್. ಅಂಬೇಡ್ಕರ್ ವಸತಿ ಶಾಲಾ ಸಂಕೀರ್ಣ"
+      },
+      "summary": {
+        "en": "SC/ST and backward-class residential school complex planned on 6.2 acres at Bidiradi in Bajathur village, Puttur taluk. In May 2026 the State government granted clearance under Section 8(3) of the Karnataka Preservation of Trees Act to fell 821 trees on the site following representations by MLA Ashok Kumar Rai."
+      },
+      "category": "education",
+      "location": {
+        "name": "Bidiradi, Bajathur village, Puttur taluk",
+        "place_id": "bajathur"
+      },
+      "status": "sanctioned",
+      "funding": "state",
+      "department": "Social Welfare Department, Government of Karnataka",
+      "mla_role": "other",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms",
+          "publisher": "The Times of India",
+          "title": "RTO track, Ambedkar school in Puttur taluk get govt nod: MLA Ashok Kumar Rai",
+          "published": "2026-05-10T23:19:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "sanctioned",
+        "date": "2026-05-10",
+        "note": "State government granted Tree Preservation Act clearance to fell 821 trees on 6.2 acres at Bidiradi, Bajathur, clearing forest/land hurdles for constructing the residential school.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "manila-siriya-river-bridge",
+      "title": {
+        "en": "Bridge across Siriya River at Kamajalu-Poovandka, Manila",
+        "kn": "ಮನಿಲದ ಕಮಜಾಲು-ಪೂವಂಡ್ಕದಲ್ಲಿ ಸಿರಿಯಾ ನದಿಗೆ ಸೇತುವೆ"
+      },
+      "summary": {
+        "en": "An 80m x 10m interstate bridge across the Siriya River linking Kamajalu-Poovandka in Manila (Puttur Assembly constituency) with Perla in Kasaragod, Kerala, shortening a 28 km detour. PWD Minister Satish Jarkiholi inspected the site with the MLA in March 2026 and approved a Rs 20 crore grant on 29 April 2026, with a Rs 6 crore proposal submitted for approach roads."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Kamajalu-Poovandka, Manila (Karnataka-Kerala border)",
+        "place_id": "manila"
+      },
+      "status": "sanctioned",
+      "budget_inr": 200000000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Public Works Department, Government of Karnataka",
+      "mla_role": "sanctioned_via_mla",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms",
+          "publisher": "The Times of India",
+          "title": "PWD sanctions Rs 20 crore for bridge linking two states",
+          "published": "2026-04-30T23:41:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "sanctioned",
+        "date": "2026-04-29",
+        "note": "PWD Minister approved a Rs 20 crore grant for constructing the Siriya River bridge; Rs 6 crore proposal submitted separately for approach roads.",
         "basis": "news_report"
       }
     },
@@ -133,88 +1017,216 @@
       }
     },
     {
-      "slug": "puttur-rto-driving-test-track",
+      "slug": "puttur-court-complex-anemajalu",
       "title": {
-        "en": "Sensor-based RTO driving test track, Munduru",
-        "kn": "ಮುಂಡೂರು ಸೆನ್ಸಾರ್ ಆಧಾರಿತ ಆರ್‌ಟಿಒ ಚಾಲನಾ ಪರೀಕ್ಷಾ ಪಥ"
+        "en": "New Puttur court complex at Anemajalu (12 court halls)",
+        "kn": "ಆನೆಮಜಲಿನಲ್ಲಿ ಹೊಸ ಪುತ್ತೂರು ನ್ಯಾಯಾಲಯ ಸಂಕೀರ್ಣ (12 ನ್ಯಾಯಾಲಯ ಸಭಾಂಗಣಗಳು)"
       },
       "summary": {
-        "en": "An automated driving test track and training centre on 5.4 acres at Munduru, Puttur, with Rs 8 crore sanctioned, as confirmed by the MLA in March 2025. The project was moved from Alevoor (Udupi) because of land constraints; the MLA finalised the Munduru site."
+        "en": "A Rs 51.90 crore, 12-courtroom judicial complex built on 4.8 acres at Anemajalu, Puttur (described as the largest taluk-headquarters court complex in Karnataka). A multi-term state/judicial project initiated in November 2018, completed and inaugurated on 31 January 2026 in the presence of AP Governor Justice S. Abdul Nazeer, Karnataka High Court Chief Justice Vibhu Bakhru, Minister Dinesh Gundu Rao, MP Capt. Brijesh Chowta, and MLA Ashok Kumar Rai."
       },
-      "category": "transport",
+      "category": "governance",
       "location": {
-        "name": "Munduru, Puttur taluk",
-        "place_id": "munduru"
+        "name": "Anemajalu, Puttur (4.8 acres)",
+        "place_id": "anemajalu"
       },
-      "status": "sanctioned",
-      "budget_inr": 80000000,
-      "budget_basis": "mla_statement",
-      "funding": "unknown",
-      "department": "Transport Department (RTO)",
-      "mla_role": "sanctioned_via_mla",
+      "status": "completed",
+      "budget_inr": 519000000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Public Works Department and Karnataka Judiciary",
+      "contractor": "Abdul Asif",
+      "mla_role": "other",
       "sources": [
         {
-          "url": "https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025",
-          "publisher": "News Karnataka",
-          "title": "Puttur to Get Second Sensor-Based RTO Driving Test Track",
-          "published": "2025-03-07T11:38:26+05:30",
-          "accessed": "2026-12-04",
-          "kind": "news",
-          "link_status": "ok",
-          "link_checked": "2026-12-04"
+          "url": "https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece",
+          "publisher": "The Hindu",
+          "title": "Planned infrastructure for judiciary helps rendering effective justice, says Abdul Nazeer",
+          "published": "2026-01-31",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms",
+          "publisher": "The Times of India",
+          "title": "Giving justice to common people courts' duty: AP guv",
+          "published": "2026-01-31",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991",
+          "publisher": "Daijiworld",
+          "title": "Puttur court complex ready; long-awaited shift from old buildings soon",
+          "published": "2026-01-18",
+          "accessed": "2026-12-25",
+          "kind": "news"
         }
       ],
-      "updated": "2026-12-04",
-      "verified_by": "unreviewed",
-      "source_count": 1,
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 4,
+      "last_milestone": {
+        "stage": "inaugurated",
+        "date": "2026-01-31",
+        "note": "Formally inaugurated by AP Governor Justice S. Abdul Nazeer and Karnataka High Court Chief Justice Vibhu Bakhru, with Minister Dinesh Gundu Rao, MP Capt. Brijesh Chowta, and MLA Ashok Kumar Rai participating.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "bettampady-panaje-pwd-road-upgrade",
+      "title": {
+        "en": "Bettampady-Panaje PWD road upgrade",
+        "kn": "ಬೆಟ್ಟಂಪಾಡಿ-ಪಾಣಾಜೆ ಲೋಕೋಪಯೋಗಿ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
+      },
+      "summary": {
+        "en": "State PWD road upgrade between Bettampady and Panaje in Puttur taluk. At a January 2026 press conference the MLA reported that the State government had sanctioned Rs 6 crore for this road stretch."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Bettampady to Panaje, Puttur taluk",
+        "place_id": "bettampady"
+      },
+      "status": "sanctioned",
+      "budget_inr": 60000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "department": "Public Works Department, Government of Karnataka",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA boasts of getting Rs 2K cr for his constituency",
+          "published": "2026-01-12T22:24:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/",
+          "publisher": "News Karnataka",
+          "title": "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai",
+          "published": "2026-01-13T15:40:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 2,
       "last_milestone": {
         "stage": "sanctioned",
-        "date": "2025-03-07",
-        "note": "Rs 8 crore sanctioned; site at Munduru finalised after the MLA assessed it.",
+        "date": "2026-01-12",
+        "note": "MLA announced Rs 6 crore sanctioned by the State government for upgrading the PWD road connecting Bettampady and Panaje.",
         "basis": "mla_statement"
       }
     },
     {
-      "slug": "kadaba-ayush-hospital",
+      "slug": "kuriya-construction-workers-residential-school",
       "title": {
-        "en": "Ayush hospital at Kadaba (requested by the MLA)",
-        "kn": "ಕಡಬದಲ್ಲಿ ಆಯುಷ್ ಆಸ್ಪತ್ರೆ (ಶಾಸಕರ ಮನವಿ)"
+        "en": "Shramik residential school for children of construction workers, Kuriya",
+        "kn": "ಕುರಿಯದಲ್ಲಿ ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳ ಶ್ರಮಿಕ ವಸತಿ ಶಾಲೆ"
       },
       "summary": {
-        "en": "In December 2024 the MLA met the Principal Secretary, Health and Family Welfare, and asked the government to sanction an Ayush hospital, saying 1.27 acres of government land had been identified at Kadaba. No sanction has been reported."
+        "en": "A 1,000-student residential school (Classes 6-12) for children of registered construction workers at Kuriya village, Puttur taluk. Approved under a 22 July 2025 Karnataka Labour Department Government Order at Rs 37.65 crore (Rs 33 crore buildings/hostels, Rs 90 lakh compound wall, Rs 3 crore furniture, Rs 75 lakh lab equipment), with KBOCWWB subsequently floating PMC tenders under Package B-1 Mysuru Division Cluster."
       },
-      "category": "health",
+      "category": "education",
       "location": {
-        "name": "Kadaba",
-        "place_id": "kadaba",
-        "lat": 12.7424865,
-        "lng": 75.4643661
+        "name": "Kuriya village, Puttur taluk",
+        "place_id": "kuriya"
       },
-      "status": "proposed",
-      "funding": "unknown",
-      "department": "Health and Family Welfare Department",
-      "mla_role": "proposed",
+      "status": "tendered",
+      "budget_inr": 376500000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "scheme": "Shramik Residential Schools",
+      "department": "Karnataka Building and Other Construction Workers' Welfare Board (Labour Department)",
+      "mla_role": "sanctioned_via_mla",
       "sources": [
         {
-          "url": "https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
-          "publisher": "Mangalore Today",
-          "title": "Puttur MLA sought government sanction of Ayush hospital for Puttur",
-          "published": "2024-12-06",
+          "url": "https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece",
+          "publisher": "The Hindu",
+          "title": "Puttur taluk gets residential school for construction workers",
+          "published": "2025-07-25",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
+          "publisher": "The Hindu",
+          "title": "Karnataka government approves setting up residential schools for children of construction workers in 31 districts",
+          "published": "2025-07-25",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://tenderkart.in/authority/karnataka-building-and-other-construction-workers-welfare-board/result",
+          "publisher": "TenderKart (KBOCWWB Tender Listing)",
+          "title": "Package (B-1) Mysuru Division Cluster - Construction of Shramik Residential Schools including Kuriya Village, Puttur Taluk",
+          "accessed": "2026-12-25",
+          "kind": "tender"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 4,
+      "last_milestone": {
+        "stage": "progress_update",
+        "date": "2026-01-12",
+        "note": "MLA highlighted the Kuriya Shramik residential school grant during his constituency development press conference.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "namma-grama-namma-raste-roads",
+      "title": {
+        "en": "Rural roads under Namma Grama Namma Raste (68 km proposed / Rs 38 crore estimate)",
+        "kn": "ನಮ್ಮ ಗ್ರಾಮ ನಮ್ಮ ರಸ್ತೆ ಯೋಜನೆಯಡಿ ಗ್ರಾಮೀಣ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
+      },
+      "summary": {
+        "en": "The MLA said in October 2024 that the constituency was expected to receive grants for 68 km of roads under the Namma Grama Namma Raste scheme. In January 2026 he stated an estimate of Rs 38 crore (at Rs 1 crore per km) had been submitted. Individual road stretches and tender orders are not yet published."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Puttur Assembly constituency",
+        "place_id": "puttur-town"
+      },
+      "status": "announced",
+      "budget_inr": 380000000,
+      "budget_basis": "mla_statement",
+      "funding": "state",
+      "scheme": "Namma Grama Namma Raste",
+      "department": "Rural Development and Panchayat Raj Department (KRIDL / PRED)",
+      "mla_role": "announced",
+      "sources": [
+        {
+          "url": "https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "publisher": "Deccan Herald",
+          "title": "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai",
+          "published": "2024-10-27T15:00:23+05:30",
           "accessed": "2026-12-04",
-          "archived_url": "https://web.archive.org/web/20250904203648/https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
+          "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
           "kind": "news",
           "link_status": "ok",
           "link_checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+          "publisher": "Vijayavani",
+          "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+          "published": "2026-01-12T14:06:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
         }
       ],
-      "updated": "2026-12-04",
-      "verified_by": "unreviewed",
-      "source_count": 1,
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 2,
       "last_milestone": {
-        "stage": "proposed",
-        "date": "2024-12-03",
-        "note": "MLA submitted a letter to the Principal Secretary, Health and Family Welfare, in Bengaluru.",
-        "basis": "news_report"
+        "stage": "progress_update",
+        "date": "2026-01-12",
+        "note": "MLA stated an estimate of Rs 38 crore (at Rs 1 crore per km) has been submitted under Namma Grama Namma Raste.",
+        "basis": "mla_statement"
       }
     },
     {
@@ -224,12 +1236,12 @@
         "kn": "ಪುತ್ತೂರು ಮಹಿಳಾ ಪೊಲೀಸ್ ಠಾಣೆಗೆ ಹೊಸ ಕಟ್ಟಡ"
       },
       "summary": {
-        "en": "Home Minister G Parameshwara announced Rs 1 crore for a new women's police station building in Puttur on 30 November 2024, noting that the MLA had informed him that nine cents of land had been identified."
+        "en": "Home Minister G Parameshwara announced Rs 1 crore for a new women's police station building in Puttur on 30 November 2024. In January 2026 the MLA said the station requires 25-30 cents of land, so a larger plot is being allotted at Kombettu while the earlier 9-cent site will be used for another government purpose."
       },
       "category": "governance",
       "location": {
-        "name": "Puttur town",
-        "place_id": "puttur-town"
+        "name": "Kombettu, Puttur town",
+        "place_id": "kombettu"
       },
       "status": "announced",
       "budget_inr": 10000000,
@@ -248,151 +1260,263 @@
           "kind": "news",
           "link_status": "ok",
           "link_checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+          "publisher": "Vijayavani",
+          "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+          "published": "2026-01-12T14:06:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
         }
       ],
-      "updated": "2026-12-04",
-      "verified_by": "unreviewed",
-      "source_count": 1,
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 2,
       "last_milestone": {
-        "stage": "announced",
-        "date": "2024-11-30",
-        "note": "Home Minister announced Rs 1 crore; the MLA had identified nine cents of land.",
+        "stage": "progress_update",
+        "date": "2026-01-12",
+        "note": "MLA stated the building requires 25-30 cents of land, so a larger site is being allotted in Kombettu instead of the earlier 9-cent plot.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "puttur-inspection-bungalow-expansion",
+      "title": {
+        "en": "Puttur Inspection / Travellers' Bungalow construction and expansion",
+        "kn": "ಪುತ್ತೂರು ಪ್ರವಾಸಿ ಮಂದಿರ ನಿರ್ಮಾಣ ಮತ್ತು ವಿಸ್ತರಣೆ"
+      },
+      "summary": {
+        "en": "Construction and expansion of the PWD Inspection / Travellers' Bungalow in Puttur town. PWD Minister Satish Jarkiholi announced a Rs 5 crore additional grant in February 2025, and MLA Ashok Kumar Rai laid the foundation stone for the Rs 6 crore Travellers' Bungalow building on 5 January 2026."
+      },
+      "category": "governance",
+      "location": {
+        "name": "Puttur town",
+        "place_id": "puttur-town",
+        "lat": 12.7632858,
+        "lng": 75.2018421
+      },
+      "status": "in_progress",
+      "budget_inr": 60000000,
+      "budget_basis": "news_report",
+      "funding": "state",
+      "department": "Public Works Department, Government of Karnataka",
+      "mla_role": "laid_foundation",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+          "publisher": "The Hindu",
+          "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+          "published": "2025-02-17",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://newsbites.in/post/23208",
+          "publisher": "NewsBites",
+          "title": "ಪುತ್ತೂರು: ಸುಸಜ್ಜಿತ ಪ್ರವಾಸಿ ಮಂದಿರ ನಿರ್ಮಾಣಕ್ಕೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಶಿಲಾನ್ಯಾಸ",
+          "published": "2026-01-05",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 2,
+      "last_milestone": {
+        "stage": "work_started",
+        "date": "2026-01-05",
+        "note": "MLA Ashok Kumar Rai laid the foundation stone for the Rs 6 crore Travellers' Bungalow in Puttur.",
         "basis": "news_report"
       }
     },
     {
-      "slug": "namma-grama-namma-raste-roads",
+      "slug": "puttur-17-retaining-walls-flood-mitigation",
       "title": {
-        "en": "68 km of rural roads under Namma Grama Namma Raste",
-        "kn": "ನಮ್ಮ ಗ್ರಾಮ ನಮ್ಮ ರಸ್ತೆ ಯೋಜನೆಯಡಿ 68 ಕಿ.ಮೀ ಗ್ರಾಮೀಣ ರಸ್ತೆ"
+        "en": "Construction of 17 flood-mitigation retaining walls across Puttur constituency",
+        "kn": "ಪುತ್ತೂರು ಕ್ಷೇತ್ರದಾದ್ಯಂತ ಪ್ರವಾಹ ತಡೆ 17 ತಡೆಗೋಡೆಗಳ ನಿರ್ಮಾಣ"
       },
       "summary": {
-        "en": "The MLA said in October 2024 that the constituency was expected to receive grants for 68 km of roads under the Namma Grama Namma Raste scheme. Individual roads and amounts are not yet listed."
-      },
-      "category": "roads",
-      "location": {
-        "name": "Puttur Assembly constituency",
-        "place_id": "puttur-town"
-      },
-      "status": "announced",
-      "funding": "state",
-      "scheme": "Namma Grama Namma Raste",
-      "mla_role": "announced",
-      "sources": [
-        {
-          "url": "https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
-          "publisher": "Deccan Herald",
-          "title": "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai",
-          "published": "2024-10-27T15:00:23+05:30",
-          "accessed": "2026-12-04",
-          "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
-          "kind": "news",
-          "link_status": "ok",
-          "link_checked": "2026-12-04"
-        }
-      ],
-      "updated": "2026-12-04",
-      "verified_by": "unreviewed",
-      "source_count": 1,
-      "last_milestone": {
-        "stage": "announced",
-        "date": "2024-10-27",
-        "note": "MLA said grants for 68 km of roads were expected.",
-        "basis": "mla_statement"
-      }
-    },
-    {
-      "slug": "puttur-comprehensive-drinking-water-project",
-      "title": {
-        "en": "Comprehensive drinking water project for Puttur constituency",
-        "kn": "ಪುತ್ತೂರು ಕ್ಷೇತ್ರದ ಸಮಗ್ರ ಕುಡಿಯುವ ನೀರಿನ ಯೋಜನೆ"
-      },
-      "summary": {
-        "en": "The MLA said in October 2024 that Rs 1,010 crore was sanctioned for a drinking water project covering the Puttur constituency and 28 villages in Sullia constituency, with Rs 400 crore released and work under way. No official record of the sanction has been found yet."
+        "en": "In May 2025 MLA Ashok Kumar Rai announced Minor Irrigation Department sanction of Rs 8.5 crore for constructing 17 flood-mitigation retaining walls along flood-prone streams and rivers across Puttur Assembly constituency (including Olamogru, Ariyadka, Kedambadi, Kudippadi, Bettampady, Chikkamunnur, Kolthige, Nettanige Mudnuru, Perlampady, Vitla, Kabaka, Kepu, and Biliyuru)."
       },
       "category": "water",
       "location": {
-        "name": "Puttur Assembly constituency, and 28 villages in Sullia constituency",
-        "place_id": "puttur-town"
+        "name": "17 stream and river sites across Puttur Assembly constituency",
+        "place_id": "puttur-town",
+        "lat": 12.7632858,
+        "lng": 75.2018421
       },
-      "status": "in_progress",
-      "budget_inr": 10100000000,
+      "status": "sanctioned",
+      "budget_inr": 85000000,
       "budget_basis": "mla_statement",
-      "funding": "unknown",
+      "funding": "state",
+      "department": "Minor Irrigation Department, Government of Karnataka",
       "mla_role": "announced",
       "sources": [
         {
-          "url": "https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
-          "publisher": "Deccan Herald",
-          "title": "Over Rs 1000 cr sanctioned for Puttur drinking water project: MLA Ashok Kumar Rai",
-          "published": "2024-10-27T15:00:23+05:30",
+          "url": "https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece",
+          "publisher": "The Hindu",
+          "title": "₹8.5 crore sanctioned for construction of 17 retaining walls in Puttur Assembly segment",
+          "published": "2025-05-20",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "sanctioned",
+        "date": "2025-05-20",
+        "note": "MLA announced Rs 8.5 crore sanctioned by the Minor Irrigation Department for 17 flood-mitigation retaining walls across Puttur and Bantwal taluk villages in the constituency.",
+        "basis": "mla_statement"
+      }
+    },
+    {
+      "slug": "puttur-ring-road",
+      "title": {
+        "en": "Proposed Puttur ring road",
+        "kn": "ಪ್ರಸ್ತಾವಿತ ಪುತ್ತೂರು ವರ್ತುಲ ರಸ್ತೆ (ರಿಂಗ್ ರೋಡ್)"
+      },
+      "summary": {
+        "en": "During a February 2025 PWD review in Puttur with MLA Ashok Kumar Rai, PWD Minister Satish Jarkiholi agreed on the need for a ring road to ease town traffic congestion and instructed PWD officials to initiate land acquisition. No cost estimate or alignment order has been published yet."
+      },
+      "category": "roads",
+      "location": {
+        "name": "Puttur town periphery",
+        "place_id": "puttur-town",
+        "lat": 12.7632858,
+        "lng": 75.2018421
+      },
+      "status": "proposed",
+      "funding": "state",
+      "department": "Public Works Department, Government of Karnataka",
+      "mla_role": "proposed",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+          "publisher": "The Hindu",
+          "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+          "published": "2025-02-17",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "proposed",
+        "date": "2025-02-16",
+        "note": "PWD Minister Satish Jarkiholi reviewed town congestion with the MLA and directed PWD officials to begin land acquisition for a ring road in Puttur.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "puttur-santhwana-centre-renovation",
+      "title": {
+        "en": "Renovation of Puttur Santhwana Centre building (Akshara Karavali Sadan)",
+        "kn": "ಪುತ್ತೂರು ಸಾಂತ್ವನ ಕೇಂದ್ರ ಕಟ್ಟಡ (ಅಕ್ಷರ ಕರಾವಳಿ ಸದನ) ನವೀಕರಣ"
+      },
+      "summary": {
+        "en": "Renovation of the deteriorated Akshara Karavali Sadan building next to the Puttur MLA Office housing the Women and Child Development Department's Santhwana counselling centre. Work began in February 2025 using Puttur City Municipal Council funds on instructions from MLA Ashok Kumar Rai."
+      },
+      "category": "governance",
+      "location": {
+        "name": "Next to Puttur MLA Office, Puttur town",
+        "place_id": "puttur-town",
+        "lat": 12.7632858,
+        "lng": 75.2018421
+      },
+      "status": "in_progress",
+      "funding": "state",
+      "department": "Puttur City Municipal Council / Women and Child Development Department",
+      "mla_role": "other",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/mla-ashok-kumar-rai-initiates-renovation-of-karnatakas-puttur-santhwanakendrabuilding/articleshow/118140733.cms",
+          "publisher": "The Times of India",
+          "title": "MLA Ashok Kumar Rai initiates renovation of Karnataka's Puttur Santhwana kendra building",
+          "published": "2025-02-11T14:01:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ],
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 1,
+      "last_milestone": {
+        "stage": "work_started",
+        "date": "2025-02-10",
+        "note": "Renovation of the Santhwana counselling centre building (Akshara Karavali Sadan) commenced using Puttur CMC funds on the MLA's instructions.",
+        "basis": "news_report"
+      }
+    },
+    {
+      "slug": "kadaba-ayush-hospital",
+      "title": {
+        "en": "30-bed Ayush hospital at Kabaka, Puttur (requested by the MLA)",
+        "kn": "ಕಬಕದಲ್ಲಿ 30 ಹಾಸಿಗೆಯ ಆಯುಷ್ ಆಸ್ಪತ್ರೆ (ಶಾಸಕರ ಮನವಿ)"
+      },
+      "summary": {
+        "en": "In December 2024 the MLA met the Principal Secretary, Health and Family Welfare, and asked the government to sanction a 30-bed Ayush hospital, stating 1.27 acres of government land had been earmarked at Kabaka (2 km from Puttur town). No formal sanction has been reported. (Slug retained from earlier entry that misidentified the site as Kadaba; see corrections log.)"
+      },
+      "category": "health",
+      "location": {
+        "name": "Kabaka, Puttur taluk",
+        "place_id": "kabaka"
+      },
+      "status": "proposed",
+      "funding": "unknown",
+      "department": "Health and Family Welfare Department",
+      "mla_role": "proposed",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece",
+          "publisher": "The Hindu",
+          "title": "MLA urges government to sanction Ayush hospital for Puttur",
+          "published": "2024-12-05",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA Ashok Kumar Rai seeks Ayush Hospital approval, pitches for driving test track",
+          "published": "2024-12-07T13:14:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
+          "publisher": "Mangalore Today",
+          "title": "Puttur MLA sought government sanction of Ayush hospital for Puttur",
+          "published": "2024-12-06",
           "accessed": "2026-12-04",
-          "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
+          "archived_url": "https://web.archive.org/web/20250904203648/https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
           "kind": "news",
           "link_status": "ok",
           "link_checked": "2026-12-04"
         }
       ],
-      "updated": "2026-12-04",
-      "verified_by": "unreviewed",
-      "source_count": 2,
+      "updated": "2026-12-25",
+      "verified_by": "AB",
+      "source_count": 3,
       "last_milestone": {
-        "stage": "sanctioned",
-        "date": "2024-10-27",
-        "note": "MLA said Rs 1,010 crore sanctioned and Rs 400 crore released; work under way.",
-        "basis": "mla_statement"
-      }
-    },
-    {
-      "slug": "puttur-uppinangady-road-development",
-      "title": {
-        "en": "Puttur–Uppinangady road development as a \"model road\"",
-        "kn": "ಪುತ್ತೂರು–ಉಪ್ಪಿನಂಗಡಿ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
-      },
-      "summary": {
-        "en": "During an October 2024 inspection with PWD and forest officials, the MLA said Rs 20 crore was sanctioned to develop the road as a model project, with four-lane work on the Bolwar–Harady, Sediapu–Kodimbady and Nekkiladi sections to begin, and a further Rs 5 crore requested for divider street lights."
-      },
-      "category": "roads",
-      "location": {
-        "name": "Puttur → Uppinangady",
-        "place_id": "uppinangady",
-        "lat": 12.83834,
-        "lng": 75.2485277
-      },
-      "status": "in_progress",
-      "budget_inr": 200000000,
-      "budget_basis": "mla_statement",
-      "funding": "state",
-      "department": "Public Works Department",
-      "mla_role": "announced",
-      "sources": [
-        {
-          "url": "https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
-          "publisher": "Vartha Bharati",
-          "title": "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public",
-          "published": "2024-10-27T10:52:00+05:30",
-          "accessed": "2026-12-04",
-          "archived_url": "https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
-          "kind": "news"
-        }
-      ],
-      "updated": "2026-12-04",
-      "verified_by": "unreviewed",
-      "source_count": 2,
-      "last_milestone": {
-        "stage": "progress_update",
-        "date": "2024-10-27",
-        "note": "MLA said the PWD road realignment had started and issues at Perne and Biliyoor were resolved.",
-        "basis": "mla_statement"
+        "stage": "proposed",
+        "date": "2024-12-03",
+        "note": "MLA submitted a letter to the Principal Secretary, Health and Family Welfare, in Bengaluru seeking a 30-bed Ayush hospital on 1.27 acres earmarked at Kabaka.",
+        "basis": "news_report"
       }
     }
   ],
   "counts": {
-    "proposed": 2,
-    "announced": 2,
-    "in_progress": 2,
-    "sanctioned": 2,
-    "completed": 1
+    "sanctioned": 7,
+    "proposed": 6,
+    "in_progress": 11,
+    "tendered": 1,
+    "announced": 4,
+    "completed": 2
   },
-  "total": 9
+  "total": 31
 }

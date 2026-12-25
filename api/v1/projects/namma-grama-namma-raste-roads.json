@@ -1,11 +1,11 @@
 {
   "slug": "namma-grama-namma-raste-roads",
   "title": {
-    "en": "68 km of rural roads under Namma Grama Namma Raste",
-    "kn": "ನಮ್ಮ ಗ್ರಾಮ ನಮ್ಮ ರಸ್ತೆ ಯೋಜನೆಯಡಿ 68 ಕಿ.ಮೀ ಗ್ರಾಮೀಣ ರಸ್ತೆ"
+    "en": "Rural roads under Namma Grama Namma Raste (68 km proposed / Rs 38 crore estimate)",
+    "kn": "ನಮ್ಮ ಗ್ರಾಮ ನಮ್ಮ ರಸ್ತೆ ಯೋಜನೆಯಡಿ ಗ್ರಾಮೀಣ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
   },
   "summary": {
-    "en": "The MLA said in October 2024 that the constituency was expected to receive grants for 68 km of roads under the Namma Grama Namma Raste scheme. Individual roads and amounts are not yet listed."
+    "en": "The MLA said in October 2024 that the constituency was expected to receive grants for 68 km of roads under the Namma Grama Namma Raste scheme. In January 2026 he stated an estimate of Rs 38 crore (at Rs 1 crore per km) had been submitted. Individual road stretches and tender orders are not yet published."
   },
   "category": "roads",
   "location": {
@@ -13,8 +13,11 @@
     "place_id": "puttur-town"
   },
   "status": "announced",
+  "budget_inr": 380000000,
+  "budget_basis": "mla_statement",
   "funding": "state",
   "scheme": "Namma Grama Namma Raste",
+  "department": "Rural Development and Panchayat Raj Department (KRIDL / PRED)",
   "mla_role": "announced",
   "milestones": [
     {
@@ -35,6 +38,22 @@
           "link_checked": "2026-12-04"
         }
       ]
+    },
+    {
+      "stage": "progress_update",
+      "date": "2026-01-12",
+      "note": "MLA stated an estimate of Rs 38 crore (at Rs 1 crore per km) has been submitted under Namma Grama Namma Raste.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+          "publisher": "Vijayavani",
+          "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+          "published": "2026-01-12T14:06:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
     }
   ],
   "sources": [
@@ -48,9 +67,17 @@
       "kind": "news",
       "link_status": "ok",
       "link_checked": "2026-12-04"
+    },
+    {
+      "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+      "publisher": "Vijayavani",
+      "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+      "published": "2026-01-12T14:06:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
     }
   ],
-  "updated": "2026-12-04",
-  "verified_by": "unreviewed",
+  "updated": "2026-12-25",
+  "verified_by": "AB",
   "related_news_items": []
 }

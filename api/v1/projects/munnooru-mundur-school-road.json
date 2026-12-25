@@ -1,0 +1,52 @@
+{
+  "slug": "munnooru-mundur-school-road",
+  "title": {
+    "en": "Munnooru to Mundur Government School road development",
+    "kn": "ಮುನ್ನೂರು-ಮುಂಡೂರು ಸರ್ಕಾರಿ ಶಾಲಾ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ"
+  },
+  "summary": {
+    "en": "Speaking at Mundur Government Upgraded Higher Primary School on 24 December 2026, MLA Ashok Kumar Rai stated that Rs 5 crore has been earmarked for developing the road from Munnooru to the school."
+  },
+  "category": "roads",
+  "location": {
+    "name": "Munnooru to Mundur, Puttur taluk",
+    "place_id": "munduru"
+  },
+  "status": "announced",
+  "budget_inr": 50000000,
+  "budget_basis": "mla_statement",
+  "funding": "state",
+  "department": "Public Works Department / Rural Roads",
+  "mla_role": "announced",
+  "milestones": [
+    {
+      "stage": "announced",
+      "date": "2026-12-24",
+      "note": "MLA announced Rs 5 crore earmarked for developing the road from Munnooru to Mundur Government School.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+          "published": "2026-12-24T19:39:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+      "published": "2026-12-24T19:39:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

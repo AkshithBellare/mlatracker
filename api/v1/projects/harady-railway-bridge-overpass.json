@@ -1,0 +1,100 @@
+{
+  "slug": "harady-railway-bridge-overpass",
+  "title": {
+    "en": "Harady railway bridge / crossing improvement (Puttur-Uppinangady corridor)",
+    "kn": "ಹಾರಾಡಿ ರೈಲ್ವೆ ಮೇಲ್ಸೇತುವೆ / ಕ್ರಾಸಿಂಗ್ ಅಭಿವೃದ್ಧಿ"
+  },
+  "summary": {
+    "en": "Grade-separated railway crossing work at Harady along the Puttur-Uppinangady corridor. PWD Minister Satish Jarkiholi assured Rs 7 crore in February 2025 for a railway bridge at Harady, and the MLA reported Rs 8 crore allocated in January and September 2026 (described across reports as a railway bridge, overpass, or underpass)."
+  },
+  "category": "roads",
+  "location": {
+    "name": "Harady, Puttur",
+    "place_id": "harady"
+  },
+  "status": "sanctioned",
+  "budget_inr": 80000000,
+  "budget_basis": "mla_statement",
+  "funding": "state",
+  "department": "Public Works Department / Railways",
+  "mla_role": "announced",
+  "milestones": [
+    {
+      "stage": "announced",
+      "date": "2025-02-16",
+      "note": "PWD Minister Satish Jarkiholi assured release of Rs 7 crore for building a railway bridge in Harady.",
+      "basis": "news_report",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+          "publisher": "The Hindu",
+          "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+          "published": "2025-02-17",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "stage": "sanctioned",
+      "date": "2026-01-12",
+      "note": "MLA reported Rs 8 crore allocated for the Harady overpass at his constituency grant review press conference.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+          "publisher": "Vijayavani",
+          "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+          "published": "2026-01-12T14:06:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "stage": "progress_update",
+      "date": "2026-09-19",
+      "note": "MLA reiterated Rs 8 crore allocation for the railway crossing/underpass on the Puttur-Uppinangady road.",
+      "basis": "mla_statement",
+      "sources": [
+        {
+          "url": "https://www.citizennewsputtur.com/2026/09/puttur-uppinangady-road-development-ashok-kumar-rai.html?m=1",
+          "publisher": "Citizen News Puttur",
+          "title": "Puttur-Uppinangady Road to See Major Upgrade With ₹5.5 Crore Street Lighting",
+          "published": "2026-09-20",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+      "publisher": "The Hindu",
+      "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+      "published": "2025-02-17",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+      "publisher": "Vijayavani",
+      "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+      "published": "2026-01-12T14:06:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://www.citizennewsputtur.com/2026/09/puttur-uppinangady-road-development-ashok-kumar-rai.html?m=1",
+      "publisher": "Citizen News Puttur",
+      "title": "Puttur-Uppinangady Road to See Major Upgrade With ₹5.5 Crore Street Lighting",
+      "published": "2026-09-20",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    }
+  ],
+  "updated": "2026-12-25",
+  "verified_by": "AB",
+  "related_news_items": []
+}

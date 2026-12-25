@@ -28,6 +28,28 @@
       ]
     },
     {
+      "url": "https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991",
+      "publisher": "Daijiworld",
+      "title": "Puttur court complex ready; long-awaited shift from old buildings soon",
+      "published": "2026-01-18",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-court-complex-anemajalu"
+      ]
+    },
+    {
+      "url": "https://daijiworld.com/news/newsDisplay?newsID=1283563",
+      "publisher": "Daijiworld",
+      "title": "Puttur: MLA Ashok Rai clears drain himself amid waterlogging on Puttur-Uppinangady road",
+      "published": "2025-06-16",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-uppinangady-road-development"
+      ]
+    },
+    {
       "url": "https://daijiworld.com/news/newsDisplay?newsID=1299805",
       "publisher": "Daijiworld",
       "title": "Puttur Medical College gets official nod, MLA Ashok Rai offers prayers",
@@ -99,6 +121,17 @@
         "news/be7308d978b8d6ab6a81ce822fd22f1bb925932f",
         "projects/puttur-uppinangady-road-development",
         "promises/puttur-uppinangady-model-road"
+      ]
+    },
+    {
+      "url": "https://english.varthabharati.in/karavali/karnataka-govt-gives-administrative-approval-for-constructing-automated-driving-test-track-in-puttur",
+      "publisher": "Vartha Bharati",
+      "title": "Karnataka govt gives administrative approval for constructing automated driving test track in Puttur",
+      "published": "2025-03-05",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-rto-driving-test-track"
       ]
     },
     {
@@ -264,6 +297,17 @@
       ]
     },
     {
+      "url": "https://newsbites.in/post/23208",
+      "publisher": "NewsBites",
+      "title": "ಪುತ್ತೂರು: ಸುಸಜ್ಜಿತ ಪ್ರವಾಸಿ ಮಂದಿರ ನಿರ್ಮಾಣಕ್ಕೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಶಿಲಾನ್ಯಾಸ",
+      "published": "2026-01-05",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-inspection-bungalow-expansion"
+      ]
+    },
+    {
       "url": "https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025",
       "publisher": "News Karnataka",
       "title": "Puttur to Get Second Sensor-Based RTO Driving Test Track",
@@ -316,6 +360,19 @@
       "link_checked": "2026-12-04",
       "cited_by": [
         "news/ee8a02f36cd393fba13504ff7b9a12d1a66dce87"
+      ]
+    },
+    {
+      "url": "https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/",
+      "publisher": "News Karnataka",
+      "title": "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai",
+      "published": "2026-01-13T15:40:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/bettampady-panaje-pwd-road-upgrade",
+        "projects/kabaka-vitla-four-lane-concrete-road",
+        "projects/puttur-uppinangady-road-development"
       ]
     },
     {
@@ -403,6 +460,16 @@
       ]
     },
     {
+      "url": "https://tenderkart.in/authority/karnataka-building-and-other-construction-workers-welfare-board/result",
+      "publisher": "TenderKart (KBOCWWB Tender Listing)",
+      "title": "Package (B-1) Mysuru Division Cluster - Construction of Shramik Residential Schools including Kuriya Village, Puttur Taluk",
+      "accessed": "2026-12-25",
+      "kind": "tender",
+      "cited_by": [
+        "projects/kuriya-construction-workers-residential-school"
+      ]
+    },
+    {
       "url": "https://theprint.in/india/karnataka-open-to-making-tulu-second-additional-official-language-minister/2839034/",
       "publisher": "Press Trust of India",
       "title": "Karnataka open to making Tulu second additional official language",
@@ -429,6 +496,204 @@
       ]
     },
     {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bylaw-drafting-begins-for-puttur-govt-medical-college/articleshow/131720163.cms",
+      "publisher": "The Times of India",
+      "title": "Bylaw drafting begins for Puttur govt medical college",
+      "published": "2026-06-14T21:01:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-government-medical-college"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms",
+      "publisher": "The Times of India",
+      "title": "Construct retaining wall before roadwork, Puttur MLA tells NHAI",
+      "published": "2026-08-11",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-uppinangady-road-development"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-medical-college-mla-ashok-kumar-rai-says-cm-will-lay-foundation-stone-to-be-laid-within-25-days-300-bed-teaching-hospital-construction-on-agenda/articleshow/136684981.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur medical college: MLA Ashok Kumar Rai says CM will lay foundation stone to be laid within 25 days; 300-bed teaching hospital construction on agenda",
+      "published": "2026-12-12T21:53:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-government-medical-college"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA promises to upgrade Mundur school to KPS",
+      "published": "2026-12-24T19:39:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/keyyur-derla-vented-dam",
+        "projects/mundur-govt-school-auditorium-kitchen",
+        "projects/munnooru-mundur-school-road",
+        "projects/panaje-veterinary-hospital-building",
+        "projects/puttur-karnataka-public-schools-upgradation"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms",
+      "publisher": "The Times of India",
+      "title": "Giving justice to common people courts' duty: AP guv",
+      "published": "2026-01-31",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-court-complex-anemajalu"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/govt-sanctions-rs-9-5-crore-for-a-taluk-stadium-in-puttur/articleshow/124127730.cms",
+      "publisher": "The Times of India",
+      "title": "Govt sanctions Rs 9.5 crore for a taluk stadium in Puttur",
+      "published": "2025-09-25T22:57:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/mundoor-taluk-stadium"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/mla-ashok-kumar-rai-initiates-renovation-of-karnatakas-puttur-santhwanakendrabuilding/articleshow/118140733.cms",
+      "publisher": "The Times of India",
+      "title": "MLA Ashok Kumar Rai initiates renovation of Karnataka's Puttur Santhwana kendra building",
+      "published": "2025-02-11T14:01:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-santhwana-centre-renovation"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/mla-holds-bhoomi-pooja-for-300-bed-hospital-in-puttur/articleshow/134490190.cms",
+      "publisher": "The Times of India",
+      "title": "MLA Holds Bhoomi Pooja For 300-bed hospital in Puttur",
+      "published": "2026-09-25T22:52:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-government-medical-college"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur CMC mulls base survey, plans underground drainage system",
+      "published": "2023-10-11T08:46:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-underground-drainage-stp-bedrala"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur: Foundation laid for Rs 3.5 crore Mescom city sub-division office complex; Rs 80 crore plan for underground power cables submitted to govt",
+      "published": "2026-11-30T22:50:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-underground-power-cables",
+        "projects/puttur-vittal-mescom-office-complexes"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-announces-major-drinking-water-project-and-development-plans/articleshow/114662153.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA announces major drinking water project and development plans",
+      "published": "2024-10-27",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-comprehensive-drinking-water-project"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA Ashok Kumar Rai seeks Ayush Hospital approval, pitches for driving test track",
+      "published": "2024-12-07T13:14:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "corrections",
+        "projects/kadaba-ayush-hospital"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA boasts of getting Rs 2K cr for his constituency",
+      "published": "2026-01-12T22:24:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/bettampady-panaje-pwd-road-upgrade",
+        "projects/kabaka-vitla-four-lane-concrete-road",
+        "projects/puttur-uppinangady-road-development"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur set for automated driving test track within a year",
+      "published": "2026-07-12T16:43:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/mundoor-ksrtc-ev-charging-station",
+        "projects/mundoor-taluk-stadium",
+        "projects/puttur-rto-driving-test-track"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms",
+      "publisher": "The Times of India",
+      "title": "PWD sanctions Rs 20 crore for bridge linking two states",
+      "published": "2026-04-30T23:41:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/manila-siriya-river-bridge"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms",
+      "publisher": "The Times of India",
+      "title": "RTO track, Ambedkar school in Puttur taluk get govt nod: MLA Ashok Kumar Rai",
+      "published": "2026-05-10T23:19:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/bajathur-ambedkar-residential-school",
+        "projects/puttur-rto-driving-test-track"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
+      "publisher": "The Times of India",
+      "title": "Sanction 5 KPS for Puttur: MLA",
+      "published": "2025-05-18T22:08:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-karnataka-public-schools-upgradation"
+      ]
+    },
+    {
       "url": "https://tv9kannada.com/videos/tulu-language-is-loud-in-the-assembly-session-is-this-mangaluru-session-r-ashok-said-karnataka-news-in-kannada-ggs-871114.html",
       "publisher": "TV9 Kannada",
       "title": "Assembly floor clip of the calling-attention debate on Tulu",
@@ -441,6 +706,28 @@
       ]
     },
     {
+      "url": "https://urbanacres.in/puttur-housing-sites-get-push-with-roads-and-water-priority/",
+      "publisher": "Urban Acres",
+      "title": "Puttur Housing Sites Get Push With Roads and Water Priority",
+      "published": "2026-11-01",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-comprehensive-drinking-water-project"
+      ]
+    },
+    {
+      "url": "https://vidyamaana.com/?p=23317",
+      "publisher": "Vidyamaana",
+      "title": "ಪುತ್ತೂರು: ಮುಕ್ವೆಯಿಂದ ಪುರುಷರಕಟ್ಟೆಯವರೆಗೆ ಚತುಷ್ಪಥ ರಸ್ತೆ ನಿರ್ಮಾಣ ಸೇರಿದಂತೆ ನಾಲ್ಕು ಕೇಂದ್ರಗಳ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿಗೆ ₹25 ಕೋಟಿ ಅನುದಾನ..!",
+      "published": "2026-06-14",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/kabaka-vitla-four-lane-concrete-road"
+      ]
+    },
+    {
       "url": "https://vijaykarnataka.com/news/karnataka/tulu-as-the-second-official-language-request-of-mlas-to-the-speaker-in-tulu-language/articleshow/127696094.cms",
       "publisher": "Vijaya Karnataka",
       "title": "Report from the Assembly on Rai's Question Hour exchange on Tulu",
@@ -450,6 +737,18 @@
       "kind": "news",
       "cited_by": [
         "record/debates"
+      ]
+    },
+    {
+      "url": "https://www.citizennewsputtur.com/2026/09/puttur-uppinangady-road-development-ashok-kumar-rai.html?m=1",
+      "publisher": "Citizen News Puttur",
+      "title": "Puttur-Uppinangady Road to See Major Upgrade With ₹5.5 Crore Street Lighting",
+      "published": "2026-09-20",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/harady-railway-bridge-overpass",
+        "projects/puttur-uppinangady-road-development"
       ]
     },
     {
@@ -592,6 +891,28 @@
       ]
     },
     {
+      "url": "https://www.mangaloretoday.com/main/Delivering-Justice-to-Common-People-Is-Courts-Duty-Justice-Abdul-Nazeer-at-Puttur-Court-Complex-Inauguration.html",
+      "publisher": "Mangalore Today",
+      "title": "Delivering Justice to Common People Is Courts' Duty: Justice Abdul Nazeer at Puttur Court Complex Inauguration",
+      "published": "2026-02-01",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-court-complex-anemajalu"
+      ]
+    },
+    {
+      "url": "https://www.mangaloretoday.com/main/Puttur-Medical-College-gets-RGUHS-in-principle-approval-for-50-MBBS-seats.html",
+      "publisher": "Mangalore Today",
+      "title": "Puttur Medical College gets RGUHS in-principle approval for 50 MBBS seats",
+      "published": "2026-12-16",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-government-medical-college"
+      ]
+    },
+    {
       "url": "https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
       "publisher": "Mangalore Today",
       "title": "Puttur MLA sought government sanction of Ayush hospital for Puttur",
@@ -631,6 +952,139 @@
       ]
     },
     {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece",
+      "publisher": "The Hindu",
+      "title": "₹8.5 crore sanctioned for construction of 17 retaining walls in Puttur Assembly segment",
+      "published": "2025-05-20",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-17-retaining-walls-flood-mitigation"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/comprehensive-development-of-puttur-constituency-by-strengthening-infrastructure-is-priority-says-ashok-kumar-rai/article68803192.ece",
+      "publisher": "The Hindu",
+      "title": "Comprehensive development of Puttur constituency by strengthening infrastructure is priority, says Ashok Kumar Rai",
+      "published": "2024-10-27",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-comprehensive-drinking-water-project",
+        "projects/puttur-underground-drainage-stp-bedrala"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece",
+      "publisher": "The Hindu",
+      "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
+      "published": "2026-10-22",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-government-medical-college",
+        "projects/puttur-mahalingeshwara-temple-precinct-works",
+        "projects/puttur-underground-drainage-stp-bedrala"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece",
+      "publisher": "The Hindu",
+      "title": "Government of Karnataka gives administrative approval for establishing automated driving test track in Puttur",
+      "published": "2025-03-05",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-rto-driving-test-track"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece",
+      "publisher": "The Hindu",
+      "title": "MLA urges government to sanction Ayush hospital for Puttur",
+      "published": "2024-12-05",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "corrections",
+        "projects/kadaba-ayush-hospital"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece",
+      "publisher": "The Hindu",
+      "title": "Planned infrastructure for judiciary helps rendering effective justice, says Abdul Nazeer",
+      "published": "2026-01-31",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-court-complex-anemajalu"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece",
+      "publisher": "The Hindu",
+      "title": "Puttur taluk gets residential school for construction workers",
+      "published": "2025-07-25",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/kuriya-construction-workers-residential-school"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
+      "publisher": "The Hindu",
+      "title": "Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion",
+      "published": "2025-02-17",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/harady-railway-bridge-overpass",
+        "projects/puttur-inspection-bungalow-expansion",
+        "projects/puttur-mahalingeshwara-temple-precinct-works",
+        "projects/puttur-ring-road",
+        "projects/puttur-uppinangady-road-development"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/three-more-govt-schools-in-puttur-taluk-selected-for-upgradation-into-karnataka-public-school/article70176325.ece",
+      "publisher": "The Hindu",
+      "title": "Three more govt. schools in Puttur taluk selected for upgradation into Karnataka Public School",
+      "published": "2025-10-17",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/puttur-karnataka-public-schools-upgradation"
+      ]
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
+      "publisher": "The Hindu",
+      "title": "Karnataka government approves setting up residential schools for children of construction workers in 31 districts",
+      "published": "2025-07-25",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/kuriya-construction-workers-residential-school"
+      ]
+    },
+    {
+      "url": "https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1",
+      "publisher": "Vijayavani",
+      "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
+      "published": "2026-01-12T14:06:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news",
+      "cited_by": [
+        "projects/harady-railway-bridge-overpass",
+        "projects/kabaka-vitla-four-lane-concrete-road",
+        "projects/kuriya-construction-workers-residential-school",
+        "projects/namma-grama-namma-raste-roads",
+        "projects/puttur-womens-police-station-building"
+      ]
+    },
+    {
       "url": "https://www.youtube.com/watch?v=9kI3MXaQ0ao",
       "publisher": "Vijayavani",
       "title": "Karnataka Assembly floor clip of Ashok Kumar Rai speaking in Tulu",
@@ -643,5 +1097,5 @@
       ]
     }
   ],
-  "total": 48
+  "total": 87
 }

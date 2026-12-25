@@ -1,18 +1,16 @@
 {
   "slug": "kadaba-ayush-hospital",
   "title": {
-    "en": "Ayush hospital at Kadaba (requested by the MLA)",
-    "kn": "ಕಡಬದಲ್ಲಿ ಆಯುಷ್ ಆಸ್ಪತ್ರೆ (ಶಾಸಕರ ಮನವಿ)"
+    "en": "30-bed Ayush hospital at Kabaka, Puttur (requested by the MLA)",
+    "kn": "ಕಬಕದಲ್ಲಿ 30 ಹಾಸಿಗೆಯ ಆಯುಷ್ ಆಸ್ಪತ್ರೆ (ಶಾಸಕರ ಮನವಿ)"
   },
   "summary": {
-    "en": "In December 2024 the MLA met the Principal Secretary, Health and Family Welfare, and asked the government to sanction an Ayush hospital, saying 1.27 acres of government land had been identified at Kadaba. No sanction has been reported."
+    "en": "In December 2024 the MLA met the Principal Secretary, Health and Family Welfare, and asked the government to sanction a 30-bed Ayush hospital, stating 1.27 acres of government land had been earmarked at Kabaka (2 km from Puttur town). No formal sanction has been reported. (Slug retained from earlier entry that misidentified the site as Kadaba; see corrections log.)"
   },
   "category": "health",
   "location": {
-    "name": "Kadaba",
-    "place_id": "kadaba",
-    "lat": 12.7424865,
-    "lng": 75.4643661
+    "name": "Kabaka, Puttur taluk",
+    "place_id": "kabaka"
   },
   "status": "proposed",
   "funding": "unknown",
@@ -22,9 +20,25 @@
     {
       "stage": "proposed",
       "date": "2024-12-03",
-      "note": "MLA submitted a letter to the Principal Secretary, Health and Family Welfare, in Bengaluru.",
+      "note": "MLA submitted a letter to the Principal Secretary, Health and Family Welfare, in Bengaluru seeking a 30-bed Ayush hospital on 1.27 acres earmarked at Kabaka.",
       "basis": "news_report",
       "sources": [
+        {
+          "url": "https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece",
+          "publisher": "The Hindu",
+          "title": "MLA urges government to sanction Ayush hospital for Puttur",
+          "published": "2024-12-05",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms",
+          "publisher": "The Times of India",
+          "title": "Puttur MLA Ashok Kumar Rai seeks Ayush Hospital approval, pitches for driving test track",
+          "published": "2024-12-07T13:14:00+05:30",
+          "accessed": "2026-12-25",
+          "kind": "news"
+        },
         {
           "url": "https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
           "publisher": "Mangalore Today",
@@ -41,6 +55,22 @@
   ],
   "sources": [
     {
+      "url": "https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece",
+      "publisher": "The Hindu",
+      "title": "MLA urges government to sanction Ayush hospital for Puttur",
+      "published": "2024-12-05",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA Ashok Kumar Rai seeks Ayush Hospital approval, pitches for driving test track",
+      "published": "2024-12-07T13:14:00+05:30",
+      "accessed": "2026-12-25",
+      "kind": "news"
+    },
+    {
       "url": "https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html",
       "publisher": "Mangalore Today",
       "title": "Puttur MLA sought government sanction of Ayush hospital for Puttur",
@@ -52,7 +82,7 @@
       "link_checked": "2026-12-04"
     }
   ],
-  "updated": "2026-12-04",
-  "verified_by": "unreviewed",
+  "updated": "2026-12-25",
+  "verified_by": "AB",
   "related_news_items": []
 }
