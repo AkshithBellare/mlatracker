@@ -13,3 +13,14 @@ places:
   - { id: kabaka, name: { en: Kabaka, kn: ಕಬಕ }, kind: village, taluk: Puttur }
   - { id: bolwar, name: { en: Bolwar, kn: ಬೊಳುವಾರು }, kind: other, taluk: Puttur }
   - { id: kodimbady, name: { en: Kodimbady, kn: ಕೊಡಿಂಬಾಡಿ }, kind: village, taluk: Puttur }
+  - { id: manila, name: { en: Manila, kn: ಮನಿಲ }, kind: village, taluk: Bantwal }
+  - { id: vitla, name: { en: Vitla, kn: ವಿಟ್ಲ }, kind: town, taluk: Bantwal, aliases: [vittal] }
+  - { id: bettampady, name: { en: Bettampady, kn: ಬೆಟ್ಟಂಪಾಡಿ }, kind: village, taluk: Puttur }
+  - { id: panaje, name: { en: Panaje, kn: ಪಾಣಾಜೆ }, kind: village, taluk: Puttur }
+  - { id: harady, name: { en: Harady, kn: ಹಾರಾಡಿ }, kind: other, taluk: Puttur }
+  - { id: keyyur, name: { en: Keyyur, kn: ಕೆಯ್ಯೂರು }, kind: village, taluk: Puttur }
+  - { id: bedrala, name: { en: Bedrala, kn: ಬೆದ್ರಾಳ }, kind: other, taluk: Puttur }
+  - { id: kuriya, name: { en: Kuriya, kn: ಕುರಿಯ }, kind: village, taluk: Puttur }
+  - { id: bajathur, name: { en: Bajathur, kn: ಬಜತ್ತೂರು }, kind: village, taluk: Puttur, aliases: [bajattur] }
+  - { id: anemajalu, name: { en: Anemajalu, kn: ಆನೆಮಜಲು }, kind: other, taluk: Puttur }
+  - { id: kombettu, name: { en: Kombettu, kn: ಕೊಂಬೆಟ್ಟು }, kind: other, taluk: Puttur }

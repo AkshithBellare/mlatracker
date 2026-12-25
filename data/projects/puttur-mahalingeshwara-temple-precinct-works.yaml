@@ -1,0 +1,57 @@
+slug: puttur-mahalingeshwara-temple-precinct-works
+title:
+  en: Sri Mahalingeshwara Temple tank rejuvenation, illumination, approach road and devotee complex
+  kn: ಶ್ರೀ ಮಹಾಲಿಂಗೇಶ್ವರ ದೇವಸ್ಥಾನದ ಕೆರೆ ಪುನರುಜ್ಜೀವನ, ದೀಪಾಲಂಕಾರ ಮತ್ತು ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ
+summary:
+  en: >-
+    Civic and precinct improvement works around Sri Mahalingeshwara Temple in Puttur town totaling Rs 6.45 crore across announced components: Rs 3 crore assured by the PWD Minister in February 2025 for a new approach road near the temple, plus Rs 3 crore for temple tank (kere) rejuvenation, Rs 45 lakh for permanent illumination, and a planned commercial complex with devotee dormitories announced by the MLA in October 2026.
+category: culture
+location:
+  name: Sri Mahalingeshwara Temple precinct, Puttur town
+  place_id: puttur-town
+  lat: 12.7632858
+  lng: 75.2018421
+status: announced
+budget_inr: 64500000
+budget_basis: mla_statement
+funding: state
+department: Public Works Department and Religious Endowment (Muzrai) Department
+mla_role: announced
+milestones:
+  - stage: announced
+    date: "2025-02-16"
+    note: PWD Minister Satish Jarkiholi assured release of Rs 3 crore for building a new road near Puttur Sri Mahalingeshwara Temple.
+    basis: news_report
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+        publisher: The Hindu
+        title: Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion
+        published: "2025-02-17"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: announced
+    date: "2026-10-22"
+    note: MLA announced Rs 3 crore rejuvenation of the temple kere (water body), Rs 45 lakh permanent illumination of the temple, and a nearby commercial complex with devotee dormitories.
+    basis: mla_statement
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece
+        publisher: The Hindu
+        title: "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA"
+        published: "2026-10-22"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+    publisher: The Hindu
+    title: Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion
+    published: "2025-02-17"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece
+    publisher: The Hindu
+    title: "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA"
+    published: "2026-10-22"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

@@ -1,0 +1,57 @@
+slug: puttur-inspection-bungalow-expansion
+title:
+  en: Puttur Inspection / Travellers' Bungalow construction and expansion
+  kn: ಪುತ್ತೂರು ಪ್ರವಾಸಿ ಮಂದಿರ ನಿರ್ಮಾಣ ಮತ್ತು ವಿಸ್ತರಣೆ
+summary:
+  en: >-
+    Construction and expansion of the PWD Inspection / Travellers' Bungalow in Puttur town. PWD Minister Satish Jarkiholi announced a Rs 5 crore additional grant in February 2025, and MLA Ashok Kumar Rai laid the foundation stone for the Rs 6 crore Travellers' Bungalow building on 5 January 2026.
+category: governance
+location:
+  name: Puttur town
+  place_id: puttur-town
+  lat: 12.7632858
+  lng: 75.2018421
+status: in_progress
+budget_inr: 60000000
+budget_basis: news_report
+funding: state
+department: Public Works Department, Government of Karnataka
+mla_role: laid_foundation
+milestones:
+  - stage: announced
+    date: "2025-02-16"
+    note: PWD Minister Satish Jarkiholi announced a Rs 5 crore additional grant for building additional rooms in the Inspection Bungalow at Puttur.
+    basis: news_report
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+        publisher: The Hindu
+        title: Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion
+        published: "2025-02-17"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: work_started
+    date: "2026-01-05"
+    note: MLA Ashok Kumar Rai laid the foundation stone for the Rs 6 crore Travellers' Bungalow in Puttur.
+    basis: news_report
+    sources:
+      - url: https://newsbites.in/post/23208
+        publisher: NewsBites
+        title: "ಪುತ್ತೂರು: ಸುಸಜ್ಜಿತ ಪ್ರವಾಸಿ ಮಂದಿರ ನಿರ್ಮಾಣಕ್ಕೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಶಿಲಾನ್ಯಾಸ"
+        published: "2026-01-05"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+    publisher: The Hindu
+    title: Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion
+    published: "2025-02-17"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://newsbites.in/post/23208
+    publisher: NewsBites
+    title: "ಪುತ್ತೂರು: ಸುಸಜ್ಜಿತ ಪ್ರವಾಸಿ ಮಂದಿರ ನಿರ್ಮಾಣಕ್ಕೆ ಶಾಸಕ ಅಶೋಕ್ ರೈ ಶಿಲಾನ್ಯಾಸ"
+    published: "2026-01-05"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

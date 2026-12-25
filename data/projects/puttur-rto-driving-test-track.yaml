@@ -4,21 +4,39 @@ title:
   kn: ಮುಂಡೂರು ಸೆನ್ಸಾರ್ ಆಧಾರಿತ ಆರ್‌ಟಿಒ ಚಾಲನಾ ಪರೀಕ್ಷಾ ಪಥ
 summary:
   en: >-
-    An automated driving test track and training centre on 5.4 acres at Munduru, Puttur, with Rs 8 crore sanctioned, as confirmed by the MLA in March 2025. The project was moved from Alevoor (Udupi) because of land constraints; the MLA finalised the Munduru site.
+    An automated driving test track (ADTS) and training centre on 5.4 acres at Munduru, Puttur, with Rs 7.88 crore administrative approval granted by the Transport Department in February 2025 (executing agency: KSRTC Bengaluru). Tree-felling clearance was issued in May 2026 and the MLA laid the foundation stone on 12 July 2026 with a one-year completion target.
 category: transport
 location:
   name: Munduru, Puttur taluk
   place_id: munduru
-status: sanctioned
-budget_inr: 80000000
-budget_basis: mla_statement
-funding: unknown
-department: Transport Department (RTO)
-mla_role: sanctioned_via_mla
+status: in_progress
+budget_inr: 78800000
+budget_basis: news_report
+funding: state
+department: Transport Department (RTO) / KSRTC Bengaluru
+expected_completion: "2027-07"
+mla_role: laid_foundation
 milestones:
   - stage: sanctioned
+    date: "2025-02-21"
+    note: Transport Department issued administrative approval for the Rs 7.88 crore automated driving test track on 5.4 acres at Munduru, designating KSRTC Bengaluru as executing agency.
+    basis: news_report
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece
+        publisher: The Hindu
+        title: Government of Karnataka gives administrative approval for establishing automated driving test track in Puttur
+        published: "2025-03-05"
+        accessed: "2026-12-25"
+        kind: news
+      - url: https://english.varthabharati.in/karavali/karnataka-govt-gives-administrative-approval-for-constructing-automated-driving-test-track-in-puttur
+        publisher: Vartha Bharati
+        title: Karnataka govt gives administrative approval for constructing automated driving test track in Puttur
+        published: "2025-03-05"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: progress_update
     date: "2025-03-07"
-    note: Rs 8 crore sanctioned; site at Munduru finalised after the MLA assessed it.
+    note: MLA confirmed the Munduru site finalisation after the project was relocated from Alevoor (Udupi) due to land constraints.
     basis: mla_statement
     sources:
       - url: https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025
@@ -28,8 +46,42 @@ milestones:
         accessed: "2026-12-04"
         kind: news
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: "2026-12-04"
+  - stage: progress_update
+    date: "2026-05-10"
+    note: State government granted clearance under Section 8(3) of the Karnataka Preservation of Trees Act to fell 267 trees on 4 acres at Munduru, removing the land-clearance bottleneck.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms
+        publisher: The Times of India
+        title: "RTO track, Ambedkar school in Puttur taluk get govt nod: MLA Ashok Kumar Rai"
+        published: "2026-05-10T23:19:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: work_started
+    date: "2026-07-12"
+    note: MLA laid the foundation stone for the automated driving test track at Munduru (capacity 300-350 applicants/day; targeted for completion within one year).
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+        publisher: The Times of India
+        title: Puttur set for automated driving test track within a year
+        published: "2026-07-12T16:43:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
 sources:
+  - url: https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece
+    publisher: The Hindu
+    title: Government of Karnataka gives administrative approval for establishing automated driving test track in Puttur
+    published: "2025-03-05"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+    publisher: The Times of India
+    title: Puttur set for automated driving test track within a year
+    published: "2026-07-12T16:43:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
   - url: https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025
     publisher: News Karnataka
     title: "Puttur to Get Second Sensor-Based RTO Driving Test Track"
@@ -37,6 +89,6 @@ sources:
     accessed: "2026-12-04"
     kind: news
     link_status: ok
-    link_checked: 2026-12-04
-updated: "2026-12-04"
-verified_by: unreviewed
+    link_checked: "2026-12-04"
+updated: "2026-12-25"
+verified_by: AB

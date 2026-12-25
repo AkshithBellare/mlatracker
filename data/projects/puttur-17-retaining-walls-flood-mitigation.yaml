@@ -1,0 +1,40 @@
+slug: puttur-17-retaining-walls-flood-mitigation
+title:
+  en: Construction of 17 flood-mitigation retaining walls across Puttur constituency
+  kn: ಪುತ್ತೂರು ಕ್ಷೇತ್ರದಾದ್ಯಂತ ಪ್ರವಾಹ ತಡೆ 17 ತಡೆಗೋಡೆಗಳ ನಿರ್ಮಾಣ
+summary:
+  en: >-
+    In May 2025 MLA Ashok Kumar Rai announced Minor Irrigation Department sanction of Rs 8.5 crore for constructing 17 flood-mitigation retaining walls along flood-prone streams and rivers across Puttur Assembly constituency (including Olamogru, Ariyadka, Kedambadi, Kudippadi, Bettampady, Chikkamunnur, Kolthige, Nettanige Mudnuru, Perlampady, Vitla, Kabaka, Kepu, and Biliyuru).
+category: water
+location:
+  name: 17 stream and river sites across Puttur Assembly constituency
+  place_id: puttur-town
+  lat: 12.7632858
+  lng: 75.2018421
+status: sanctioned
+budget_inr: 85000000
+budget_basis: mla_statement
+funding: state
+department: Minor Irrigation Department, Government of Karnataka
+mla_role: announced
+milestones:
+  - stage: sanctioned
+    date: "2025-05-20"
+    note: MLA announced Rs 8.5 crore sanctioned by the Minor Irrigation Department for 17 flood-mitigation retaining walls across Puttur and Bantwal taluk villages in the constituency.
+    basis: mla_statement
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece
+        publisher: The Hindu
+        title: ₹8.5 crore sanctioned for construction of 17 retaining walls in Puttur Assembly segment
+        published: "2025-05-20"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece
+    publisher: The Hindu
+    title: ₹8.5 crore sanctioned for construction of 17 retaining walls in Puttur Assembly segment
+    published: "2025-05-20"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

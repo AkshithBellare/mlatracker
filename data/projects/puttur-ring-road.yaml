@@ -1,0 +1,38 @@
+slug: puttur-ring-road
+title:
+  en: Proposed Puttur ring road
+  kn: ಪ್ರಸ್ತಾವಿತ ಪುತ್ತೂರು ವರ್ತುಲ ರಸ್ತೆ (ರಿಂಗ್ ರೋಡ್)
+summary:
+  en: >-
+    During a February 2025 PWD review in Puttur with MLA Ashok Kumar Rai, PWD Minister Satish Jarkiholi agreed on the need for a ring road to ease town traffic congestion and instructed PWD officials to initiate land acquisition. No cost estimate or alignment order has been published yet.
+category: roads
+location:
+  name: Puttur town periphery
+  place_id: puttur-town
+  lat: 12.7632858
+  lng: 75.2018421
+status: proposed
+funding: state
+department: Public Works Department, Government of Karnataka
+mla_role: proposed
+milestones:
+  - stage: proposed
+    date: "2025-02-16"
+    note: PWD Minister Satish Jarkiholi reviewed town congestion with the MLA and directed PWD officials to begin land acquisition for a ring road in Puttur.
+    basis: news_report
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+        publisher: The Hindu
+        title: Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion
+        published: "2025-02-17"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+    publisher: The Hindu
+    title: Satish Jarkiholi instructs PWD to acquire land for building a ring road in Puttur to ease traffic congestion
+    published: "2025-02-17"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

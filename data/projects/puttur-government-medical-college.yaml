@@ -4,19 +4,20 @@ title:
   kn: ಪುತ್ತೂರು ಸರ್ಕಾರಿ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಮತ್ತು 300 ಹಾಸಿಗೆಯ ಆಸ್ಪತ್ರೆ
 summary:
   en: >-
-    Announced in the Karnataka Budget 2025-26. The MLA said the Finance Department approved a 300-bed hospital for the college on 27 November 2025, at an estimated Rs 1,000 crore. In November 2026 an RGUHS expert team inspected interim arrangements for a first batch of 50 students in the 2027 academic year.
+    Announced in the Karnataka Budget 2025-26 and approved by the State Cabinet in September 2026 at Sediyapu, Bannur (Rs 549.79 crore for the college alongside Rs 180 crore for the 300-bed teaching hospital). Bhoomi pooja for the 300-bed hospital took place on 25 September 2026, RGUHS granted in-principle affiliation for 50 MBBS seats on 11 December 2026, and tenders for college buildings were floated in December 2026.
 category: health
 location:
-  name: "Bannur, Puttur (proposed campus); interim facilities at Puttur taluk hospital"
-  place_id: puttur-town
+  name: "Sediyapu, Bannur, Puttur (campus); interim facilities at Puttur taluk hospital"
+  place_id: sediyapu
   lat: 12.7632858
   lng: 75.2018421
-status: sanctioned
-budget_inr: 10000000000
-budget_basis: mla_statement
+status: in_progress
+budget_inr: 7297900000
+budget_basis: news_report
 funding: state
 department: Medical Education Department, Government of Karnataka
-mla_role: announced
+expected_completion: "2028"
+mla_role: laid_foundation
 milestones:
   - stage: announced
     date: "2025-03-07"
@@ -31,7 +32,7 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20250307115513/https://www.deccanherald.com/india/karnataka/karnataka-budget-long-pending-demand-of-govt-medical-college-in-dakshina-kannada-realised-by-cm-3436784
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: "2026-12-04"
   - stage: sanctioned
     date: "2025-11-27"
     note: The MLA said the Finance Department approved construction of a 300-bed hospital through the Medical Education Department; DPR expected within 45 days.
@@ -45,7 +46,7 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20260517172714/https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: "2026-12-04"
       - url: https://daijiworld.com/news/newsDisplay?newsID=1299805
         publisher: Daijiworld
         title: Puttur Medical College gets official nod, MLA Ashok Rai offers prayers
@@ -54,7 +55,40 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20261204130513/https://daijiworld.com/news/newsDisplay?newsID=1299805
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: "2026-12-04"
+  - stage: progress_update
+    date: "2026-06-14"
+    note: State government appointed an RGUHS Nodal/Special Officer and constituted a committee to draft bylaws for the college at Bannur while preparing the college building DPR.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/bengaluru/bylaw-drafting-begins-for-puttur-govt-medical-college/articleshow/131720163.cms
+        publisher: The Times of India
+        title: Bylaw drafting begins for Puttur govt medical college
+        published: "2026-06-14T21:01:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: sanctioned
+    date: "2026-09-18"
+    note: State Cabinet at its Mangaluru meeting approved establishing the Government Medical College at Sediyapu, Bannur at Rs 549.79 crore alongside Rs 180 crore administrative approval for the 300-bed teaching hospital.
+    basis: news_report
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece
+        publisher: The Hindu
+        title: "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA"
+        published: "2026-10-22"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: work_started
+    date: "2026-09-25"
+    note: MLA performed bhoomi pooja for the Rs 180 crore 300-bed teaching hospital at Sediyapu, Bannur.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/mla-holds-bhoomi-pooja-for-300-bed-hospital-in-puttur/articleshow/134490190.cms
+        publisher: The Times of India
+        title: MLA Holds Bhoomi Pooja For 300-bed hospital in Puttur
+        published: "2026-09-25T22:52:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
   - stage: progress_update
     date: "2026-11-21"
     note: A three-member RGUHS expert committee inspected works and documents for admitting 50 students in the 2027 academic year; the MLA was present.
@@ -68,8 +102,48 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20261204130337/https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1336002
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: "2026-12-04"
+  - stage: progress_update
+    date: "2026-12-11"
+    note: RGUHS issued in-principle approval for affiliation of Puttur Medical College and Research Institute for an annual intake of 50 MBBS seats, subject to NMC permission.
+    basis: news_report
+    sources:
+      - url: https://www.mangaloretoday.com/main/Puttur-Medical-College-gets-RGUHS-in-principle-approval-for-50-MBBS-seats.html
+        publisher: Mangalore Today
+        title: Puttur Medical College gets RGUHS in-principle approval for 50 MBBS seats
+        published: "2026-12-16"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: tendered
+    date: "2026-12-12"
+    note: Review meeting reported Phase 1 work under way, tender floated for medical college buildings, and existing Puttur Taluk Hospital being upgraded to 220 beds for 2027 admissions.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/bengaluru/puttur-medical-college-mla-ashok-kumar-rai-says-cm-will-lay-foundation-stone-to-be-laid-within-25-days-300-bed-teaching-hospital-construction-on-agenda/articleshow/136684981.cms
+        publisher: The Times of India
+        title: "Puttur medical college: MLA Ashok Kumar Rai says CM will lay foundation stone to be laid within 25 days; 300-bed teaching hospital construction on agenda"
+        published: "2026-12-12T21:53:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
 sources:
+  - url: https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece
+    publisher: The Hindu
+    title: "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA"
+    published: "2026-10-22"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://timesofindia.indiatimes.com/city/bengaluru/puttur-medical-college-mla-ashok-kumar-rai-says-cm-will-lay-foundation-stone-to-be-laid-within-25-days-300-bed-teaching-hospital-construction-on-agenda/articleshow/136684981.cms
+    publisher: The Times of India
+    title: "Puttur medical college: MLA Ashok Kumar Rai says CM will lay foundation stone to be laid within 25 days; 300-bed teaching hospital construction on agenda"
+    published: "2026-12-12T21:53:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://www.mangaloretoday.com/main/Puttur-Medical-College-gets-RGUHS-in-principle-approval-for-50-MBBS-seats.html
+    publisher: Mangalore Today
+    title: Puttur Medical College gets RGUHS in-principle approval for 50 MBBS seats
+    published: "2026-12-16"
+    accessed: "2026-12-25"
+    kind: news
   - url: https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188
     publisher: Deccan Herald
     title: Finance department approves 300-bed govt hospital in Puttur, says local MLA Ashok Kumar Rai
@@ -78,6 +152,6 @@ sources:
     kind: news
     archived_url: https://web.archive.org/web/20260517172714/https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188
     link_status: ok
-    link_checked: 2026-12-04
-updated: "2026-12-04"
-verified_by: unreviewed
+    link_checked: "2026-12-04"
+updated: "2026-12-25"
+verified_by: AB

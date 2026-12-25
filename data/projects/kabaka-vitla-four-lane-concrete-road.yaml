@@ -1,0 +1,73 @@
+slug: kabaka-vitla-four-lane-concrete-road
+title:
+  en: Kabaka-Vitla (Kabaka to Alikemajalu) four-lane concrete road
+  kn: ಕಬಕ-ವಿಟ್ಲ (ಕಬಕದಿಂದ ಅಳಿಕೆಮಜಲು) ಚತುಷ್ಪಥ ಕಾಂಕ್ರೀಟ್ ರಸ್ತೆ
+summary:
+  en: >-
+    Four-lane concrete road upgrade along the Kabaka-Vitla corridor. In January 2026 the MLA stated the State government sanctioned Rs 10 crore for the stretch (with Rs 15 crore more planned for 7.5 km), reiterated in June 2026 as Rs 10 crore earmarked for Kabaka Junction to Alikemajalu within a Rs 25 crore PWD package.
+category: roads
+location:
+  name: Kabaka to Alikemajalu / Vitla
+  place_id: kabaka
+status: sanctioned
+budget_inr: 100000000
+budget_basis: mla_statement
+funding: state
+department: Public Works Department, Government of Karnataka
+mla_role: announced
+milestones:
+  - stage: sanctioned
+    date: "2026-01-12"
+    note: MLA announced at a constituency press conference that Rs 10 crore was sanctioned for a four-lane concrete road from Kabaka to Vitla, with an additional Rs 15 crore planned for 7.5 km.
+    basis: mla_statement
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+        publisher: The Times of India
+        title: Puttur MLA boasts of getting Rs 2K cr for his constituency
+        published: "2026-01-12T22:24:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+      - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
+        publisher: News Karnataka
+        title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
+        published: "2026-01-13T15:40:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+      - url: https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1
+        publisher: Vijayavani
+        title: ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet
+        published: "2026-01-12T14:06:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: progress_update
+    date: "2026-06-14"
+    note: Reconfirmed as Rs 10 crore earmarked for Kabaka Junction to Alikemajalu four-laning within a Rs 25 crore four-town PWD road package.
+    basis: news_report
+    sources:
+      - url: https://vidyamaana.com/?p=23317
+        publisher: Vidyamaana
+        title: "ಪುತ್ತೂರು: ಮುಕ್ವೆಯಿಂದ ಪುರುಷರಕಟ್ಟೆಯವರೆಗೆ ಚತುಷ್ಪಥ ರಸ್ತೆ ನಿರ್ಮಾಣ ಸೇರಿದಂತೆ ನಾಲ್ಕು ಕೇಂದ್ರಗಳ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿಗೆ ₹25 ಕೋಟಿ ಅನುದಾನ..!"
+        published: "2026-06-14"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+    publisher: The Times of India
+    title: Puttur MLA boasts of getting Rs 2K cr for his constituency
+    published: "2026-01-12T22:24:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
+    publisher: News Karnataka
+    title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
+    published: "2026-01-13T15:40:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1
+    publisher: Vijayavani
+    title: ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet
+    published: "2026-01-12T14:06:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

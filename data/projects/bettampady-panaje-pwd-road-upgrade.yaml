@@ -1,0 +1,50 @@
+slug: bettampady-panaje-pwd-road-upgrade
+title:
+  en: Bettampady-Panaje PWD road upgrade
+  kn: ಬೆಟ್ಟಂಪಾಡಿ-ಪಾಣಾಜೆ ಲೋಕೋಪಯೋಗಿ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿ
+summary:
+  en: >-
+    State PWD road upgrade between Bettampady and Panaje in Puttur taluk. At a January 2026 press conference the MLA reported that the State government had sanctioned Rs 6 crore for this road stretch.
+category: roads
+location:
+  name: Bettampady to Panaje, Puttur taluk
+  place_id: bettampady
+status: sanctioned
+budget_inr: 60000000
+budget_basis: mla_statement
+funding: state
+department: Public Works Department, Government of Karnataka
+mla_role: announced
+milestones:
+  - stage: sanctioned
+    date: "2026-01-12"
+    note: MLA announced Rs 6 crore sanctioned by the State government for upgrading the PWD road connecting Bettampady and Panaje.
+    basis: mla_statement
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+        publisher: The Times of India
+        title: Puttur MLA boasts of getting Rs 2K cr for his constituency
+        published: "2026-01-12T22:24:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+      - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
+        publisher: News Karnataka
+        title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
+        published: "2026-01-13T15:40:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+    publisher: The Times of India
+    title: Puttur MLA boasts of getting Rs 2K cr for his constituency
+    published: "2026-01-12T22:24:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
+    publisher: News Karnataka
+    title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
+    published: "2026-01-13T15:40:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

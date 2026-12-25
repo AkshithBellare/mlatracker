@@ -1,0 +1,55 @@
+slug: mundoor-taluk-stadium
+title:
+  en: Puttur taluk stadium and sports complex at Mundoor (15 acres)
+  kn: ಮುಂಡೂರಿನಲ್ಲಿ ಪುತ್ತೂರು ತಾಲೂಕು ಕ್ರೀಡಾಂಗಣ ಮತ್ತು ಕ್ರೀಡಾ ಸಂಕೀರ್ಣ
+summary:
+  en: >-
+    A 15-acre taluk stadium and sports complex at Mundoor (bordering Narimogaru and Kemminje) planned with a main arena, swimming pool, basketball court, and walking track. Youth Empowerment and Sports Department sanctioned Rs 9.5 crore in September 2025 with Phase 1 tree clearing completed and first-phase funds released for ground levelling and boundary wall construction.
+category: culture
+location:
+  name: Mundoor (bordering Narimogaru and Kemminje), Puttur taluk
+  place_id: munduru
+status: in_progress
+budget_inr: 95000000
+budget_basis: mla_statement
+funding: state
+department: Youth Empowerment and Sports Department, Government of Karnataka
+mla_role: sanctioned_via_mla
+milestones:
+  - stage: sanctioned
+    date: "2025-09-25"
+    note: Youth Empowerment and Sports Department sanctioned Rs 9.5 crore for the 15-acre taluk stadium; Phase 1 tree clearing completed and first-phase funds released for ground levelling and boundary wall.
+    basis: mla_statement
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/govt-sanctions-rs-9-5-crore-for-a-taluk-stadium-in-puttur/articleshow/124127730.cms
+        publisher: The Times of India
+        title: Govt sanctions Rs 9.5 crore for a taluk stadium in Puttur
+        published: "2025-09-25T22:57:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: progress_update
+    date: "2026-07-12"
+    note: Speaking at the nearby Mundoor RTO track foundation ceremony, MLA stated the formal foundation stone for the 15.5-acre sports ground would be laid shortly.
+    basis: mla_statement
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+        publisher: The Times of India
+        title: Puttur set for automated driving test track within a year
+        published: "2026-07-12T16:43:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/govt-sanctions-rs-9-5-crore-for-a-taluk-stadium-in-puttur/articleshow/124127730.cms
+    publisher: The Times of India
+    title: Govt sanctions Rs 9.5 crore for a taluk stadium in Puttur
+    published: "2025-09-25T22:57:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+    publisher: The Times of India
+    title: Puttur set for automated driving test track within a year
+    published: "2026-07-12T16:43:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB
