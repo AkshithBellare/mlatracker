@@ -1,0 +1,38 @@
+slug: keyyur-derla-vented-dam
+title:
+  en: Derla vented dam at Keyyur village
+  kn: ಕೆಯ್ಯೂರು ಗ್ರಾಮದ ದೇರ್ಲ ಕಿಂಡಿ ಅಣೆಕಟ್ಟು (ವೆಂಟೆಡ್ ಡ್ಯಾಮ್)
+summary:
+  en: >-
+    A Rs 1.3 crore vented dam at Derla in Keyyur village, Puttur taluk. MLA Ashok Kumar Rai laid the foundation stone for the construction work on 24 December 2026.
+category: water
+location:
+  name: Derla, Keyyur village, Puttur taluk
+  place_id: keyyur
+status: in_progress
+budget_inr: 13000000
+budget_basis: news_report
+funding: state
+department: Minor Irrigation Department, Government of Karnataka
+mla_role: laid_foundation
+milestones:
+  - stage: work_started
+    date: "2026-12-24"
+    note: MLA laid the foundation stone for the Rs 1.3 crore Derla vented dam construction work in Keyyur village.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms
+        publisher: The Times of India
+        title: Puttur MLA promises to upgrade Mundur school to KPS
+        published: "2026-12-24T19:39:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms
+    publisher: The Times of India
+    title: Puttur MLA promises to upgrade Mundur school to KPS
+    published: "2026-12-24T19:39:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

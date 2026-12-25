@@ -1,0 +1,38 @@
+slug: puttur-santhwana-centre-renovation
+title:
+  en: Renovation of Puttur Santhwana Centre building (Akshara Karavali Sadan)
+  kn: ಪುತ್ತೂರು ಸಾಂತ್ವನ ಕೇಂದ್ರ ಕಟ್ಟಡ (ಅಕ್ಷರ ಕರಾವಳಿ ಸದನ) ನವೀಕರಣ
+summary:
+  en: >-
+    Renovation of the deteriorated Akshara Karavali Sadan building next to the Puttur MLA Office housing the Women and Child Development Department's Santhwana counselling centre. Work began in February 2025 using Puttur City Municipal Council funds on instructions from MLA Ashok Kumar Rai.
+category: governance
+location:
+  name: Next to Puttur MLA Office, Puttur town
+  place_id: puttur-town
+  lat: 12.7632858
+  lng: 75.2018421
+status: in_progress
+funding: state
+department: Puttur City Municipal Council / Women and Child Development Department
+mla_role: other
+milestones:
+  - stage: work_started
+    date: "2025-02-10"
+    note: Renovation of the Santhwana counselling centre building (Akshara Karavali Sadan) commenced using Puttur CMC funds on the MLA's instructions.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/mla-ashok-kumar-rai-initiates-renovation-of-karnatakas-puttur-santhwanakendrabuilding/articleshow/118140733.cms
+        publisher: The Times of India
+        title: MLA Ashok Kumar Rai initiates renovation of Karnataka's Puttur Santhwana kendra building
+        published: "2025-02-11T14:01:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/mla-ashok-kumar-rai-initiates-renovation-of-karnatakas-puttur-santhwanakendrabuilding/articleshow/118140733.cms
+    publisher: The Times of India
+    title: MLA Ashok Kumar Rai initiates renovation of Karnataka's Puttur Santhwana kendra building
+    published: "2025-02-11T14:01:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

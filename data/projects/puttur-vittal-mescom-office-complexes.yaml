@@ -1,0 +1,40 @@
+slug: puttur-vittal-mescom-office-complexes
+title:
+  en: MESCOM City Sub-Division office complex (Puttur) and Vittal MESCOM office
+  kn: ಪುತ್ತೂರು ಮೆಸ್ಕಾಂ ನಗರ ಉಪವಿಭಾಗ ಕಚೇರಿ ಸಂಕೀರ್ಣ ಮತ್ತು ವಿಟ್ಲ ಮೆಸ್ಕಾಂ ಕಚೇರಿ
+summary:
+  en: >-
+    Combined Rs 7 crore MESCOM office infrastructure across Puttur and Vittal (Rs 3.5 crore each). On 30 November 2026 MLA Ashok Kumar Rai laid the foundation stone for MESCOM's Rs 3.5 crore city sub-division office complex in Puttur (housing the sub-division office, rural branch, and 24/7 customer service) and announced an additional Rs 3.5 crore MESCOM office for Vittal.
+category: power
+location:
+  name: Puttur town and Vittal
+  place_id: puttur-town
+  lat: 12.7632858
+  lng: 75.2018421
+status: in_progress
+budget_inr: 70000000
+budget_basis: news_report
+funding: state
+department: Mangalore Electricity Supply Company (MESCOM), Energy Department
+mla_role: laid_foundation
+milestones:
+  - stage: work_started
+    date: "2026-11-30"
+    note: MLA laid foundation stone for MESCOM's Rs 3.5 crore city sub-division office complex in Puttur and announced an additional Rs 3.5 crore MESCOM office for Vittal.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms
+        publisher: The Times of India
+        title: "Puttur: Foundation laid for Rs 3.5 crore Mescom city sub-division office complex; Rs 80 crore plan for underground power cables submitted to govt"
+        published: "2026-11-30T22:50:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms
+    publisher: The Times of India
+    title: "Puttur: Foundation laid for Rs 3.5 crore Mescom city sub-division office complex; Rs 80 crore plan for underground power cables submitted to govt"
+    published: "2026-11-30T22:50:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

@@ -1,0 +1,49 @@
+slug: manila-siriya-river-bridge
+title:
+  en: Bridge across Siriya River at Kamajalu-Poovandka, Manila
+  kn: ಮನಿಲದ ಕಮಜಾಲು-ಪೂವಂಡ್ಕದಲ್ಲಿ ಸಿರಿಯಾ ನದಿಗೆ ಸೇತುವೆ
+summary:
+  en: >-
+    An 80m x 10m interstate bridge across the Siriya River linking Kamajalu-Poovandka in Manila (Puttur Assembly constituency) with Perla in Kasaragod, Kerala, shortening a 28 km detour. PWD Minister Satish Jarkiholi inspected the site with the MLA in March 2026 and approved a Rs 20 crore grant on 29 April 2026, with a Rs 6 crore proposal submitted for approach roads.
+category: roads
+location:
+  name: Kamajalu-Poovandka, Manila (Karnataka-Kerala border)
+  place_id: manila
+status: sanctioned
+budget_inr: 200000000
+budget_basis: news_report
+funding: state
+department: Public Works Department, Government of Karnataka
+mla_role: sanctioned_via_mla
+milestones:
+  - stage: other
+    date: "2026-03-28"
+    note: MLA brought PWD Minister Satish Jarkiholi to Manila to inspect the proposed 80m x 10m Siriya River bridge site; minister directed officials to survey and submit a report.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms
+        publisher: The Times of India
+        title: PWD sanctions Rs 20 crore for bridge linking two states
+        published: "2026-04-30T23:41:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+  - stage: sanctioned
+    date: "2026-04-29"
+    note: PWD Minister approved a Rs 20 crore grant for constructing the Siriya River bridge; Rs 6 crore proposal submitted separately for approach roads.
+    basis: news_report
+    sources:
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms
+        publisher: The Times of India
+        title: PWD sanctions Rs 20 crore for bridge linking two states
+        published: "2026-04-30T23:41:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+sources:
+  - url: https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms
+    publisher: The Times of India
+    title: PWD sanctions Rs 20 crore for bridge linking two states
+    published: "2026-04-30T23:41:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

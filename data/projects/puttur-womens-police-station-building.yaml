@@ -4,11 +4,11 @@ title:
   kn: ಪುತ್ತೂರು ಮಹಿಳಾ ಪೊಲೀಸ್ ಠಾಣೆಗೆ ಹೊಸ ಕಟ್ಟಡ
 summary:
   en: >-
-    Home Minister G Parameshwara announced Rs 1 crore for a new women's police station building in Puttur on 30 November 2024, noting that the MLA had informed him that nine cents of land had been identified.
+    Home Minister G Parameshwara announced Rs 1 crore for a new women's police station building in Puttur on 30 November 2024. In January 2026 the MLA said the station requires 25-30 cents of land, so a larger plot is being allotted at Kombettu while the earlier 9-cent site will be used for another government purpose.
 category: governance
 location:
-  name: Puttur town
-  place_id: puttur-town
+  name: Kombettu, Puttur town
+  place_id: kombettu
 status: announced
 budget_inr: 10000000
 budget_basis: news_report
@@ -29,7 +29,18 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20250527164004/https://www.deccanherald.com/india/karnataka/karnataka-home-minister-parameshwara-announces-1-crore-funds-for-new-womens-police-station-building-in-puttur-3298436
         link_status: ok
-        link_checked: 2026-12-04
+        link_checked: "2026-12-04"
+  - stage: progress_update
+    date: "2026-01-12"
+    note: MLA stated the building requires 25-30 cents of land, so a larger site is being allotted in Kombettu instead of the earlier 9-cent plot.
+    basis: mla_statement
+    sources:
+      - url: https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1
+        publisher: Vijayavani
+        title: ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet
+        published: "2026-01-12T14:06:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
 sources:
   - url: https://www.deccanherald.com/india/karnataka/karnataka-home-minister-parameshwara-announces-1-crore-funds-for-new-womens-police-station-building-in-puttur-3298436
     publisher: Deccan Herald
@@ -39,6 +50,12 @@ sources:
     kind: news
     archived_url: https://web.archive.org/web/20250527164004/https://www.deccanherald.com/india/karnataka/karnataka-home-minister-parameshwara-announces-1-crore-funds-for-new-womens-police-station-building-in-puttur-3298436
     link_status: ok
-    link_checked: 2026-12-04
-updated: "2026-12-04"
-verified_by: unreviewed
+    link_checked: "2026-12-04"
+  - url: https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1
+    publisher: Vijayavani
+    title: ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet
+    published: "2026-01-12T14:06:00+05:30"
+    accessed: "2026-12-25"
+    kind: news
+updated: "2026-12-25"
+verified_by: AB

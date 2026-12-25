@@ -1,2 +1,24 @@
 # Public corrections log. Append only. Newest last.
-corrections: []
+corrections:
+  - date: "2026-12-25"
+    item_ref: projects/kadaba-ayush-hospital
+    what_changed: >-
+      Corrected the proposed 30-bed Ayush hospital site from Kadaba (place_id: kadaba) to Kabaka (place_id: kabaka, 2 km from Puttur town). Kept the existing slug kadaba-ayush-hospital so previously published links do not break.
+    reason: >-
+      Corroborating reports in The Hindu (5 December 2024) and The Times of India (7 December 2024) confirm the 1.27 acres of government land earmarked by the MLA is in Kabaka, Puttur taluk; Kadaba was cited only as a neighbouring taluk without an Ayush hospital.
+    reported_by: editor
+    sources:
+      - url: https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece
+        publisher: The Hindu
+        title: MLA urges government to sanction Ayush hospital for Puttur
+        published: "2024-12-05"
+        accessed: "2026-12-25"
+        kind: news
+      - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms
+        publisher: The Times of India
+        title: Puttur MLA Ashok Kumar Rai seeks Ayush Hospital approval, pitches for driving test track
+        published: "2024-12-07T13:14:00+05:30"
+        accessed: "2026-12-25"
+        kind: news
+    updated: "2026-12-25"
+    verified_by: AB
