@@ -2,7 +2,7 @@
   "next_public_appearance": null,
   "schema_version": 1,
   "version": "1.0.0",
-  "generated_at": "2026-12-24T03:02:19+05:30",
+  "generated_at": "2026-12-25T10:07:57+05:30",
   "last_updated": {
     "news": "2026-12-18T11:14:55+05:30",
     "projects": "2026-12-04",
@@ -26,8 +26,8 @@
       "unclear": 2
     },
     "sources_total": 48,
-    "days_in_office": 1314,
-    "days_left_in_term": 512,
+    "days_in_office": 1315,
+    "days_left_in_term": 511,
     "funds_sanctioned_inr": null,
     "funds_sanctioned_basis": null,
     "funds_categories": 0,
