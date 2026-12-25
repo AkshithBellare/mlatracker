@@ -33,12 +33,14 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - name: Collect updates
-        run: pnpm fetch:news
-      - run: pnpm extract:candidates
+        run: pnpm fetch:news ${{ inputs.dry_run && '--dry-run' || '' }}
+      - run: pnpm extract:candidates ${{ inputs.dry_run && '--dry-run' || '' }}
         continue-on-error: true
         env:
           EXTRACTION_MODEL: ${{ vars.EXTRACTION_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       - run: pnpm validate && pnpm guard:automated && pnpm build:api --dry-run
       - name: List new unverified candidates
         run: pnpm --silent review:summary --new --out="$RUNNER_TEMP/candidates.md"
@@ -51,7 +53,7 @@ jobs:
           if [ -s "$RUNNER_TEMP/candidates.md" ]; then
             gh issue create --title "Unverified news candidates $(date -u +%F)" --body-file "$RUNNER_TEMP/candidates.md"
           fi
-      - run: pnpm archive:sources
+      - run: pnpm archive:sources ${{ inputs.dry_run && '--dry-run' || '' }}
         continue-on-error: true
       - run: pnpm validate && pnpm guard:automated
       - name: Publish archive links

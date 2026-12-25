@@ -32,24 +32,40 @@ type NewsItemT = ReturnType<typeof NewsItem.parse>;
 /** Items matching this are never published automatically (see scripts/guard-automated.ts). */
 export const ALLEGATION = /alleg|accus|corrupt|extort|scam|ಆರೋಪ|ಭ್ರಷ್ಟಾಚಾರ/i;
 
-export interface RawItem { title: string; link: string; pubDate?: string; source?: string; sourceUrl?: string; description?: string; via: 'google_news' | 'publisher_rss' | 'publisher_sitemap' | 'publisher_api'; lang: 'en' | 'kn' }
+export interface RawItem { title: string; link: string; pubDate?: string; source?: string; sourceUrl?: string; description?: string; via: 'google_news' | 'publisher_rss' | 'publisher_sitemap' | 'publisher_api'; lang: 'en' | 'kn'; slugTitle?: boolean }
 
 const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_', textNodeName: '#text' });
 const text = (v: unknown): string => (typeof v === 'string' ? v : v && typeof v === 'object' && '#text' in (v as object) ? String((v as Record<string, unknown>)['#text']) : v == null ? '' : String(v));
 
 export function parseRss(xml: string, via: RawItem['via'], lang: RawItem['lang']): RawItem[] {
   const doc = parser.parse(xml);
-  const items = doc?.rss?.channel?.item ?? [];
-  return (Array.isArray(items) ? items : [items]).map((it: Record<string, unknown>) => ({
-    title: text(it.title),
-    link: text(it.link),
-    pubDate: text(it.pubDate) || undefined,
-    source: text(it.source) || undefined,
-    sourceUrl: (it.source as Record<string, string> | undefined)?.['@_url'],
-    description: text(it.description) || undefined,
-    via,
-    lang,
-  }));
+  const rssItems = doc?.rss?.channel?.item;
+  if (rssItems) {
+    return (Array.isArray(rssItems) ? rssItems : [rssItems]).map((it: Record<string, unknown>) => ({
+      title: text(it.title),
+      link: text(it.link),
+      pubDate: text(it.pubDate) || undefined,
+      source: text(it.source) || undefined,
+      sourceUrl: (it.source as Record<string, string> | undefined)?.['@_url'],
+      description: text(it.description) || undefined,
+      via,
+      lang,
+    }));
+  }
+  const atomEntries = doc?.feed?.entry ?? [];
+  return (Array.isArray(atomEntries) ? atomEntries : [atomEntries]).map((it: Record<string, unknown>) => {
+    const links = Array.isArray(it.link) ? it.link : it.link ? [it.link] : [];
+    const alt = links.find((l: Record<string, unknown>) => l?.['@_rel'] === 'alternate') ?? links[0];
+    const href = typeof alt === 'string' ? alt : (alt as Record<string, string> | undefined)?.['@_href'] ?? '';
+    return {
+      title: text(it.title),
+      link: href,
+      pubDate: text(it.published) || text(it.updated) || undefined,
+      description: text(it.summary) || text(it.content) || undefined,
+      via,
+      lang,
+    };
+  });
 }
 
 const WordPressPost = z.object({
@@ -71,11 +87,15 @@ export function parseWordPressPosts(json: string, lang: RawItem['lang']): RawIte
 
 /** Title from a URL slug, for sitemaps without <news:title>: ".../puttur-mla-ashok-rai-visits-x/123" → "puttur mla ashok rai visits x". */
 export function titleFromSlug(u: string): string {
-  const parts = new URL(u).pathname.split('/').filter((p) => /[a-z]-[a-z]/i.test(p));
-  return (parts.at(-1) ?? '').replace(/-\d+$/, '').replace(/-/g, ' ').trim();
+  try {
+    const parts = new URL(u).pathname.split('/').filter((p) => /[a-z]-[a-z]/i.test(p));
+    return decodeURIComponent(parts.at(-1) ?? '').replace(/-\d+$/, '').replace(/-/g, ' ').trim();
+  } catch {
+    return '';
+  }
 }
 
-/** Google-News-format (or plain) sitemap → items newer than maxAgeDays. */
+/** Google-News-format or plain <lastmod> sitemap → items newer than maxAgeDays. */
 export function parseSitemap(xml: string, publisher: string, lang: RawItem['lang'], maxAgeDays: number, now = Date.now()): RawItem[] {
   const doc = parser.parse(xml);
   const urls = doc?.urlset?.url ?? [];
@@ -83,11 +103,13 @@ export function parseSitemap(xml: string, publisher: string, lang: RawItem['lang
   for (const u of Array.isArray(urls) ? urls : [urls]) {
     const loc = text(u.loc);
     const news = u['news:news'] ?? {};
-    const date = text(news['news:publication_date']);
+    const date = text(news['news:publication_date']) || text(u.lastmod);
     if (!loc || !date) continue;
-    if (now - new Date(date).getTime() > maxAgeDays * 86_400_000) continue;
-    const title = text(news['news:title']);
-    if (title) out.push({ title, link: loc, pubDate: date, source: publisher, via: 'publisher_sitemap', lang });
+    const ts = Date.parse(date);
+    if (!Number.isFinite(ts) || now - ts > maxAgeDays * 86_400_000) continue;
+    const newsTitle = text(news['news:title']);
+    const title = newsTitle || titleFromSlug(loc);
+    if (title) out.push({ title, link: loc, pubDate: date, source: publisher, via: 'publisher_sitemap', lang, slugTitle: !newsTitle });
   }
   return out;
 }
@@ -106,12 +128,12 @@ export function publisherFor(host: string, cfg: ReturnType<typeof SourcesConfig.
   return cfg.publishers.find((p) => p.domains.some((d) => h === d || h.endsWith(`.${d}`)));
 }
 
-export interface Routed { published: NewsItemT[]; review: Array<{ item: NewsItemT; why: string }>; dropped: number; duplicates: number }
+export interface Routed { published: NewsItemT[]; review: Array<{ item: NewsItemT; why: string }>; dropped: number; duplicates: number; slugTitledIds: Set<string> }
 
 /** Pure core: raw RSS items → scored, deduped, routed. Exported for tests. */
 export function routeItems(raw: RawItem[], existing: Dedupable[], cfgs: { q: ReturnType<typeof NewsQueries.parse>; s: ReturnType<typeof SourcesConfig.parse>; t: ReturnType<typeof TopicsConfig.parse> }, fetched: string): Routed {
   const seen = [...existing];
-  const out: Routed = { published: [], review: [], dropped: 0, duplicates: 0 };
+  const out: Routed = { published: [], review: [], dropped: 0, duplicates: 0, slugTitledIds: new Set() };
   for (const r of raw) {
     if (!r.title || !URL.canParse(r.link) || !r.link.startsWith('https://') || (r.sourceUrl && !URL.canParse(r.sourceUrl))) continue;
     const publisherHost = r.sourceUrl ? new URL(r.sourceUrl).host : new URL(r.link).host;
@@ -141,6 +163,7 @@ export function routeItems(raw: RawItem[], existing: Dedupable[], cfgs: { q: Ret
       confidence: s.confidence, via: r.via,
     });
     seen.push(candidate);
+    if (r.slugTitle) out.slugTitledIds.add(item.id);
     if (!requiresReview && s.confidence >= cfgs.q.thresholds.publish) out.published.push(item);
     else out.review.push({ item, why: requiresReview ? 'Check the editorial evidence rule for suspected allegations.' : s.reasons.join('; ') });
   }
@@ -170,13 +193,15 @@ export function projectCandidates(items: NewsItemT[], projects: KnownProject[], 
   return out;
 }
 
-async function fetchAll(q: ReturnType<typeof NewsQueries.parse>, s: ReturnType<typeof SourcesConfig.parse>): Promise<{ raw: RawItem[]; failed: number }> {
+async function fetchAll(q: ReturnType<typeof NewsQueries.parse>, s: ReturnType<typeof SourcesConfig.parse>): Promise<{ raw: RawItem[]; failed: number; totalFeeds: number; failedHosts: string[] }> {
   const raw: RawItem[] = [];
   let failed = 0;
+  const failedHosts = new Set<string>();
   const urls: Array<[string, RawItem['via'], RawItem['lang'], string?]> = [];
   if (q.google_news_rss) for (const { q: query, langs } of q.queries) {
     for (const lang of langs) {
-      const hl = lang === 'kn' ? 'hl=kn&gl=IN&ceid=IN:kn' : 'hl=en-IN&gl=IN&ceid=IN:en';
+      // Google News returns 0 items for ceid=IN:kn; ceid=IN:en with hl=kn works for Kannada queries.
+      const hl = lang === 'kn' ? 'hl=kn&gl=IN&ceid=IN:en' : 'hl=en-IN&gl=IN&ceid=IN:en';
       urls.push([`https://news.google.com/rss/search?q=${encodeURIComponent(query)}&${hl}`, 'google_news', lang]);
     }
   }
@@ -197,10 +222,11 @@ async function fetchAll(q: ReturnType<typeof NewsQueries.parse>, s: ReturnType<t
       else raw.push(...parseRss(body, via, lang));
     } catch (e) {
       failed++;
+      try { failedHosts.add(new URL(u).host); } catch { /* ignore */ }
       info(`feed failed ${u}: ${(e as Error).message}`);
     }
   }
-  return { raw, failed };
+  return { raw, failed, totalFeeds: urls.length, failedHosts: [...failedHosts] };
 }
 
 export async function main() {
@@ -215,20 +241,43 @@ export async function main() {
   }
   const t = TopicsConfig.parse(readYaml(join(DATA, 'config', 'topics.yaml')));
   const fixture = args.values.get('fixture');
-  const { raw, failed } = fixture ? { raw: parseRss(readFileSync(fixture, 'utf8'), 'google_news', 'en'), failed: 0 } : await fetchAll(q, s);
+  const { raw, failed, totalFeeds, failedHosts } = fixture
+    ? { raw: parseRss(readFileSync(fixture, 'utf8'), 'google_news', 'en'), failed: 0, totalFeeds: 1, failedHosts: [] }
+    : await fetchAll(q, s);
   const existing = loadExistingNews();
   const routed = routeItems(raw, existing, { q, s, t }, nowIst());
 
-  // Feed descriptions are used for classification. Publish only article metadata as excerpts.
-  if (!fixture) for (const item of routed.published) {
-    if (item.via === 'google_news' || !publisherFor(new URL(item.url).host, s)) continue;
-    try {
-      const response = await politeFetch(item.url);
-      if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) continue;
-      const $ = loadHtml(await response.text());
-      const excerpt = excerptFrom($('meta[name="description"]').first().attr('content'));
-      if (excerpt && !ALLEGATION.test(excerpt)) item.excerpt = excerpt;
-    } catch (error) { info(`Metadata unavailable for ${item.url}: ${String(error)}`); }
+  // Feed descriptions are used for classification. Publish only article metadata as excerpts
+  // (and upgrade slug-derived titles from plain sitemaps using og:title / <title>).
+  if (!fixture) {
+    const keepPublished: NewsItemT[] = [];
+    for (const item of routed.published) {
+      if (item.via !== 'google_news' && publisherFor(new URL(item.url).host, s)) {
+        try {
+          const response = await politeFetch(item.url);
+          if (response.ok && response.headers.get('content-type')?.includes('text/html')) {
+            const $ = loadHtml(await response.text());
+            if (routed.slugTitledIds.has(item.id)) {
+              const metaTitle = $('meta[property="og:title"]').first().attr('content') || $('title').first().text();
+              const clean = stripPublisherSuffix(metaTitle.replace(/\s+/g, ' ').trim(), item.publisher);
+              if (clean) {
+                item.title = clean;
+                item.lang = hasKannada(clean) ? 'kn' : 'en';
+                item.sources[0].title = clean;
+              }
+            }
+            const excerpt = excerptFrom($('meta[name="description"]').first().attr('content'));
+            if (excerpt && !ALLEGATION.test(excerpt)) item.excerpt = excerpt;
+          }
+        } catch (error) { info(`Metadata unavailable for ${item.url}: ${String(error)}`); }
+      }
+      if (ALLEGATION.test(`${item.title} ${item.excerpt ?? ''}`)) {
+        routed.review.push({ item, why: 'Check the editorial evidence rule for suspected allegations.' });
+      } else {
+        keepPublished.push(item);
+      }
+    }
+    routed.published = keepPublished;
   }
   // append-only monthly files
   const byMonth = new Map<string, NewsItemT[]>();
@@ -253,7 +302,7 @@ export async function main() {
   const projCands = projectCandidates(routed.published, loadProjects(), today(), 'fetch-news');
   const addedProjects = appendReview('projects', projCands, args.dryRun);
 
-  logRun('fetch-news', { dry_run: args.dryRun, fetched: raw.length, feeds_failed: failed, published: routed.published.length, review: addedReview, dropped: routed.dropped, duplicates: routed.duplicates, project_candidates: addedProjects });
+  logRun('fetch-news', { dry_run: args.dryRun, feeds_total: totalFeeds, fetched: raw.length, feeds_failed: failed, failed_hosts: failedHosts, published: routed.published.length, review: addedReview, dropped: routed.dropped, duplicates: routed.duplicates, project_candidates: addedProjects });
   if (!fixture && raw.length === 0 && failed > 0) process.exit(1);
 }
 

@@ -34,7 +34,6 @@ Enable Pages with **GitHub Actions** as its source, and enable Issues. The workf
 | news-daily | Matching news at or above the publish threshold in data/config/news-queries.yaml, and archive links | News that needs a check, and possible projects |
 | assembly-weekly (daily in session months) | The list of Assembly documents already seen | New documents, or one open manual checklist while the KLA site blocks the collector |
 | links-weekly | Link status of cited sources | Dead links |
-| facebook-daily | Post links | Nothing |
 
 Before each news, Assembly or links push, pnpm validate and pnpm guard:automated must pass. The guard stands in for the earlier human review. It rejects any change to a project, promise, event, fact or Assembly record other than archive and link metadata, any edit to or removal of published news, and any new news item that scores below the threshold or contains allegation wording. Unverified candidates are kept in review/, which the API never reads. Nobody reads a news headline before it appears, so correct or remove a wrong match by editing data/news/ on main.
 

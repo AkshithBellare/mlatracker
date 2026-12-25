@@ -13,6 +13,7 @@ import { logRun, info } from './lib/log.ts';
 
 const args = parseArgs();
 const limit = Number(args.values.get('limit') ?? 60);
+const maxSaves = Number(args.values.get('max-saves') ?? 3);
 const files = listFiles(DATA, /\.(ya?ml|json)$/).filter((f) => !f.includes(`${join('data', 'config')}`));
 const docs = files.map((f) => ({ f, doc: YAML.parseDocument(readFileSync(f, 'utf8')) }));
 
@@ -27,7 +28,7 @@ for (const { doc } of docs) {
   });
 }
 let errors = 0;
-let archived = 0, failed = 0, tried = 0;
+let archived = 0, failed = 0, tried = 0, savesTried = 0;
 const found = new Map<string, string>();
 for (const url of [...todo.keys()].slice(0, limit)) {
   tried++;
@@ -36,7 +37,10 @@ for (const url of [...todo.keys()].slice(0, limit)) {
     // A capture earlier than the latest date cited for that URL cannot support the record.
     const dates = todo.get(url)!.map(node => String(node.get('published') ?? '').slice(0, 10).replace(/-/g, ''));
     if (snap && dates.some(date => date && snap!.split('/web/')[1].slice(0, 8) < date)) snap = null;
-    if (!snap && !args.flags.has('no-save') && !args.dryRun) snap = await waybackSave(url);
+    if (!snap && !args.flags.has('no-save') && !args.dryRun && savesTried < maxSaves) {
+      savesTried++;
+      snap = await waybackSave(url);
+    }
     if (snap) { found.set(url, snap); archived++; } else failed++;
   } catch (e) { errors++; failed++; info(`archive failed ${url}: ${(e as Error).message}`); }
 }

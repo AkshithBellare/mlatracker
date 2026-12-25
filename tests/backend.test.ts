@@ -1,10 +1,9 @@
-import { collectFacebookPosts } from '../scripts/fetch-facebook.ts';
 import { NewsQueries, SourcesConfig, TopicsConfig } from '../schema/index.ts';
 import { expect, test } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { extractPdfLinks } from '../scripts/fetch-assembly.ts';
 import { parseCsv, tenderCandidates } from '../scripts/fetch-tenders.ts';
-import { parseRss, parseWordPressPosts, routeItems } from '../scripts/fetch-news.ts';
+import { parseRss, parseSitemap, parseWordPressPosts, routeItems } from '../scripts/fetch-news.ts';
 import { parseClaims } from '../scripts/extract-candidates.ts';
 import { snapshot } from '../scripts/lib/archive.ts';
 import { buildApi } from '../scripts/build-api.ts';
@@ -92,36 +91,65 @@ test('Suddi articles retain Kannada headlines and deduplicate across RSS and Wor
   expect(routed.dropped).toBe(1);
 });
 
-test('Facebook refresh keeps the ten newest public posts and reels in publication order', async () => {
-  const older = Array.from({ length: 11 }, (_, index) => ({
-    id: String(index + 10),
-    created_time: `2026-12-01T${String(index).padStart(2, '0')}:00:00+0000`,
-    permalink_url: `https://www.facebook.com/1528166434074762/posts/${index + 10}`,
-  }));
-  const request = (async (input, init) => {
-    const url = new URL(String(input));
-    expect(init?.headers).toEqual({ Authorization: 'Bearer test-token' });
-    expect(url.hostname).toBe('graph.facebook.com');
-    return Response.json({ data: url.pathname.endsWith('/video_reels')
-      ? [{ id: '100', created_time: '2026-12-04T12:00:00+0000' }]
-      : [
-          { ...older[0], is_hidden: true, created_time: '2026-12-05T12:00:00+0000' },
-          { ...older[0], privacy: { value: 'CUSTOM' }, created_time: '2026-12-05T13:00:00+0000' },
-          ...older,
-        ] });
-  }) as typeof fetch;
-  const posts = await collectFacebookPosts('test-token', request);
-  expect(posts).toHaveLength(10);
-  expect(posts[0]).toEqual({ url: 'https://www.facebook.com/reel/100', published: '2026-12-04T17:30:00+05:30' });
-  expect(posts[1].url).toMatch(/posts\/20$/);
-  expect(posts.at(-1)?.url).toMatch(/posts\/12$/);
+test('parseSitemap supports both Google News and plain lastmod sitemaps', () => {
+  const now = Date.parse('2026-12-25T06:00:00Z');
+  const xml = `
+    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+      <url>
+        <loc>https://newskarnataka.com/karnataka/coastal/puttur-mla-ashok-rai-inspects-road-12345</loc>
+        <lastmod>2026-12-24T10:00:00Z</lastmod>
+      </url>
+      <url>
+        <loc>https://www.udayavani.com/news/puttur-update</loc>
+        <news:news>
+          <news:publication_date>2026-12-24T11:00:00Z</news:publication_date>
+          <news:title>Puttur MLA Ashok Rai reviews water supply</news:title>
+        </news:news>
+      </url>
+      <url>
+        <loc>https://newskarnataka.com/karnataka/coastal/too-old-story-99</loc>
+        <lastmod>2026-11-01T10:00:00Z</lastmod>
+      </url>
+    </urlset>
+  `;
+  const items = parseSitemap(xml, 'News Karnataka', 'en', 14, now);
+  expect(items).toHaveLength(2);
+  expect(items[0]).toMatchObject({
+    title: 'puttur mla ashok rai inspects road',
+    link: 'https://newskarnataka.com/karnataka/coastal/puttur-mla-ashok-rai-inspects-road-12345',
+    via: 'publisher_sitemap',
+    slugTitle: true,
+  });
+  expect(items[1]).toMatchObject({
+    title: 'Puttur MLA Ashok Rai reviews water supply',
+    link: 'https://www.udayavani.com/news/puttur-update',
+    slugTitle: false,
+  });
 });
 
-test('Facebook refresh rejects partial lists when either API edge fails', async () => {
-  const request = (async input => String(input).includes('video_reels')
-    ? new Response(null, { status: 403 })
-    : Response.json({ data: [] })) as typeof fetch;
-  await expect(collectFacebookPosts('test-token', request)).rejects.toThrow('video_reels returned HTTP 403');
+test('parseRss supports Atom feeds and parseClaims strips markdown code fences', () => {
+  const atom = `
+    <feed xmlns="http://www.w3.org/2005/Atom">
+      <entry>
+        <title>ಪುತ್ತೂರು ಶಾಸಕ ಅಶೋಕ್ ರೈ ಸಭೆ</title>
+        <link rel="self" href="https://example.org/self"/>
+        <link rel="alternate" href="https://example.org/post-1"/>
+        <published>2026-12-24T12:00:00Z</published>
+        <summary>ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳ ಪರಿಶೀಲನೆ</summary>
+      </entry>
+    </feed>
+  `;
+  const [entry] = parseRss(atom, 'publisher_rss', 'kn');
+  expect(entry).toMatchObject({
+    title: 'ಪುತ್ತೂರು ಶಾಸಕ ಅಶೋಕ್ ರೈ ಸಭೆ',
+    link: 'https://example.org/post-1',
+    pubDate: '2026-12-24T12:00:00Z',
+    description: 'ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳ ಪರಿಶೀಲನೆ',
+  });
+  const fenced = '```json\n[{"kind":"event","claim":"Held review meeting","quote":"review meeting"}]\n```';
+  expect(parseClaims(fenced, 'MLA held a review meeting in Puttur.')).toEqual([
+    { kind: 'event', claim: 'Held review meeting', quote: 'review meeting' },
+  ]);
 });
 
 import { automatedChangeErrors } from '../scripts/guard-automated.ts';
