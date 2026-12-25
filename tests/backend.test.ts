@@ -151,3 +151,50 @@ test('scheduled jobs publish straight to main behind the automated gate', () => 
     expect(text.indexOf('guard:automated')).toBeLessThan(text.indexOf('push-data.sh'));
   }
 });
+
+import { parseRobots, robotsAllows } from '../scripts/lib/http.ts';
+import { classify, parsePrsAttendance, buildPrsCandidate, parseGeminiPdfResponse, candidateFromGeminiMatch } from '../scripts/fetch-assembly.ts';
+
+test('robots.txt respects Allow directives with longest-match precedence', () => {
+  const rules = parseRobots('User-agent: *\nDisallow: /\nAllow: /feed\nAllow: /assembly/\nDisallow: /assembly/private');
+  expect(robotsAllows(rules, '/')).toBe(false);
+  expect(robotsAllows(rules, '/feed')).toBe(true);
+  expect(robotsAllows(rules, '/assembly/questions/presentqns.htm')).toBe(true);
+  expect(robotsAllows(rules, '/assembly/private/secret.pdf')).toBe(false);
+});
+
+test('KLA classifier labels committees, answers, questions, debates, bulletins and LOB', () => {
+  expect(classify('https://kla.kar.nic.in/assembly/committeelist.pdf')).toBe('committees');
+  expect(classify('https://kla.kar.nic.in/assembly/answers/16assembly/ans02122026.pdf')).toBe('answers');
+  expect(classify('https://kla.kar.nic.in/assembly/questions/lasq02122026.pdf')).toBe('questions');
+  expect(classify('https://kla.kar.nic.in/assembly/debates/debates21122026.pdf')).toBe('debates');
+  expect(classify('https://kla.kar.nic.in/assembly/bulletin/16assembly/bulletin_213_2026.pdf')).toBe('bulletin');
+  expect(classify('https://kla.kar.nic.in/assembly/lob/session_int_dec2026_1.pdf')).toBe('session / list of business');
+});
+
+test('PRS attendance parser extracts coverage dates and chart percentages', () => {
+  const html = `
+    <meta name="description" content="Data corresponds to the period from 20-05-2023 to 19-12-2025.">
+    <script>function drawChartw0(){var data=google.visualization.arrayToDataTable([["","",{"role":"style"}],["",91.5,"#8562a4"],["",78.2,"#F58D36"]]);}</script>
+  `;
+  const parsed = parsePrsAttendance(html);
+  expect(parsed).toEqual({ from: '2023-05-20', to: '2025-12-19', attendance_pct: 91.5, state_average_pct: 78.2 });
+  const candidate = buildPrsCandidate(parsed!, '2026-12-25');
+  expect(candidate.suggested_path).toBe('data/record/attendance.yaml');
+  expect(candidate.suggested_yaml).toContain('attendance_pct: 91.5');
+  expect(candidate.suggested_yaml).toContain('to: 2025-12-19');
+});
+
+test('Gemini PDF screening parser strips code fences and formats page-cited YAML drafts', () => {
+  const raw = '```json\n{"matches":[{"kind":"question","page":14,"date":"2026-12-08","question_type":"starred","subject_en":"Puttur bypass road","subject_kn":"ಪುತ್ತೂರು ಬೈಪಾಸ್ ರಸ್ತೆ","department":"PWD","summary_en":"Asked about land acquisition status."}]}\n```';
+  const [match] = parseGeminiPdfResponse(raw);
+  const candidate = candidateFromGeminiMatch(
+    { url: 'https://kla.kar.nic.in/assembly/questions/lasq08122026.pdf', label: 'Starred Questions 08/12/2026', page: 'https://kla.kar.nic.in/assembly/questions/presentqns.htm' },
+    match,
+    '2026-12-25',
+  );
+  expect(candidate.source.url).toBe('https://kla.kar.nic.in/assembly/questions/lasq08122026.pdf#page=14');
+  expect(candidate.suggested_path).toBe('data/record/questions.yaml');
+  expect(candidate.suggested_yaml).toContain('Puttur bypass road');
+  expect(parseGeminiPdfResponse('{"matches":[]}')).toEqual([]);
+});
