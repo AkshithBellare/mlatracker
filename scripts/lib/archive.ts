@@ -22,7 +22,7 @@ export async function waybackLookup(url: string) {
 }
 
 export async function waybackSave(url: string) {
-  const response = await politeFetch('https://web.archive.org/save/' + url.split('#')[0], { minIntervalMs: 5000, skipRobots: true, retries: 0, timeoutMs: 90000 });
+  const response = await politeFetch('https://web.archive.org/save/' + url.split('#')[0], { minIntervalMs: 10_000, skipRobots: true, retries: 0, timeoutMs: 90000 });
   if (!response.ok) throw new Error('Wayback save HTTP ' + response.status);
   return snapshot(response.headers.get('content-location') ?? response.url, url);
 }

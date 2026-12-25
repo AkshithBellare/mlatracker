@@ -12,7 +12,6 @@
     "validate": "node --import tsx scripts/validate.ts",
     "build:api": "node --import tsx scripts/build-api.ts",
     "export:schema": "node --import tsx scripts/export-schema.ts",
-    "fetch:facebook": "node --import tsx scripts/fetch-facebook.ts",
     "fetch:news": "node --import tsx scripts/fetch-news.ts",
     "fetch:assembly": "node --import tsx scripts/fetch-assembly.ts",
     "fetch:tenders": "node --import tsx scripts/fetch-tenders.ts",
