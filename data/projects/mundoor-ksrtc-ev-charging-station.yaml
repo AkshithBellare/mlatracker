@@ -25,6 +25,7 @@ milestones:
         published: "2026-07-12T16:43:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
     publisher: The Times of India
@@ -32,5 +33,6 @@ sources:
     published: "2026-07-12T16:43:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
 updated: "2026-12-25"
 verified_by: AB

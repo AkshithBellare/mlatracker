@@ -27,6 +27,7 @@ milestones:
         published: "2023-10-11T08:46:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20231012074542/https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms
   - stage: progress_update
     date: "2024-10-26"
     note: MLA reiterated efforts to bring an underground drainage system to Puttur town.
@@ -56,6 +57,7 @@ sources:
     published: "2023-10-11T08:46:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20231012074542/https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms
   - url: https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece
     publisher: The Hindu
     title: "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA"

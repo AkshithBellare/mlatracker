@@ -25,6 +25,7 @@ milestones:
         published: "2026-05-10T23:19:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20260514043014/https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms
     publisher: The Times of India
@@ -32,5 +33,6 @@ sources:
     published: "2026-05-10T23:19:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20260514043014/https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms
 updated: "2026-12-25"
 verified_by: AB

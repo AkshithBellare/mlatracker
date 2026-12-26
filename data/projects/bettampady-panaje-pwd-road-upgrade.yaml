@@ -27,12 +27,14 @@ milestones:
         published: "2026-01-12T22:24:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
       - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
         publisher: News Karnataka
         title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
         published: "2026-01-13T15:40:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20261226062754/https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
     publisher: The Times of India
@@ -40,11 +42,13 @@ sources:
     published: "2026-01-12T22:24:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
   - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
     publisher: News Karnataka
     title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
     published: "2026-01-13T15:40:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20261226062754/https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
 updated: "2026-12-25"
 verified_by: AB

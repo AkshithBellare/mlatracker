@@ -34,6 +34,7 @@ milestones:
         published: "2025-07-25"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20250726061340/https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece
   - stage: tendered
     date: "2025-12-01"
     note: KBOCWWB floated Project Management Consultant (PMC) tender for Package B-1 Mysuru Division Cluster covering construction of the Shramik residential school at Kuriya village, Puttur taluk.
@@ -68,6 +69,7 @@ sources:
     published: "2025-07-25"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20250726061340/https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece
   - url: https://tenderkart.in/authority/karnataka-building-and-other-construction-workers-welfare-board/result
     publisher: TenderKart (KBOCWWB Tender Listing)
     title: "Package (B-1) Mysuru Division Cluster - Construction of Shramik Residential Schools including Kuriya Village, Puttur Taluk"

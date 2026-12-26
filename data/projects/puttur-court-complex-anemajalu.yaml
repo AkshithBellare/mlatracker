@@ -39,6 +39,7 @@ milestones:
         published: "2026-01-18"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20260214201352/https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991
   - stage: inaugurated
     date: "2026-01-31"
     note: Formally inaugurated by AP Governor Justice S. Abdul Nazeer and Karnataka High Court Chief Justice Vibhu Bakhru, with Minister Dinesh Gundu Rao, MP Capt. Brijesh Chowta, and MLA Ashok Kumar Rai participating.
@@ -56,12 +57,14 @@ milestones:
         published: "2026-01-31"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20260219015100/https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
       - url: https://www.mangaloretoday.com/main/Delivering-Justice-to-Common-People-Is-Courts-Duty-Justice-Abdul-Nazeer-at-Puttur-Court-Complex-Inauguration.html
         publisher: Mangalore Today
         title: "Delivering Justice to Common People Is Courts' Duty: Justice Abdul Nazeer at Puttur Court Complex Inauguration"
         published: "2026-02-01"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20260201090038/https://www.mangaloretoday.com/main/Delivering-Justice-to-Common-People-Is-Courts-Duty-Justice-Abdul-Nazeer-at-Puttur-Court-Complex-Inauguration.html
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece
     publisher: The Hindu
@@ -75,11 +78,13 @@ sources:
     published: "2026-01-31"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20260219015100/https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
   - url: https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991
     publisher: Daijiworld
     title: Puttur court complex ready; long-awaited shift from old buildings soon
     published: "2026-01-18"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20260214201352/https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991
 updated: "2026-12-25"
 verified_by: AB

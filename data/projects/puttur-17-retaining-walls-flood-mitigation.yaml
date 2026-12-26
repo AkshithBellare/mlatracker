@@ -29,6 +29,7 @@ milestones:
         published: "2025-05-20"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20250725035117/https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece
     publisher: The Hindu
@@ -36,5 +37,6 @@ sources:
     published: "2025-05-20"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20250725035117/https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece
 updated: "2026-12-25"
 verified_by: AB
