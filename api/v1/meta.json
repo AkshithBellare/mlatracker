@@ -2,9 +2,9 @@
   "next_public_appearance": null,
   "schema_version": 1,
   "version": "1.0.0",
-  "generated_at": "2026-12-26T10:13:50+05:30",
+  "generated_at": "2026-12-26T11:57:27+05:30",
   "last_updated": {
-    "news": "2026-12-18T11:14:55+05:30",
+    "news": "2026-12-26T11:57:00+05:30",
     "projects": "2026-12-25",
     "events": "2026-12-04",
     "promises": "2026-12-04",
@@ -26,14 +26,14 @@
     "promises_by_status": {
       "unclear": 2
     },
-    "sources_total": 87,
+    "sources_total": 88,
     "days_in_office": 1316,
     "days_left_in_term": 510,
     "funds_sanctioned_inr": null,
     "funds_sanctioned_basis": null,
     "funds_categories": 0,
-    "news_total": 26,
-    "news_new_today": 0,
+    "news_total": 27,
+    "news_new_today": 1,
     "attendance_pct": 93,
     "state_attendance_pct": 79.3,
     "attendance_period": "2023-05-20 to 2024-12-19"

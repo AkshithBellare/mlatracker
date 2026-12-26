@@ -4,12 +4,18 @@
         <title>What's My MLA Doing? Puttur</title>
         <link>https://putturcity.com/mla</link>
         <description>News mentions and project updates for the Puttur MLA, with sources.</description>
-        <lastBuildDate>Fri, 25 Dec 2026 07:01:59 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 06:27:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Headlines and links belong to their publishers.</copyright>
         <atom:link href="https://akshithbellare.github.io/mlatracker/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ಅಶೋಕ ಜನಮನ ಯಶಸ್ವಿ : ಮಹಾಲಿಂಗೇಶ್ವರ ದೇವರಿಗೆ ಏಕಾದಶ ರುದ್ರ, ವೈವಾಹಿಕ ವಾರ್ಷಿಕೋತ್ಸವದ ಅಂಗವಾಗಿ ಸರ್ವಸೇವೆ ನೆರವೇರಿಸಿದ ಶಾಸಕ ಅಶೋಕ್ ಕುಮಾರ್ ರೈ ದಂಪತಿ (Suddi News Puttur)]]></title>
+            <link>https://puttur.suddinews.com/archives/1020181</link>
+            <guid isPermaLink="false">c1c3d13f10c60f46dd936f45b67a9025a06b6fc1</guid>
+            <pubDate>Sat, 26 Dec 2026 04:32:16 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Project update: Derla vented dam at Keyyur village (work started)]]></title>
             <link>https://putturcity.com/mla/projects/keyyur-derla-vented-dam</link>

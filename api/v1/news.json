@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "updated": "2026-12-26",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://puttur.suddinews.com/archives/1020181",
+          "publisher": "Suddi News Puttur",
+          "title": "ಅಶೋಕ ಜನಮನ ಯಶಸ್ವಿ : ಮಹಾಲಿಂಗೇಶ್ವರ ದೇವರಿಗೆ ಏಕಾದಶ ರುದ್ರ, ವೈವಾಹಿಕ ವಾರ್ಷಿಕೋತ್ಸವದ ಅಂಗವಾಗಿ ಸರ್ವಸೇವೆ ನೆರವೇರಿಸಿದ ಶಾಸಕ ಅಶೋಕ್ ಕುಮಾರ್ ರೈ ದಂಪತಿ",
+          "published": "2026-12-26T10:02:16+05:30",
+          "accessed": "2026-12-26",
+          "kind": "news"
+        }
+      ],
+      "id": "c1c3d13f10c60f46dd936f45b67a9025a06b6fc1",
+      "title": "ಅಶೋಕ ಜನಮನ ಯಶಸ್ವಿ : ಮಹಾಲಿಂಗೇಶ್ವರ ದೇವರಿಗೆ ಏಕಾದಶ ರುದ್ರ, ವೈವಾಹಿಕ ವಾರ್ಷಿಕೋತ್ಸವದ ಅಂಗವಾಗಿ ಸರ್ವಸೇವೆ ನೆರವೇರಿಸಿದ ಶಾಸಕ ಅಶೋಕ್ ಕುಮಾರ್ ರೈ ದಂಪತಿ",
+      "url": "https://puttur.suddinews.com/archives/1020181",
+      "canonical_url": "https://puttur.suddinews.com/archives/1020181",
+      "publisher": "Suddi News Puttur",
+      "lang": "kn",
+      "published": "2026-12-26T10:02:16+05:30",
+      "fetched": "2026-12-26T11:57:00+05:30",
+      "topics": [
+        "culture"
+      ],
+      "confidence": 0.9,
+      "via": "publisher_rss"
+    },
+    {
       "updated": "2026-12-18",
       "verified_by": "unreviewed",
       "sources": [
@@ -822,7 +849,7 @@
     },
     {
       "week_start": "2026-12-21",
-      "count": 0
+      "count": 1
     }
   ],
   "top_sources": [
@@ -839,16 +866,16 @@
       "color": "#2E4053"
     },
     {
+      "publisher": "Suddi News Puttur",
+      "count": 4,
+      "logo_abbr": "SN",
+      "color": "#A04000"
+    },
+    {
       "publisher": "Daijiworld",
       "count": 4,
       "logo_abbr": "DW",
       "color": "#1F4E79"
-    },
-    {
-      "publisher": "Suddi News Puttur",
-      "count": 3,
-      "logo_abbr": "SN",
-      "color": "#A04000"
     },
     {
       "publisher": "Vartha Bharati",
@@ -893,16 +920,16 @@
       "count": 5
     },
     {
+      "topic": "culture",
+      "count": 4
+    },
+    {
       "topic": "roads",
       "count": 4
     },
     {
       "topic": "education",
       "count": 4
-    },
-    {
-      "topic": "culture",
-      "count": 3
     },
     {
       "topic": "assembly",
@@ -925,5 +952,5 @@
       "count": 1
     }
   ],
-  "total": 26
+  "total": 27
 }
