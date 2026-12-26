@@ -2,14 +2,14 @@
   "next_public_appearance": null,
   "schema_version": 1,
   "version": "1.0.0",
-  "generated_at": "2026-12-26T11:57:27+05:30",
+  "generated_at": "2026-12-26T16:35:12+05:30",
   "last_updated": {
     "news": "2026-12-26T11:57:00+05:30",
     "projects": "2026-12-25",
     "events": "2026-12-04",
     "promises": "2026-12-04",
     "record": "2026-12-04",
-    "profile": "2026-12-04"
+    "profile": "2026-12-26"
   },
   "counts": {
     "projects_total": 31,
@@ -26,7 +26,7 @@
     "promises_by_status": {
       "unclear": 2
     },
-    "sources_total": 88,
+    "sources_total": 90,
     "days_in_office": 1316,
     "days_left_in_term": 510,
     "funds_sanctioned_inr": null,

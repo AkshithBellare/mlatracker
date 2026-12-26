@@ -84,14 +84,38 @@
     "verified_by": "unreviewed"
   },
   "office": {
+    "address": "MLA's Office, Mini Vidhana Soudha, Puttur, Dakshina Kannada, Karnataka",
     "email_official": "puttur.mla@karnataka.gov.in",
-    "janata_darshan": [],
+    "janata_darshan": [
+      {
+        "weekday": "mon",
+        "start": "11:00",
+        "end": "22:00",
+        "note": "Weekly Janaspandana public grievance programme (tokens issued by office staff; subject to assembly sessions and travel)."
+      }
+    ],
     "exceptions": [],
     "note": {
-      "en": "The MLA's office has not published regular public meeting hours that we could verify. If you know of an official schedule, please send us the source.",
-      "kn": "ಶಾಸಕರ ಕಚೇರಿಯ ಸಾರ್ವಜನಿಕ ಭೇಟಿ ಸಮಯದ ಅಧಿಕೃತ ಪ್ರಕಟಣೆ ನಮಗೆ ಸಿಕ್ಕಿಲ್ಲ. ಮೂಲ ತಿಳಿದಿದ್ದರೆ ನಮಗೆ ಕಳುಹಿಸಿ."
+      "en": "Weekly Janaspandana public grievance meetings are reported every Monday (11:00 AM to 10:00 PM, token-based) at the MLA's office in the Mini Vidhana Soudha, Puttur. Availability may change during Karnataka Legislative Assembly sessions or official travel. A dedicated office telephone number remains unconfirmed.",
+      "kn": "ಪುತ್ತೂರಿನ ಮಿನಿ ವಿಧಾನಸೌಧದಲ್ಲಿರುವ ಶಾಸಕರ ಕಚೇರಿಯಲ್ಲಿ ಪ್ರತಿ ಸೋಮವಾರ (ಬೆಳಿಗ್ಗೆ 11:00 ರಿಂದ ರಾತ್ರಿ 10:00 ರವರೆಗೆ, ಟೋಕನ್ ವ್ಯವಸ್ಥೆ) ವಾರದ ಜನಸ್ಪಂದನ ಸಾರ್ವಜನಿಕ ಕುಂದುಕೊರತೆ ಸಭೆ ನಡೆಯುತ್ತದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ವಿಧಾನಸಭಾ ಅಧಿವೇಶನ ಅಥವಾ ಅಧಿಕೃತ ಪ್ರವಾಸದ ಸಮಯದಲ್ಲಿ ಸಮಯ ಬದಲಾಗಬಹುದು."
     },
     "sources": [
+      {
+        "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-offers-ganji-chutney-to-people-attending-janaspandana/articleshow/133683182.cms",
+        "publisher": "The Times of India",
+        "title": "Puttur MLA offers 'ganji-chutney' to people attending Janaspandana",
+        "published": "2026-09-01T19:00:00+05:30",
+        "accessed": "2026-12-26",
+        "kind": "news"
+      },
+      {
+        "url": "https://timesofindia.indiatimes.com/city/mangaluru/will-complain-to-lokayukta-if-officials-seek-bribes-mla/articleshow/123605465.cms",
+        "publisher": "The Times of India",
+        "title": "Will complain to Lokayukta if officials seek bribes: MLA",
+        "published": "2025-08-30",
+        "accessed": "2026-12-26",
+        "kind": "news"
+      },
       {
         "url": "https://kla.kar.nic.in/assembly/member/16thWhosWho.pdf#page=116",
         "publisher": "Karnataka Legislative Assembly",
@@ -101,8 +125,8 @@
         "kind": "assembly"
       }
     ],
-    "updated": "2026-12-04",
-    "verified_by": "unreviewed"
+    "updated": "2026-12-26",
+    "verified_by": "AB"
   },
   "facts": [
     {

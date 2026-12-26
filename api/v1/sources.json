@@ -546,6 +546,17 @@
       ]
     },
     {
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-offers-ganji-chutney-to-people-attending-janaspandana/articleshow/133683182.cms",
+      "publisher": "The Times of India",
+      "title": "Puttur MLA offers 'ganji-chutney' to people attending Janaspandana",
+      "published": "2026-09-01T19:00:00+05:30",
+      "accessed": "2026-12-26",
+      "kind": "news",
+      "cited_by": [
+        "office"
+      ]
+    },
+    {
       "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms",
       "publisher": "The Times of India",
       "title": "Puttur MLA promises to upgrade Mundur school to KPS",
@@ -719,6 +730,17 @@
       "kind": "news",
       "cited_by": [
         "projects/puttur-karnataka-public-schools-upgradation"
+      ]
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/will-complain-to-lokayukta-if-officials-seek-bribes-mla/articleshow/123605465.cms",
+      "publisher": "The Times of India",
+      "title": "Will complain to Lokayukta if officials seek bribes: MLA",
+      "published": "2025-08-30",
+      "accessed": "2026-12-26",
+      "kind": "news",
+      "cited_by": [
+        "office"
       ]
     },
     {
@@ -1132,5 +1154,5 @@
       ]
     }
   ],
-  "total": 88
+  "total": 90
 }
