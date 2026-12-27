@@ -28,6 +28,7 @@ milestones:
         published: "2025-07-25"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20250725144154/https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece
       - url: https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece
         publisher: The Hindu
         title: Karnataka government approves setting up residential schools for children of construction workers in 31 districts
@@ -63,6 +64,7 @@ sources:
     published: "2025-07-25"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20250725144154/https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece
   - url: https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece
     publisher: The Hindu
     title: Karnataka government approves setting up residential schools for children of construction workers in 31 districts

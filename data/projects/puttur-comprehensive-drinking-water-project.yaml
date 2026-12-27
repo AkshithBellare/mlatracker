@@ -35,6 +35,7 @@ milestones:
         published: "2024-10-27"
         accessed: "2026-12-25"
         kind: news
+        archived_url: https://web.archive.org/web/20251206234122/https://www.thehindu.com/news/cities/Mangalore/comprehensive-development-of-puttur-constituency-by-strengthening-infrastructure-is-priority-says-ashok-kumar-rai/article68803192.ece
       - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-announces-major-drinking-water-project-and-development-plans/articleshow/114662153.cms
         publisher: The Times of India
         title: Puttur MLA announces major drinking water project and development plans
@@ -78,6 +79,7 @@ sources:
     published: "2024-10-27"
     accessed: "2026-12-25"
     kind: news
+    archived_url: https://web.archive.org/web/20251206234122/https://www.thehindu.com/news/cities/Mangalore/comprehensive-development-of-puttur-constituency-by-strengthening-infrastructure-is-priority-says-ashok-kumar-rai/article68803192.ece
   - url: https://urbanacres.in/puttur-housing-sites-get-push-with-roads-and-water-priority/
     publisher: Urban Acres
     title: Puttur Housing Sites Get Push With Roads and Water Priority
