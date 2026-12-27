@@ -33,7 +33,9 @@
           "published": "2025-07-25",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20250725144154/https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         },
         {
           "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
@@ -42,7 +44,9 @@
           "published": "2025-07-25",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20250726061340/https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -73,7 +77,9 @@
           "title": "ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet",
           "published": "2026-01-12T14:06:00+05:30",
           "accessed": "2026-12-25",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -86,7 +92,9 @@
       "published": "2025-07-25",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20250725144154/https://www.thehindu.com/news/cities/Mangalore/puttur-taluk-gets-residential-school-for-construction-workers/article69854030.ece",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
@@ -95,7 +103,9 @@
       "published": "2025-07-25",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20250726061340/https://www.thehindu.com/news/national/karnataka/karnataka-government-approves-setting-up-residential-schools-for-children-of-construction-workers-in-31-districts/article69853985.ece",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://tenderkart.in/authority/karnataka-building-and-other-construction-workers-welfare-board/result",

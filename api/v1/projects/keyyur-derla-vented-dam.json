@@ -31,7 +31,9 @@
           "title": "Puttur MLA promises to upgrade Mundur school to KPS",
           "published": "2026-12-24T19:39:00+05:30",
           "accessed": "2026-12-25",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -43,7 +45,9 @@
       "title": "Puttur MLA promises to upgrade Mundur school to KPS",
       "published": "2026-12-24T19:39:00+05:30",
       "accessed": "2026-12-25",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     }
   ],
   "updated": "2026-12-25",

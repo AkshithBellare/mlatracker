@@ -32,7 +32,9 @@
           "published": "2026-01-12T22:24:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         },
         {
           "url": "https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/",
@@ -54,7 +56,9 @@
       "published": "2026-01-12T22:24:00+05:30",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/",

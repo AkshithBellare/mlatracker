@@ -34,7 +34,9 @@
           "published": "2025-05-20",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20250725035117/https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -47,7 +49,9 @@
       "published": "2025-05-20",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20250725035117/https://www.thehindu.com/news/cities/Mangalore/85-crore-sanctioned-for-construction-of-17-retaining-walls-in-puttur-assembly-segment/article69597912.ece",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     }
   ],
   "updated": "2026-12-25",

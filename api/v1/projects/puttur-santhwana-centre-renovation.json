@@ -32,7 +32,9 @@
           "published": "2025-02-11T14:01:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20250313030546/https://timesofindia.indiatimes.com/city/mangaluru/mla-ashok-kumar-rai-initiates-renovation-of-karnatakas-puttur-santhwanakendrabuilding/articleshow/118140733.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -45,7 +47,9 @@
       "published": "2025-02-11T14:01:00+05:30",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20250313030546/https://timesofindia.indiatimes.com/city/mangaluru/mla-ashok-kumar-rai-initiates-renovation-of-karnatakas-puttur-santhwanakendrabuilding/articleshow/118140733.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     }
   ],
   "updated": "2026-12-25",

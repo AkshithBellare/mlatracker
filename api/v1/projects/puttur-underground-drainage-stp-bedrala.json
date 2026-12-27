@@ -32,7 +32,9 @@
           "published": "2023-10-11T08:46:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20231012074542/https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -49,7 +51,9 @@
           "published": "2024-10-27",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20251206234122/https://www.thehindu.com/news/cities/Mangalore/comprehensive-development-of-puttur-constituency-by-strengthening-infrastructure-is-priority-says-ashok-kumar-rai/article68803192.ece",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -65,7 +69,9 @@
           "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
           "published": "2026-10-22",
           "accessed": "2026-12-25",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -78,7 +84,9 @@
       "published": "2023-10-11T08:46:00+05:30",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20231012074542/https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece",
@@ -86,7 +94,9 @@
       "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
       "published": "2026-10-22",
       "accessed": "2026-12-25",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     }
   ],
   "updated": "2026-12-25",

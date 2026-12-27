@@ -32,7 +32,9 @@
           "published": "2026-04-30T23:41:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20260505215503/https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -49,7 +51,9 @@
           "published": "2026-04-30T23:41:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20260505215503/https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -62,7 +66,9 @@
       "published": "2026-04-30T23:41:00+05:30",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20260505215503/https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     }
   ],
   "updated": "2026-12-25",

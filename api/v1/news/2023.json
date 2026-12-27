@@ -12,7 +12,9 @@
           "published": "2023-12-08T18:59:00+05:30",
           "accessed": "2026-12-04",
           "archived_url": "https://web.archive.org/web/20261204130406/https://english.varthabharati.in/karavali/congress-mla-ashok-rai-raises-concerns-over-yellow-disease-in-arecanut-crops-in-dk-district",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ],
       "id": "ce12643c603f1c30fecedd60863338c7cb60d6ed",
@@ -42,7 +44,7 @@
           "archived_url": "https://web.archive.org/web/20240617101845/https://thesouthfirst.com/karnataka/ground-report-bjp-faces-rebel-trouble-as-it-takes-on-hindutva-and-congress-in-puttur/",
           "kind": "news",
           "link_status": "ok",
-          "link_checked": "2026-12-04"
+          "link_checked": "2026-12-27"
         }
       ],
       "id": "950a003b18728e8625ed0ec961a090165f9864b5",

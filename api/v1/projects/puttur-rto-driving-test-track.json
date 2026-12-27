@@ -33,7 +33,9 @@
           "published": "2025-03-05",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20250410213307/https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         },
         {
           "url": "https://english.varthabharati.in/karavali/karnataka-govt-gives-administrative-approval-for-constructing-automated-driving-test-track-in-puttur",
@@ -42,7 +44,9 @@
           "published": "2025-03-05",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20250305165213/https://english.varthabharati.in/karavali/karnataka-govt-gives-administrative-approval-for-constructing-automated-driving-test-track-in-puttur",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -77,7 +81,9 @@
           "published": "2026-05-10T23:19:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20260514043014/https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -94,7 +100,9 @@
           "published": "2026-07-12T16:43:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -107,7 +115,9 @@
       "published": "2025-03-05",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20250410213307/https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
@@ -116,7 +126,9 @@
       "published": "2026-07-12T16:43:00+05:30",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025",

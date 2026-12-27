@@ -37,7 +37,7 @@
           "archived_url": "https://web.archive.org/web/20250307115513/https://www.deccanherald.com/india/karnataka/karnataka-budget-long-pending-demand-of-govt-medical-college-in-dakshina-kannada-realised-by-cm-3436784",
           "kind": "news",
           "link_status": "ok",
-          "link_checked": "2026-12-04"
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -56,7 +56,7 @@
           "archived_url": "https://web.archive.org/web/20260517172714/https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188",
           "kind": "news",
           "link_status": "ok",
-          "link_checked": "2026-12-04"
+          "link_checked": "2026-12-27"
         },
         {
           "url": "https://daijiworld.com/news/newsDisplay?newsID=1299805",
@@ -67,7 +67,7 @@
           "archived_url": "https://web.archive.org/web/20261204130513/https://daijiworld.com/news/newsDisplay?newsID=1299805",
           "kind": "news",
           "link_status": "ok",
-          "link_checked": "2026-12-04"
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -84,7 +84,9 @@
           "published": "2026-06-14T21:01:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20261203034244/https://timesofindia.indiatimes.com/city/bengaluru/bylaw-drafting-begins-for-puttur-govt-medical-college/articleshow/131720163.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -100,7 +102,9 @@
           "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
           "published": "2026-10-22",
           "accessed": "2026-12-25",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -117,7 +121,9 @@
           "published": "2026-09-25T22:52:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20261206012235/https://timesofindia.indiatimes.com/city/mangaluru/mla-holds-bhoomi-pooja-for-300-bed-hospital-in-puttur/articleshow/134490190.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -136,7 +142,7 @@
           "archived_url": "https://web.archive.org/web/20261204130337/https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1336002",
           "kind": "news",
           "link_status": "ok",
-          "link_checked": "2026-12-04"
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -152,7 +158,9 @@
           "title": "Puttur Medical College gets RGUHS in-principle approval for 50 MBBS seats",
           "published": "2026-12-16",
           "accessed": "2026-12-25",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -169,7 +177,9 @@
           "published": "2026-12-12T21:53:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20261213112215/https://timesofindia.indiatimes.com/city/bengaluru/puttur-medical-college-mla-ashok-kumar-rai-says-cm-will-lay-foundation-stone-to-be-laid-within-25-days-300-bed-teaching-hospital-construction-on-agenda/articleshow/136684981.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -181,7 +191,9 @@
       "title": "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA",
       "published": "2026-10-22",
       "accessed": "2026-12-25",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://timesofindia.indiatimes.com/city/bengaluru/puttur-medical-college-mla-ashok-kumar-rai-says-cm-will-lay-foundation-stone-to-be-laid-within-25-days-300-bed-teaching-hospital-construction-on-agenda/articleshow/136684981.cms",
@@ -190,7 +202,9 @@
       "published": "2026-12-12T21:53:00+05:30",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20261213112215/https://timesofindia.indiatimes.com/city/bengaluru/puttur-medical-college-mla-ashok-kumar-rai-says-cm-will-lay-foundation-stone-to-be-laid-within-25-days-300-bed-teaching-hospital-construction-on-agenda/articleshow/136684981.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://www.mangaloretoday.com/main/Puttur-Medical-College-gets-RGUHS-in-principle-approval-for-50-MBBS-seats.html",
@@ -198,7 +212,9 @@
       "title": "Puttur Medical College gets RGUHS in-principle approval for 50 MBBS seats",
       "published": "2026-12-16",
       "accessed": "2026-12-25",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188",
@@ -209,7 +225,7 @@
       "archived_url": "https://web.archive.org/web/20260517172714/https://www.deccanherald.com/india/karnataka/mangaluru/finance-department-approves-300-bed-govt-hospital-in-puttur-says-local-mla-ashok-kumar-rai-3816188",
       "kind": "news",
       "link_status": "ok",
-      "link_checked": "2026-12-04"
+      "link_checked": "2026-12-27"
     }
   ],
   "updated": "2026-12-25",

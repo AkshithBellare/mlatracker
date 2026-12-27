@@ -34,7 +34,9 @@
           "published": "2024-10-27T10:52:00+05:30",
           "accessed": "2026-12-04",
           "archived_url": "https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -53,7 +55,7 @@
           "archived_url": "https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873",
           "kind": "news",
           "link_status": "ok",
-          "link_checked": "2026-12-04"
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -70,7 +72,9 @@
           "published": "2025-02-17",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20250221030535/https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -86,7 +90,9 @@
           "title": "Puttur: MLA Ashok Rai clears drain himself amid waterlogging on Puttur-Uppinangady road",
           "published": "2025-06-16",
           "accessed": "2026-12-25",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -103,7 +109,9 @@
           "published": "2026-01-12T22:24:00+05:30",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         },
         {
           "url": "https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/",
@@ -129,7 +137,9 @@
           "published": "2026-08-11",
           "accessed": "2026-12-25",
           "archived_url": "https://web.archive.org/web/20260921001352/https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     },
@@ -145,7 +155,9 @@
           "title": "Puttur-Uppinangady Road to See Major Upgrade With ₹5.5 Crore Street Lighting",
           "published": "2026-09-20",
           "accessed": "2026-12-25",
-          "kind": "news"
+          "kind": "news",
+          "link_status": "ok",
+          "link_checked": "2026-12-27"
         }
       ]
     }
@@ -158,7 +170,9 @@
       "published": "2025-02-17",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20250221030535/https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
@@ -167,7 +181,9 @@
       "published": "2026-01-12T22:24:00+05:30",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms",
@@ -176,7 +192,9 @@
       "published": "2026-08-11",
       "accessed": "2026-12-25",
       "archived_url": "https://web.archive.org/web/20260921001352/https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     },
     {
       "url": "https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
@@ -185,7 +203,9 @@
       "published": "2024-10-27T10:52:00+05:30",
       "accessed": "2026-12-04",
       "archived_url": "https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public",
-      "kind": "news"
+      "kind": "news",
+      "link_status": "ok",
+      "link_checked": "2026-12-27"
     }
   ],
   "updated": "2026-12-25",
