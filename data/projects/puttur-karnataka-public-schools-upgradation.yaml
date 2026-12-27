@@ -29,6 +29,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260103004356/https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: sanctioned
     date: "2025-10-17"
     note: Department of School Education and Literacy selected three government higher primary schools in Puttur taluk (Uppinangady, Nettanige-Mudnur, and Bajathur) for upgradation into KPS.
@@ -41,6 +43,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20251102015649/https://www.thehindu.com/news/cities/Mangalore/three-more-govt-schools-in-puttur-taluk-selected-for-upgradation-into-karnataka-public-school/article70176325.ece
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2026-12-24"
     note: MLA promised to pursue upgrading Government Upgraded Higher Primary School in Mundur (235 students) into a KPS as well.
@@ -52,6 +56,8 @@ milestones:
         published: "2026-12-24T19:39:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/three-more-govt-schools-in-puttur-taluk-selected-for-upgradation-into-karnataka-public-school/article70176325.ece
     publisher: The Hindu
@@ -60,6 +66,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20251102015649/https://www.thehindu.com/news/cities/Mangalore/three-more-govt-schools-in-puttur-taluk-selected-for-upgradation-into-karnataka-public-school/article70176325.ece
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms
     publisher: The Times of India
     title: "Sanction 5 KPS for Puttur: MLA"
@@ -67,11 +75,15 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260103004356/https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/bengaluru/puttur-mla-promises-to-upgrade-mundur-school-to-kps/articleshow/137013823.cms
     publisher: The Times of India
     title: Puttur MLA promises to upgrade Mundur school to KPS
     published: "2026-12-24T19:39:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

@@ -28,6 +28,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20250221030535/https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: sanctioned
     date: "2026-01-12"
     note: MLA reported Rs 8 crore allocated for the Harady overpass at his constituency grant review press conference.
@@ -39,6 +41,8 @@ milestones:
         published: "2026-01-12T14:06:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2026-09-19"
     note: MLA reiterated Rs 8 crore allocation for the railway crossing/underpass on the Puttur-Uppinangady road.
@@ -50,6 +54,8 @@ milestones:
         published: "2026-09-20"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
     publisher: The Hindu
@@ -58,17 +64,23 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20250221030535/https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://www.vijayavani.net/district/dakshinakannada/puttur-ashok-kumar-rai-1
     publisher: Vijayavani
     title: ಅಭಿವೃದ್ಧಿಗೆ ೨೨೫೯.೬೫ ಕೋಟಿ ರೂ. ಅನುದಾನ MLA Pressmeet
     published: "2026-01-12T14:06:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://www.citizennewsputtur.com/2026/09/puttur-uppinangady-road-development-ashok-kumar-rai.html?m=1
     publisher: Citizen News Puttur
     title: Puttur-Uppinangady Road to See Major Upgrade With ₹5.5 Crore Street Lighting
     published: "2026-09-20"
     accessed: "2026-12-25"
     kind: news
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

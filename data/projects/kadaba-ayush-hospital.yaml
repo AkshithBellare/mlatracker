@@ -26,6 +26,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20250106223442/https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece
+        link_status: ok
+        link_checked: 2026-12-27
       - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms
         publisher: The Times of India
         title: Puttur MLA Ashok Kumar Rai seeks Ayush Hospital approval, pitches for driving test track
@@ -33,6 +35,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20250213090659/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms
+        link_status: ok
+        link_checked: 2026-12-27
       - url: https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html
         publisher: Mangalore Today
         title: Puttur MLA sought government sanction of Ayush hospital for Puttur
@@ -41,7 +45,7 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20250904203648/https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html
         link_status: ok
-        link_checked: "2026-12-04"
+        link_checked: "2026-12-27"
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece
     publisher: The Hindu
@@ -50,6 +54,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20250106223442/https://www.thehindu.com/news/cities/Mangalore/mla-urges-government-to-sanction-ayush-hospital-for-puttur/article68952105.ece
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms
     publisher: The Times of India
     title: Puttur MLA Ashok Kumar Rai seeks Ayush Hospital approval, pitches for driving test track
@@ -57,6 +63,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20250213090659/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-ashok-kumar-rai-seeks-ayush-hospital-approval-pitches-for-driving-test-track/articleshow/116069700.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html
     publisher: Mangalore Today
     title: Puttur MLA sought government sanction of Ayush hospital for Puttur
@@ -65,6 +73,6 @@ sources:
     kind: news
     archived_url: https://web.archive.org/web/20250904203648/https://www.mangaloretoday.com/main/Puttur-MLA-sought-government-sanction-of-Ayush-hospital-for-Puttur.html
     link_status: ok
-    link_checked: "2026-12-04"
+    link_checked: "2026-12-27"
 updated: "2026-12-25"
 verified_by: AB

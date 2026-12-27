@@ -18,7 +18,7 @@ sources:
     kind: news
     archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
     link_status: ok
-    link_checked: 2026-12-04
+    link_checked: 2026-12-27
   - url: https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
     publisher: Vartha Bharati
     title: "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public"
@@ -26,5 +26,7 @@ sources:
     accessed: "2026-12-04"
     kind: news
     archived_url: https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-04"
 verified_by: unreviewed

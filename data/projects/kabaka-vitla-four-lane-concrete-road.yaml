@@ -28,6 +28,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+        link_status: ok
+        link_checked: 2026-12-27
       - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
         publisher: News Karnataka
         title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
@@ -41,6 +43,8 @@ milestones:
         published: "2026-01-12T14:06:00+05:30"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2026-06-14"
     note: Reconfirmed as Rs 10 crore earmarked for Kabaka Junction to Alikemajalu four-laning within a Rs 25 crore four-town PWD road package.
@@ -52,6 +56,8 @@ milestones:
         published: "2026-06-14"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
     publisher: The Times of India
@@ -60,6 +66,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
     publisher: News Karnataka
     title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
@@ -73,5 +81,7 @@ sources:
     published: "2026-01-12T14:06:00+05:30"
     accessed: "2026-12-25"
     kind: news
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

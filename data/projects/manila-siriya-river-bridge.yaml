@@ -28,6 +28,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260505215503/https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: sanctioned
     date: "2026-04-29"
     note: PWD Minister approved a Rs 20 crore grant for constructing the Siriya River bridge; Rs 6 crore proposal submitted separately for approach roads.
@@ -40,6 +42,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260505215503/https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms
     publisher: The Times of India
@@ -48,5 +52,7 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260505215503/https://timesofindia.indiatimes.com/city/mangaluru/pwd-sanctions-rs-20-crore-for-bridge-linking-two-states/articleshow/130645048.cms
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

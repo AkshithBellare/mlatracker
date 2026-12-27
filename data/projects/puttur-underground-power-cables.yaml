@@ -30,6 +30,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20261201115752/https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms
     publisher: The Times of India
@@ -38,5 +40,7 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20261201115752/https://timesofindia.indiatimes.com/city/mangaluru/puttur-foundation-laid-for-rs-3-5-crore-mescom-city-sub-division-office-complex-rs-80-crore-plan-for-underground-power-cables-submitted-to-govt/articleshow/136303536.cms
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

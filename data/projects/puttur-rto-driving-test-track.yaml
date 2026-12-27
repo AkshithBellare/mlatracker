@@ -29,6 +29,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20250410213307/https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece
+        link_status: ok
+        link_checked: 2026-12-27
       - url: https://english.varthabharati.in/karavali/karnataka-govt-gives-administrative-approval-for-constructing-automated-driving-test-track-in-puttur
         publisher: Vartha Bharati
         title: Karnataka govt gives administrative approval for constructing automated driving test track in Puttur
@@ -36,6 +38,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20250305165213/https://english.varthabharati.in/karavali/karnataka-govt-gives-administrative-approval-for-constructing-automated-driving-test-track-in-puttur
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2025-03-07"
     note: MLA confirmed the Munduru site finalisation after the project was relocated from Alevoor (Udupi) due to land constraints.
@@ -61,6 +65,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260514043014/https://timesofindia.indiatimes.com/city/mangaluru/rto-track-ambedkar-school-in-puttur-taluk-get-govt-nod-mla-ashok-kumar-rai/articleshow/130996954.cms
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: work_started
     date: "2026-07-12"
     note: MLA laid the foundation stone for the automated driving test track at Munduru (capacity 300-350 applicants/day; targeted for completion within one year).
@@ -73,6 +79,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece
     publisher: The Hindu
@@ -81,6 +89,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20250410213307/https://www.thehindu.com/news/cities/Mangalore/government-of-karnataka-gives-administrative-approval-for-establishing-automated-driving-test-track-in-puttur/article69293179.ece
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
     publisher: The Times of India
     title: Puttur set for automated driving test track within a year
@@ -88,6 +98,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://newskarnataka.com/karnataka/mangaluru/puttur-to-get-second-sensor-based-rto-driving-test-track/07032025
     publisher: News Karnataka
     title: "Puttur to Get Second Sensor-Based RTO Driving Test Track"

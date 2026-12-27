@@ -28,6 +28,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20231012074542/https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2024-10-26"
     note: MLA reiterated efforts to bring an underground drainage system to Puttur town.
@@ -40,6 +42,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20251206234122/https://www.thehindu.com/news/cities/Mangalore/comprehensive-development-of-puttur-constituency-by-strengthening-infrastructure-is-priority-says-ashok-kumar-rai/article68803192.ece
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2026-10-22"
     note: MLA stated an UGD project with an STP planned on 5 acres of land at Bedrala is in the pipeline.
@@ -51,6 +55,8 @@ milestones:
         published: "2026-10-22"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms
     publisher: The Times of India
@@ -59,11 +65,15 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20231012074542/https://timesofindia.indiatimes.com/city/mangaluru/puttur-cmc-mulls-base-survey-plans-underground-drainage-system/articleshow/104329582.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://www.thehindu.com/news/cities/Mangalore/foundation-stone-for-puttur-govt-medical-college-will-be-laid-ahead-of-zp-and-tp-polls-mla/article71612359.ece
     publisher: The Hindu
     title: "Foundation stone for Puttur govt. medical college will be laid ahead of ZP and TP polls: MLA"
     published: "2026-10-22"
     accessed: "2026-12-25"
     kind: news
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

@@ -28,6 +28,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20251112033708/https://timesofindia.indiatimes.com/city/mangaluru/govt-sanctions-rs-9-5-crore-for-a-taluk-stadium-in-puttur/articleshow/124127730.cms
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2026-07-12"
     note: Speaking at the nearby Mundoor RTO track foundation ceremony, MLA stated the formal foundation stone for the 15.5-acre sports ground would be laid shortly.
@@ -40,6 +42,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://timesofindia.indiatimes.com/city/mangaluru/govt-sanctions-rs-9-5-crore-for-a-taluk-stadium-in-puttur/articleshow/124127730.cms
     publisher: The Times of India
@@ -48,6 +52,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20251112033708/https://timesofindia.indiatimes.com/city/mangaluru/govt-sanctions-rs-9-5-crore-for-a-taluk-stadium-in-puttur/articleshow/124127730.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
     publisher: The Times of India
     title: Puttur set for automated driving test track within a year
@@ -55,5 +61,7 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260922060511/https://timesofindia.indiatimes.com/city/mangaluru/puttur-set-for-automated-driving-test-track-within-a-year/articleshow/132344613.cms
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

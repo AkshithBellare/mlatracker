@@ -28,6 +28,8 @@ milestones:
         published: "2026-01-31"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: completed
     date: "2026-01-18"
     note: New 12-courtroom Anemajalu complex reported ready for shifting from old court buildings.
@@ -40,6 +42,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260214201352/https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: inaugurated
     date: "2026-01-31"
     note: Formally inaugurated by AP Governor Justice S. Abdul Nazeer and Karnataka High Court Chief Justice Vibhu Bakhru, with Minister Dinesh Gundu Rao, MP Capt. Brijesh Chowta, and MLA Ashok Kumar Rai participating.
@@ -51,6 +55,8 @@ milestones:
         published: "2026-01-31"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
       - url: https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
         publisher: The Times of India
         title: "Giving justice to common people courts' duty: AP guv"
@@ -58,6 +64,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260219015100/https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
+        link_status: ok
+        link_checked: 2026-12-27
       - url: https://www.mangaloretoday.com/main/Delivering-Justice-to-Common-People-Is-Courts-Duty-Justice-Abdul-Nazeer-at-Puttur-Court-Complex-Inauguration.html
         publisher: Mangalore Today
         title: "Delivering Justice to Common People Is Courts' Duty: Justice Abdul Nazeer at Puttur Court Complex Inauguration"
@@ -65,6 +73,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260201090038/https://www.mangaloretoday.com/main/Delivering-Justice-to-Common-People-Is-Courts-Duty-Justice-Abdul-Nazeer-at-Puttur-Court-Complex-Inauguration.html
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece
     publisher: The Hindu
@@ -72,6 +82,8 @@ sources:
     published: "2026-01-31"
     accessed: "2026-12-25"
     kind: news
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
     publisher: The Times of India
     title: "Giving justice to common people courts' duty: AP guv"
@@ -79,6 +91,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260219015100/https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991
     publisher: Daijiworld
     title: Puttur court complex ready; long-awaited shift from old buildings soon
@@ -86,5 +100,7 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260214201352/https://daijiworld.com/index.php/news/newsDisplay?newsID=1303991
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB

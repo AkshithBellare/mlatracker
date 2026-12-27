@@ -26,6 +26,8 @@ milestones:
         accessed: "2026-12-04"
         kind: news
         archived_url: https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2024-10-27"
     note: MLA said the PWD road realignment had started and issues at Perne and Biliyoor were resolved.
@@ -39,7 +41,7 @@ milestones:
         kind: news
         archived_url: https://web.archive.org/web/20251207000828/https://www.deccanherald.com/india/karnataka/over-rs-1000-cr-sanctioned-for-puttur-drinking-water-project-mla-ashok-kumar-rai-3250873
         link_status: ok
-        link_checked: "2026-12-04"
+        link_checked: "2026-12-27"
   - stage: progress_update
     date: "2025-02-16"
     note: PWD Minister Satish Jarkiholi inspected works with the MLA and directed officials to expedite completion of the four-lane corridor.
@@ -52,6 +54,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20250221030535/https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2025-06-16"
     note: MLA intervened during monsoon waterlogging on the Puttur-Uppinangady road, clearing blocked drains and flagging contractor delays.
@@ -63,6 +67,8 @@ milestones:
         published: "2025-06-16"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2026-01-12"
     note: MLA stated an additional Rs 12 crore was sanctioned to complete conversion of the Puttur-Uppinangady road into a four-lane concrete road.
@@ -75,6 +81,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+        link_status: ok
+        link_checked: 2026-12-27
       - url: https://newskarnataka.com/mangaluru/puttur-received-%E2%82%B92259-crore-in-funds-under-siddaramaiah-govt-mla-rai/13012026/
         publisher: News Karnataka
         title: "Puttur received ₹2,259 crore in funds under Siddaramaiah govt: MLA Rai"
@@ -94,6 +102,8 @@ milestones:
         accessed: "2026-12-25"
         kind: news
         archived_url: https://web.archive.org/web/20260921001352/https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms
+        link_status: ok
+        link_checked: 2026-12-27
   - stage: progress_update
     date: "2026-09-20"
     note: MLA outlined corridor allocations including Rs 13.5 crore for Nekkilady-Uppinangady, Rs 2.5 crore for Kodimbady Road, and Rs 5.5 crore for street lighting and five high-mast lights.
@@ -105,6 +115,8 @@ milestones:
         published: "2026-09-20"
         accessed: "2026-12-25"
         kind: news
+        link_status: ok
+        link_checked: 2026-12-27
 sources:
   - url: https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
     publisher: The Hindu
@@ -113,6 +125,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20250221030535/https://www.thehindu.com/news/cities/Mangalore/satish-jarkiholi-instructs-pwd-to-acquire-land-for-building-a-ring-road-in-puttur-to-ease-traffic-congestion/article69230979.ece
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
     publisher: The Times of India
     title: Puttur MLA boasts of getting Rs 2K cr for his constituency
@@ -120,6 +134,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260117211059/https://timesofindia.indiatimes.com/city/mangaluru/puttur-mla-boasts-of-getting-rs-2k-cr-for-his-constituency/articleshow/126488490.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms
     publisher: The Times of India
     title: Construct retaining wall before roadwork, Puttur MLA tells NHAI
@@ -127,6 +143,8 @@ sources:
     accessed: "2026-12-25"
     kind: news
     archived_url: https://web.archive.org/web/20260921001352/https://timesofindia.indiatimes.com/city/bengaluru/construct-retaining-wall-before-roadwork-puttur-mla-tells-nhai/articleshow/133160497.cms
+    link_status: ok
+    link_checked: 2026-12-27
   - url: https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
     publisher: Vartha Bharati
     title: "Don't uproot plants brought from Hyderabad: MLA Ashok Rai appeals to public"
@@ -134,5 +152,7 @@ sources:
     accessed: "2026-12-04"
     kind: news
     archived_url: https://web.archive.org/web/20241101122024/https://english.varthabharati.in/karavali/dont-uproot-plants-brought-from-hyderabad-mla-ashok-rai-appeals-to-public
+    link_status: ok
+    link_checked: 2026-12-27
 updated: "2026-12-25"
 verified_by: AB
