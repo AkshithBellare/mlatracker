@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "updated": "2026-12-28",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://puttur.suddinews.com/archives/1020416",
+          "publisher": "Suddi News Puttur",
+          "title": "ಬೆಟ್ಟಂಪಾಡಿ ಅಷ್ಟಬಂಧ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ – ಬ್ರಹ್ಮಶ್ರೀ ಕೆಮ್ಮಿಂಜೆ ನಾಗೇಶ ತಂತ್ರಿಗಳಿಗೆ ಆಹ್ವಾನ",
+          "published": "2026-12-28T09:50:32+05:30",
+          "accessed": "2026-12-28",
+          "kind": "news"
+        }
+      ],
+      "id": "9a6ed0ced5173d2c0d88b6403981ecc6f2c08e92",
+      "title": "ಬೆಟ್ಟಂಪಾಡಿ ಅಷ್ಟಬಂಧ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ – ಬ್ರಹ್ಮಶ್ರೀ ಕೆಮ್ಮಿಂಜೆ ನಾಗೇಶ ತಂತ್ರಿಗಳಿಗೆ ಆಹ್ವಾನ",
+      "url": "https://puttur.suddinews.com/archives/1020416",
+      "canonical_url": "https://puttur.suddinews.com/archives/1020416",
+      "publisher": "Suddi News Puttur",
+      "lang": "kn",
+      "published": "2026-12-28T09:50:32+05:30",
+      "fetched": "2026-12-28T12:42:04+05:30",
+      "topics": [
+        "culture"
+      ],
+      "confidence": 0.9,
+      "via": "publisher_rss"
+    },
+    {
       "updated": "2026-12-26",
       "verified_by": "unreviewed",
       "sources": [
@@ -821,10 +848,6 @@
   ],
   "weekly_counts": [
     {
-      "week_start": "2026-10-05",
-      "count": 1
-    },
-    {
       "week_start": "2026-10-12",
       "count": 0
     },
@@ -867,6 +890,10 @@
     {
       "week_start": "2026-12-21",
       "count": 1
+    },
+    {
+      "week_start": "2026-12-28",
+      "count": 1
     }
   ],
   "top_sources": [
@@ -877,16 +904,16 @@
       "color": "#2C3E50"
     },
     {
+      "publisher": "Suddi News Puttur",
+      "count": 5,
+      "logo_abbr": "SN",
+      "color": "#A04000"
+    },
+    {
       "publisher": "News Karnataka",
       "count": 5,
       "logo_abbr": "NK",
       "color": "#2E4053"
-    },
-    {
-      "publisher": "Suddi News Puttur",
-      "count": 4,
-      "logo_abbr": "SN",
-      "color": "#A04000"
     },
     {
       "publisher": "Daijiworld",
@@ -933,12 +960,12 @@
       "count": 6
     },
     {
-      "topic": "health",
+      "topic": "culture",
       "count": 5
     },
     {
-      "topic": "culture",
-      "count": 4
+      "topic": "health",
+      "count": 5
     },
     {
       "topic": "roads",
@@ -969,5 +996,5 @@
       "count": 1
     }
   ],
-  "total": 27
+  "total": 28
 }

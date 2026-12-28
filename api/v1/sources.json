@@ -505,6 +505,17 @@
       ]
     },
     {
+      "url": "https://puttur.suddinews.com/archives/1020416",
+      "publisher": "Suddi News Puttur",
+      "title": "ಬೆಟ್ಟಂಪಾಡಿ ಅಷ್ಟಬಂಧ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ – ಬ್ರಹ್ಮಶ್ರೀ ಕೆಮ್ಮಿಂಜೆ ನಾಗೇಶ ತಂತ್ರಿಗಳಿಗೆ ಆಹ್ವಾನ",
+      "published": "2026-12-28T09:50:32+05:30",
+      "accessed": "2026-12-28",
+      "kind": "news",
+      "cited_by": [
+        "news/9a6ed0ced5173d2c0d88b6403981ecc6f2c08e92"
+      ]
+    },
+    {
       "url": "https://results.eci.gov.in/ResultAcGenMay2023/ConstituencywiseS10206.htm",
       "publisher": "Election Commission of India",
       "title": "Karnataka-Puttur-206, General Election to Vidhan Sabha Trends & Result May-2023",
@@ -1289,5 +1300,5 @@
       ]
     }
   ],
-  "total": 90
+  "total": 91
 }

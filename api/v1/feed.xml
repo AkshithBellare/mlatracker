@@ -4,12 +4,18 @@
         <title>What's My MLA Doing? Puttur</title>
         <link>https://putturcity.com/mla</link>
         <description>News mentions and project updates for the Puttur MLA, with sources.</description>
-        <lastBuildDate>Sat, 26 Dec 2026 06:27:27 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 07:12:38 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Headlines and links belong to their publishers.</copyright>
         <atom:link href="https://akshithbellare.github.io/mlatracker/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[ಬೆಟ್ಟಂಪಾಡಿ ಅಷ್ಟಬಂಧ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ – ಬ್ರಹ್ಮಶ್ರೀ ಕೆಮ್ಮಿಂಜೆ ನಾಗೇಶ ತಂತ್ರಿಗಳಿಗೆ ಆಹ್ವಾನ (Suddi News Puttur)]]></title>
+            <link>https://puttur.suddinews.com/archives/1020416</link>
+            <guid isPermaLink="false">9a6ed0ced5173d2c0d88b6403981ecc6f2c08e92</guid>
+            <pubDate>Mon, 28 Dec 2026 04:20:32 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[ಅಶೋಕ ಜನಮನ ಯಶಸ್ವಿ : ಮಹಾಲಿಂಗೇಶ್ವರ ದೇವರಿಗೆ ಏಕಾದಶ ರುದ್ರ, ವೈವಾಹಿಕ ವಾರ್ಷಿಕೋತ್ಸವದ ಅಂಗವಾಗಿ ಸರ್ವಸೇವೆ ನೆರವೇರಿಸಿದ ಶಾಸಕ ಅಶೋಕ್ ಕುಮಾರ್ ರೈ ದಂಪತಿ (Suddi News Puttur)]]></title>
             <link>https://puttur.suddinews.com/archives/1020181</link>
