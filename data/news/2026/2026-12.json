@@ -88,5 +88,32 @@
     ],
     "confidence": 0.9,
     "via": "publisher_rss"
+  },
+  {
+    "updated": "2026-12-28",
+    "verified_by": "unreviewed",
+    "sources": [
+      {
+        "url": "https://puttur.suddinews.com/archives/1020416",
+        "publisher": "Suddi News Puttur",
+        "title": "ಬೆಟ್ಟಂಪಾಡಿ ಅಷ್ಟಬಂಧ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ – ಬ್ರಹ್ಮಶ್ರೀ ಕೆಮ್ಮಿಂಜೆ ನಾಗೇಶ ತಂತ್ರಿಗಳಿಗೆ ಆಹ್ವಾನ",
+        "published": "2026-12-28T09:50:32+05:30",
+        "accessed": "2026-12-28",
+        "kind": "news"
+      }
+    ],
+    "id": "9a6ed0ced5173d2c0d88b6403981ecc6f2c08e92",
+    "title": "ಬೆಟ್ಟಂಪಾಡಿ ಅಷ್ಟಬಂಧ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ – ಬ್ರಹ್ಮಶ್ರೀ ಕೆಮ್ಮಿಂಜೆ ನಾಗೇಶ ತಂತ್ರಿಗಳಿಗೆ ಆಹ್ವಾನ",
+    "url": "https://puttur.suddinews.com/archives/1020416",
+    "canonical_url": "https://puttur.suddinews.com/archives/1020416",
+    "publisher": "Suddi News Puttur",
+    "lang": "kn",
+    "published": "2026-12-28T09:50:32+05:30",
+    "fetched": "2026-12-28T12:42:04+05:30",
+    "topics": [
+      "culture"
+    ],
+    "confidence": 0.9,
+    "via": "publisher_rss"
   }
 ]
