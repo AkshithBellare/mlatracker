@@ -914,6 +914,28 @@
       ]
     },
     {
+      "url": "https://www.citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+      "publisher": "Citizen News Puttur",
+      "title": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+      "published": "2026-12-29T07:43:03+05:30",
+      "accessed": "2026-12-29",
+      "kind": "news",
+      "cited_by": [
+        "news/7e0d2b70922b3eb8027a77ce6694751342d67599"
+      ]
+    },
+    {
+      "url": "https://www.citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html",
+      "publisher": "Citizen News Puttur",
+      "title": "Puttur Ganiga Community Gets One Acre Land at Bannur",
+      "published": "2026-12-29T06:30:00+05:30",
+      "accessed": "2026-12-29",
+      "kind": "news",
+      "cited_by": [
+        "news/3200f627f15de13b79edca46b087f27a320a740e"
+      ]
+    },
+    {
       "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/puttur-mla-proposes-four-lane-highway-between-mani-and-puttur/100487",
       "publisher": "Construction World",
       "title": "Puttur MLA Proposes Four-Lane Highway Between Mani and Puttur",
@@ -1300,5 +1322,5 @@
       ]
     }
   ],
-  "total": 91
+  "total": 93
 }

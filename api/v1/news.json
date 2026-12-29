@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "updated": "2026-12-29",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://www.citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+          "publisher": "Citizen News Puttur",
+          "title": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+          "published": "2026-12-29T07:43:03+05:30",
+          "accessed": "2026-12-29",
+          "kind": "news"
+        }
+      ],
+      "id": "7e0d2b70922b3eb8027a77ce6694751342d67599",
+      "title": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+      "url": "https://www.citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+      "canonical_url": "https://citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+      "publisher": "Citizen News Puttur",
+      "lang": "en",
+      "published": "2026-12-29T07:43:03+05:30",
+      "fetched": "2026-12-29T13:02:40+05:30",
+      "excerpt": "MLA Ashok Rai seeks ₹8 crore MRPL CSR funding for Puttur Medical College and infrastructure upgrades in schools and Anganwadis.",
+      "topics": [
+        "health",
+        "education",
+        "assembly",
+        "funds"
+      ],
+      "confidence": 0.9,
+      "via": "publisher_rss"
+    },
+    {
+      "updated": "2026-12-29",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://www.citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html",
+          "publisher": "Citizen News Puttur",
+          "title": "Puttur Ganiga Community Gets One Acre Land at Bannur",
+          "published": "2026-12-29T06:30:00+05:30",
+          "accessed": "2026-12-29",
+          "kind": "news"
+        }
+      ],
+      "id": "3200f627f15de13b79edca46b087f27a320a740e",
+      "title": "Puttur Ganiga Community Gets One Acre Land at Bannur",
+      "url": "https://www.citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html",
+      "canonical_url": "https://citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html",
+      "publisher": "Citizen News Puttur",
+      "lang": "en",
+      "published": "2026-12-29T06:30:00+05:30",
+      "fetched": "2026-12-29T13:02:40+05:30",
+      "excerpt": "Puttur Ganiga Sangha receives one acre at Bannur as MLA Ashok Kumar Rai assures ₹50 lakh for a community hall.",
+      "topics": [],
+      "confidence": 0.9,
+      "via": "publisher_rss"
+    },
+    {
       "updated": "2026-12-28",
       "verified_by": "unreviewed",
       "sources": [
@@ -893,7 +950,7 @@
     },
     {
       "week_start": "2026-12-28",
-      "count": 1
+      "count": 3
     }
   ],
   "top_sources": [
@@ -928,6 +985,12 @@
       "color": "#1E8449"
     },
     {
+      "publisher": "Citizen News Puttur",
+      "count": 2,
+      "logo_abbr": "CN",
+      "color": "#1B6CA8"
+    },
+    {
       "publisher": "Prajavani",
       "count": 1,
       "logo_abbr": "PV",
@@ -948,23 +1011,23 @@
       "count": 1,
       "logo_abbr": "MT",
       "color": "#5D6D7E"
-    },
-    {
-      "publisher": "The South First",
-      "count": 1
     }
   ],
   "topic_counts": [
     {
       "topic": "funds",
-      "count": 6
-    },
-    {
-      "topic": "culture",
-      "count": 5
+      "count": 7
     },
     {
       "topic": "health",
+      "count": 6
+    },
+    {
+      "topic": "education",
+      "count": 5
+    },
+    {
+      "topic": "culture",
       "count": 5
     },
     {
@@ -972,12 +1035,8 @@
       "count": 4
     },
     {
-      "topic": "education",
-      "count": 4
-    },
-    {
       "topic": "assembly",
-      "count": 2
+      "count": 3
     },
     {
       "topic": "governance",
@@ -996,5 +1055,5 @@
       "count": 1
     }
   ],
-  "total": 28
+  "total": 30
 }

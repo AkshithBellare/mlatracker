@@ -4,12 +4,26 @@
         <title>What's My MLA Doing? Puttur</title>
         <link>https://putturcity.com/mla</link>
         <description>News mentions and project updates for the Puttur MLA, with sources.</description>
-        <lastBuildDate>Mon, 28 Dec 2026 07:12:38 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 07:33:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Headlines and links belong to their publishers.</copyright>
         <atom:link href="https://akshithbellare.github.io/mlatracker/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College (Citizen News Puttur)]]></title>
+            <link>https://www.citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html</link>
+            <guid isPermaLink="false">7e0d2b70922b3eb8027a77ce6694751342d67599</guid>
+            <pubDate>Tue, 29 Dec 2026 02:13:03 GMT</pubDate>
+            <description><![CDATA[MLA Ashok Rai seeks ₹8 crore MRPL CSR funding for Puttur Medical College and infrastructure upgrades in schools and Anganwadis.]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Puttur Ganiga Community Gets One Acre Land at Bannur (Citizen News Puttur)]]></title>
+            <link>https://www.citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html</link>
+            <guid isPermaLink="false">3200f627f15de13b79edca46b087f27a320a740e</guid>
+            <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+            <description><![CDATA[Puttur Ganiga Sangha receives one acre at Bannur as MLA Ashok Kumar Rai assures ₹50 lakh for a community hall.]]></description>
+        </item>
         <item>
             <title><![CDATA[ಬೆಟ್ಟಂಪಾಡಿ ಅಷ್ಟಬಂಧ ಬ್ರಹ್ಮಕಲಶೋತ್ಸವ – ಬ್ರಹ್ಮಶ್ರೀ ಕೆಮ್ಮಿಂಜೆ ನಾಗೇಶ ತಂತ್ರಿಗಳಿಗೆ ಆಹ್ವಾನ (Suddi News Puttur)]]></title>
             <link>https://puttur.suddinews.com/archives/1020416</link>
