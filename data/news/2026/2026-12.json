@@ -115,5 +115,62 @@
     ],
     "confidence": 0.9,
     "via": "publisher_rss"
+  },
+  {
+    "updated": "2026-12-29",
+    "verified_by": "unreviewed",
+    "sources": [
+      {
+        "url": "https://www.citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html",
+        "publisher": "Citizen News Puttur",
+        "title": "Puttur Ganiga Community Gets One Acre Land at Bannur",
+        "published": "2026-12-29T06:30:00+05:30",
+        "accessed": "2026-12-29",
+        "kind": "news"
+      }
+    ],
+    "id": "3200f627f15de13b79edca46b087f27a320a740e",
+    "title": "Puttur Ganiga Community Gets One Acre Land at Bannur",
+    "url": "https://www.citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html",
+    "canonical_url": "https://citizennewsputtur.com/2026/12/puttur-ganiga-sangha-one-acre-land-bannur.html",
+    "publisher": "Citizen News Puttur",
+    "lang": "en",
+    "published": "2026-12-29T06:30:00+05:30",
+    "fetched": "2026-12-29T13:02:40+05:30",
+    "topics": [],
+    "confidence": 0.9,
+    "via": "publisher_rss",
+    "excerpt": "Puttur Ganiga Sangha receives one acre at Bannur as MLA Ashok Kumar Rai assures ₹50 lakh for a community hall."
+  },
+  {
+    "updated": "2026-12-29",
+    "verified_by": "unreviewed",
+    "sources": [
+      {
+        "url": "https://www.citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+        "publisher": "Citizen News Puttur",
+        "title": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+        "published": "2026-12-29T07:43:03+05:30",
+        "accessed": "2026-12-29",
+        "kind": "news"
+      }
+    ],
+    "id": "7e0d2b70922b3eb8027a77ce6694751342d67599",
+    "title": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+    "url": "https://www.citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+    "canonical_url": "https://citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+    "publisher": "Citizen News Puttur",
+    "lang": "en",
+    "published": "2026-12-29T07:43:03+05:30",
+    "fetched": "2026-12-29T13:02:40+05:30",
+    "topics": [
+      "health",
+      "education",
+      "assembly",
+      "funds"
+    ],
+    "confidence": 0.9,
+    "via": "publisher_rss",
+    "excerpt": "MLA Ashok Rai seeks ₹8 crore MRPL CSR funding for Puttur Medical College and infrastructure upgrades in schools and Anganwadis."
   }
 ]

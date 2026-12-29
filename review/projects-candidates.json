@@ -1,4 +1,5 @@
 {
+  "generated": "2026-12-29T13:02:43+05:30",
   "items": [
     {
       "id": "project:1794e87b4b36db1562a1c9ce52c87a5387776228",
@@ -7,22 +8,51 @@
       "found_by": "source review",
       "headline": "Puttur MLA requested five additional Karnataka Public Schools",
       "why": "Compare the request with the ministerial order before recording any sanction or individual school.",
-      "source": {
-        "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
-        "publisher": "The Times of India",
-        "accessed": "2026-12-04",
-        "published": "2025-05-18",
-        "kind": "news"
-      },
       "sources": [
         {
           "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
           "publisher": "The Times of India",
-          "accessed": "2026-12-04",
           "published": "2025-05-18",
+          "accessed": "2026-12-04",
           "kind": "news"
         }
       ],
+      "source": {
+        "url": "https://timesofindia.indiatimes.com/city/mangaluru/sanction-5-kps-for-puttur-mla/articleshow/121252454.cms",
+        "publisher": "The Times of India",
+        "published": "2025-05-18",
+        "accessed": "2026-12-04",
+        "kind": "news"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "project:7e0d2b70922b3eb8027a77ce6694751342d67599",
+      "kind": "project",
+      "found": "2026-12-29T13:02:43+05:30",
+      "found_by": "fetch-news",
+      "headline": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+      "why": "stage \"proposed\", amount ₹8 Crore, no matching project",
+      "sources": [
+        {
+          "url": "https://citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+          "publisher": "Citizen News Puttur",
+          "title": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+          "published": "2026-12-29T07:43:03+05:30",
+          "accessed": "2026-12-29",
+          "kind": "news"
+        }
+      ],
+      "source": {
+        "url": "https://citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html",
+        "publisher": "Citizen News Puttur",
+        "title": "MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College",
+        "published": "2026-12-29T07:43:03+05:30",
+        "accessed": "2026-12-29",
+        "kind": "news"
+      },
+      "suggested_yaml": "slug: mla-ashok-kumar-rai-seeks-8-crore-csr\ntitle:\n  en: \"CHECK: MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical\n    College\"\ncategory: health\nlocation:\n  name: \"CHECK: location\"\nstatus: proposed\nbudget_inr: 80000000\nbudget_basis: news_report\nfunding: unknown\nmla_role: proposed\nmilestones:\n  - stage: proposed\n    date: 2026-12-29\n    note: 'CHECK: summarise what the article says. Detected from headline: \"MLA\n      Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College\"'\n    basis: news_report\n    sources:\n      - &a1\n        url: https://citizennewsputtur.com/2026/12/mrpl-csr-fund-puttur-medical-college-ashok-rai.html\n        publisher: Citizen News Puttur\n        title: MLA Ashok Kumar Rai Seeks ₹8 Crore CSR Fund for Puttur Medical College\n        published: 2026-12-29T07:43:03+05:30\n        accessed: 2026-12-29\n        kind: news\nsources:\n  - *a1\nupdated: 2026-12-29\nverified_by: unreviewed\n",
+      "suggested_path": "data/projects/mla-ashok-kumar-rai-seeks-8-crore-csr.yaml",
       "status": "unverified"
     }
   ]
