@@ -30,6 +30,7 @@ milestones:
         kind: news
         link_status: ok
         link_checked: 2026-12-27
+        archived_url: https://web.archive.org/web/20260201123421/https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece
   - stage: completed
     date: "2026-01-18"
     note: New 12-courtroom Anemajalu complex reported ready for shifting from old court buildings.
@@ -57,6 +58,7 @@ milestones:
         kind: news
         link_status: ok
         link_checked: 2026-12-27
+        archived_url: https://web.archive.org/web/20260201123421/https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece
       - url: https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
         publisher: The Times of India
         title: "Giving justice to common people courts' duty: AP guv"
@@ -84,6 +86,7 @@ sources:
     kind: news
     link_status: ok
     link_checked: 2026-12-27
+    archived_url: https://web.archive.org/web/20260201123421/https://www.thehindu.com/news/cities/Mangalore/planned-infrastructure-for-judiciary-helps-rendering-effective-justice-says-abdul-nazeer/article70574250.ece
   - url: https://timesofindia.indiatimes.com/city/mangaluru/giving-justice-to-common-people-courts-duty-ap-guv/articleshow/127825494.cms
     publisher: The Times of India
     title: "Giving justice to common people courts' duty: AP guv"
