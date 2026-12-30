@@ -2,6 +2,33 @@
   "year": 2026,
   "items": [
     {
+      "updated": "2026-12-30",
+      "verified_by": "unreviewed",
+      "sources": [
+        {
+          "url": "https://puttur.suddinews.com/archives/1020856",
+          "publisher": "Suddi News Puttur",
+          "title": "ಪುತ್ತೂರು ಕೃಷಿ ಇಲಾಖೆಯಿಂದ ರೈತರ ದಿನಾಚರಣೆ, ಕಿಸಾನ್ ಗೋಷ್ಠಿ, ಸವಲತ್ತು ವಿತರಣೆ",
+          "published": "2026-12-30T09:31:53+05:30",
+          "accessed": "2026-12-30",
+          "kind": "news"
+        }
+      ],
+      "id": "c3e2752980e87d6aff6a47e3374e5b526a1e48e9",
+      "title": "ಪುತ್ತೂರು ಕೃಷಿ ಇಲಾಖೆಯಿಂದ ರೈತರ ದಿನಾಚರಣೆ, ಕಿಸಾನ್ ಗೋಷ್ಠಿ, ಸವಲತ್ತು ವಿತರಣೆ",
+      "url": "https://puttur.suddinews.com/archives/1020856",
+      "canonical_url": "https://puttur.suddinews.com/archives/1020856",
+      "publisher": "Suddi News Puttur",
+      "lang": "kn",
+      "published": "2026-12-30T09:31:53+05:30",
+      "fetched": "2026-12-30T12:29:06+05:30",
+      "topics": [
+        "agriculture"
+      ],
+      "confidence": 0.9,
+      "via": "publisher_api"
+    },
+    {
       "updated": "2026-12-29",
       "verified_by": "unreviewed",
       "sources": [

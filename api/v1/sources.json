@@ -516,6 +516,17 @@
       ]
     },
     {
+      "url": "https://puttur.suddinews.com/archives/1020856",
+      "publisher": "Suddi News Puttur",
+      "title": "ಪುತ್ತೂರು ಕೃಷಿ ಇಲಾಖೆಯಿಂದ ರೈತರ ದಿನಾಚರಣೆ, ಕಿಸಾನ್ ಗೋಷ್ಠಿ, ಸವಲತ್ತು ವಿತರಣೆ",
+      "published": "2026-12-30T09:31:53+05:30",
+      "accessed": "2026-12-30",
+      "kind": "news",
+      "cited_by": [
+        "news/c3e2752980e87d6aff6a47e3374e5b526a1e48e9"
+      ]
+    },
+    {
       "url": "https://results.eci.gov.in/ResultAcGenMay2023/ConstituencywiseS10206.htm",
       "publisher": "Election Commission of India",
       "title": "Karnataka-Puttur-206, General Election to Vidhan Sabha Trends & Result May-2023",
@@ -1323,5 +1334,5 @@
       ]
     }
   ],
-  "total": 93
+  "total": 94
 }
